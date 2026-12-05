@@ -993,4 +993,26 @@ const observer = new IntersectionObserver(
   { threshold: 0.1 }
 );
 
+// =========================================================
+// 11. CLICK-TO-COPY FOOTER HASHTAG (#Sanmesh)
+// =========================================================
+const copyHashtagBtn = document.getElementById("copyHashtagBtn");
+const hashtagLabel = document.getElementById("hashtagLabel");
+
+if (copyHashtagBtn && hashtagLabel) {
+  copyHashtagBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("#Sanmesh");
+      copyHashtagBtn.classList.add("copied");
+      hashtagLabel.textContent = "Copied #Sanmesh ✓";
+      setTimeout(() => {
+        copyHashtagBtn.classList.remove("copied");
+        hashtagLabel.textContent = "#Sanmesh";
+      }, 2000);
+    } catch (_) {
+      alert("Wedding Hashtag: #Sanmesh");
+    }
+  });
+}
+
 document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
