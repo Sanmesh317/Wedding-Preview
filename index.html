@@ -616,11 +616,65 @@
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
+  <!-- Overlapping Wax Seal Monogram -->
+  <div class="footer-wax-seal" aria-hidden="true">S&amp;S</div>
+
+  <div class="footer-frame">
+    <!-- Subtle Botanical Corner Flourishes -->
+    <svg class="footer-corner corner-left" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path d="M12 108 Q36 62 96 22" stroke="#6B7D67" stroke-width="1.2" stroke-linecap="round"/>
+      <ellipse cx="32" cy="82" rx="6" ry="14" transform="rotate(-38 32 82)" stroke="#6B7D67" stroke-width="1.1"/>
+      <ellipse cx="52" cy="68" rx="6" ry="14" transform="rotate(28 52 68)" stroke="#6B7D67" stroke-width="1.1"/>
+      <ellipse cx="64" cy="46" rx="5.5" ry="12" transform="rotate(-34 64 46)" stroke="#6B7D67" stroke-width="1.1"/>
+      <ellipse cx="82" cy="36" rx="4.5" ry="10" transform="rotate(25 82 36)" stroke="#6B7D67" stroke-width="1.1"/>
+      <circle cx="98" cy="20" r="3" fill="#BD846D" opacity="0.7"/>
+    </svg>
+
+    <svg class="footer-corner corner-right" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path d="M12 108 Q36 62 96 22" stroke="#6B7D67" stroke-width="1.2" stroke-linecap="round"/>
+      <ellipse cx="32" cy="82" rx="6" ry="14" transform="rotate(-38 32 82)" stroke="#6B7D67" stroke-width="1.1"/>
+      <ellipse cx="52" cy="68" rx="6" ry="14" transform="rotate(28 52 68)" stroke="#6B7D67" stroke-width="1.1"/>
+      <ellipse cx="64" cy="46" rx="5.5" ry="12" transform="rotate(-34 64 46)" stroke="#6B7D67" stroke-width="1.1"/>
+      <ellipse cx="82" cy="36" rx="4.5" ry="10" transform="rotate(25 82 36)" stroke="#6B7D67" stroke-width="1.1"/>
+      <circle cx="98" cy="20" r="3" fill="#BD846D" opacity="0.7"/>
+    </svg>
+
+    <!-- Delicate Lotus & Leaf Top Divider -->
+    <div class="footer-lotus-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <svg viewBox="0 0 64 28" width="54" height="24" fill="none">
+        <path d="M32 4 C36 11, 36 18, 32 23 C28 18, 28 11, 32 4 Z" stroke="#BD846D" stroke-width="1.3" fill="#BD846D" fill-opacity="0.16"/>
+        <path d="M32 23 C24 20, 19 14, 21 9 C26 11, 30 16, 32 23 Z" stroke="#6B7D67" stroke-width="1.2" fill="#6B7D67" fill-opacity="0.12"/>
+        <path d="M32 23 C40 20, 45 14, 43 9 C38 11, 34 16, 32 23 Z" stroke="#6B7D67" stroke-width="1.2" fill="#6B7D67" fill-opacity="0.12"/>
+        <circle cx="13" cy="18" r="1.6" fill="#BD846D"/>
+        <circle cx="51" cy="18" r="1.6" fill="#BD846D"/>
+      </svg>
+      <span class="divider-line"></span>
+    </div>
+
     <p class="footer-kannada">ಶುಭ ವಿವಾಹ</p>
-    <p class="footer-names">Sanjana &amp; Sangamesh</p>
-    <p class="footer-hashtag">#Sanmesh</p>
-    <p class="footer-note" data-i18n="footer_note">With love and gratitude, we can't wait to celebrate with you.</p>
-  </footer>
+
+    <h2 class="footer-names">
+      <span data-i18n="bride_name">Sanjana</span> &amp; <span data-i18n="groom_name">Sangamesh</span>
+    </h2>
+
+    <!-- Interactive Click-to-Copy Hashtag Pill -->
+    <button
+      type="button"
+      id="copyHashtagBtn"
+      class="footer-hashtag-pill"
+      aria-label="Copy wedding hashtag #Sanmesh"
+      title="Tap to copy #Sanmesh"
+    >
+      <span id="hashtagLabel">#Sanmesh</span>
+      <span class="copy-hint" aria-hidden="true">&#10697;</span>
+    </button>
+
+    <p class="footer-note" data-i18n="footer_note">
+      With love and gratitude, we can't wait to celebrate with you.
+    </p>
+  </div>
+</footer>
 
   <!-- ================= DRESS CODE MODAL ================= -->
   <div id="dressModal" class="modal-backdrop" hidden>
