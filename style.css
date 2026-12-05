@@ -45,8 +45,11 @@ body.lang-kn {
 body.lang-kn .hero-names,
 body.lang-kn .section-heading,
 body.lang-kn .script-name,
-body.lang-kn .event-title {
-  font-family: "Noto Serif Kannada", serif;
+body.lang-kn .event-title,
+body.lang-kn .footer-names,
+body.lang-kn .modal-title,
+body.lang-kn .story-item h3 {
+  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -376,8 +379,8 @@ body.lang-kn .event-title {
 }
 
 .guru-blessing {
-  font-family: "Noto Serif Kannada", serif;
-  font-size: 0.98rem;
+  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
+  font-size: 1.02rem;
   font-weight: 600;
   color: var(--mulberry);
   letter-spacing: 0.02em;
@@ -385,8 +388,8 @@ body.lang-kn .event-title {
 }
 
 .kannada-title {
-  font-family: "Noto Serif Kannada", serif;
-  font-size: 1.15rem;
+  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
+  font-size: 1.2rem;
   font-weight: 700;
   color: var(--sage);
   margin-top: 0.3rem;
@@ -1548,14 +1551,13 @@ body.lang-kn .event-title {
 }
 
 .footer-kannada {
-  font-family: "Noto Serif Kannada", serif;
+  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
   color: var(--sage);
-  font-size: 0.98rem;
+  font-size: 1.05rem;
   font-weight: 600;
   position: relative;
   z-index: 1;
 }
-
 .footer-names {
   font-family: "Tangerine", cursive;
   font-size: clamp(2.8rem, 6.5vw, 3.6rem);
