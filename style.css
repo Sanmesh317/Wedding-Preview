@@ -1467,49 +1467,161 @@ body.lang-kn .event-title {
 }
 
 /* ================= FOOTER ================= */
+/* ================= FOOTER ================= */
 .footer {
-  background: var(--blush);
-  border-top: 1px solid var(--border-soft);
+  position: relative;
+  background: radial-gradient(circle at center, #FFF8EF 0%, #F7ECE4 78%);
+  border-top: 1px solid rgba(189, 132, 109, 0.35);
   text-align: center;
-  padding: 2.6rem 1.25rem;
+  padding: 2.2rem 1.25rem 2.4rem;
+  margin-top: 1.5rem;
+}
+
+/* Overlapping Mulberry Wax Seal Monogram */
+.footer-wax-seal {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #8C3B51 0%, var(--mulberry) 62%, var(--mulberry-dark) 100%);
+  color: var(--ivory);
+  font-family: "Libre Baskerville", serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 248, 239, 0.85);
+  box-shadow: 0 6px 18px rgba(87, 30, 46, 0.28), inset 0 0 0 3px rgba(189, 132, 109, 0.35);
+  z-index: 3;
+  user-select: none;
+}
+
+/* Inner Rose-Gold Double Frame */
+.footer-frame {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2.2rem 1.5rem 2rem;
+  border: 1px solid rgba(189, 132, 109, 0.35);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+}
+
+/* Subtle Botanical Corner Motifs */
+.footer-corner {
+  position: absolute;
+  bottom: 6px;
+  width: 110px;
+  height: 110px;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.footer-corner.corner-left {
+  left: 8px;
+}
+
+.footer-corner.corner-right {
+  right: 8px;
+  transform: scaleX(-1);
+}
+
+/* Lotus Top Divider */
+.footer-lotus-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.divider-line {
+  width: 64px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(189, 132, 109, 0.65), transparent);
 }
 
 .footer-kannada {
   font-family: "Noto Serif Kannada", serif;
   color: var(--sage);
-  font-size: 0.95rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
 }
 
 .footer-names {
   font-family: "Tangerine", cursive;
-  font-size: 2.8rem;
+  font-size: clamp(2.8rem, 6.5vw, 3.6rem);
+  font-weight: 700;
   color: var(--mulberry);
-  line-height: 1.1;
+  line-height: 1.08;
+  margin: 0.2rem 0 0.75rem;
+  position: relative;
+  z-index: 1;
 }
 
-.footer-hashtag {
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
+/* Styled Rose-Gold Pill Badge for #Sanmesh */
+.footer-hashtag-pill {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.36rem 1.05rem;
+  border: 1px solid var(--rose-gold);
+  border-radius: 999px;
+  background: rgba(255, 248, 239, 0.85);
   color: var(--rose-gold);
+  font-family: inherit;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.footer-hashtag-pill:hover {
+  background: var(--rose-gold);
+  color: var(--white);
+  transform: translateY(-1px);
+}
+
+.footer-hashtag-pill.copied {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: var(--white);
+}
+
+.copy-hint {
+  font-size: 0.78rem;
+  opacity: 0.85;
 }
 
 .footer-note {
+  position: relative;
+  z-index: 1;
   font-style: italic;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--muted);
-  margin-top: 0.45rem;
+  margin-top: 0.95rem;
 }
 
-/* ================= REVEAL ANIMATION ================= */
-.fade-in {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.65s ease, transform 0.65s ease;
-}
-
-.fade-in.visible {
-  opacity: 1;
-  transform: translateY(0);
+/* Mobile Polish */
+@media (max-width: 768px) {
+  .footer-frame {
+    padding: 2rem 1rem 1.75rem;
+  }
+  .footer-corner {
+    width: 76px;
+    height: 76px;
+    opacity: 0.14;
+  }
 }
 
 /* ================= RESPONSIVE ================= */
