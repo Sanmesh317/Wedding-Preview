@@ -779,7 +779,7 @@ buildAlbumCards();
 // 6. DISPOSABLE CAMERA — DIRECT UPLOAD TO GOOGLE DRIVE
 // =========================================================
 // EDIT: Paste your deployed Google Apps Script Web App URL below:
-const DRIVE_UPLOAD_SCRIPT_URL = "";
+const DRIVE_UPLOAD_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzNiBk-sg4VEPSICHTfwkYt8k0APwU-DC9TEci0Ow4vpTHhoAQiP1zz7CHA6E_jBwQRFw/exec";
 
 const cameraCaptureInput = document.getElementById("cameraCaptureInput");
 const galleryPickerInput = document.getElementById("galleryPickerInput");
