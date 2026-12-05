@@ -721,8 +721,8 @@ body.lang-kn .footer-names {
 
 .event-card {
   width: 100%;
-  max-width: 390px;
-  padding: 0.45rem;
+  max-width: 335px;
+  padding: 0.38rem;
   border-radius: 18px;
   box-shadow: var(--shadow-soft);
   position: relative;
@@ -738,31 +738,29 @@ body.lang-kn .footer-names {
 
 /* Thematic Event Background Images inside each info card */
 .event-bg-1 {
-  background-image: linear-gradient(rgba(237, 242, 234, 0.68), rgba(237, 242, 234, 0.78)), url("images/event-bale-shastra.jpg");
+  background-image: linear-gradient(rgba(237, 242, 234, 0.35), rgba(237, 242, 234, 0.45)), url("images/event-bale-shastra.jpg");
 }
 .event-bg-2 {
-  background-image: linear-gradient(rgba(248, 236, 231, 0.68), rgba(248, 236, 231, 0.78)), url("images/event-mehendi.jpg");
+  background-image: linear-gradient(rgba(248, 236, 231, 0.35), rgba(248, 236, 231, 0.45)), url("images/event-mehendi.jpg");
 }
 .event-bg-3 {
-  background-image: linear-gradient(rgba(250, 243, 227, 0.68), rgba(250, 243, 227, 0.78)), url("images/event-haldi.jpg");
+  background-image: linear-gradient(rgba(250, 243, 227, 0.35), rgba(250, 243, 227, 0.45)), url("images/event-haldi.jpg");
 }
 .event-bg-4 {
-  background-image: linear-gradient(rgba(245, 230, 234, 0.68), rgba(245, 230, 234, 0.78)), url("images/event-muhurtham.jpg");
+  background-image: linear-gradient(rgba(245, 230, 234, 0.35), rgba(245, 230, 234, 0.45)), url("images/event-muhurtham.jpg");
 }
 .event-bg-5 {
-  background-image: linear-gradient(rgba(237, 242, 234, 0.68), rgba(237, 242, 234, 0.78)), url("images/event-celebration.jpg");
+  background-image: linear-gradient(rgba(237, 242, 234, 0.35), rgba(237, 242, 234, 0.45)), url("images/event-celebration.jpg");
 }
 .event-bg-6 {
-  background-image: linear-gradient(rgba(248, 236, 231, 0.68), rgba(248, 236, 231, 0.78)), url("images/event-soiree.jpg");
+  background-image: linear-gradient(rgba(248, 236, 231, 0.35), rgba(248, 236, 231, 0.45)), url("images/event-reception.jpg");
 }
-
 .card-inner {
-  border: 1px solid rgba(189, 132, 109, 0.45);
-  border-radius: 14px;
-  padding: 1.15rem 1.05rem;
+  border: 1px solid rgba(189, 132, 109, 0.42);
+  border-radius: 12px;
+  padding: 0.85rem 0.9rem;
   text-align: center;
-  background: rgba(255, 252, 247, 0.78);
-  backdrop-filter: blur(2px);
+  background: rgba(255, 255, 255, 0.55);
 }
 
 .event-date-cap {
