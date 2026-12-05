@@ -896,26 +896,26 @@ dressModal.addEventListener("click", (e) => {
 // 8. MUSIC TOGGLE & SHARE BUTTON
 // =========================================================
 const bgMusic = document.getElementById("bgMusic");
-const musicToggle = document.getElementById("musicToggle");
-let isPlaying = false;
 
-musicToggle.addEventListener("click", () => {
-  if (!isPlaying) {
-    bgMusic
-      .play()
-      .then(() => {
-        isPlaying = true;
-        musicToggle.classList.add("playing");
-      })
-      .catch(() => {
-        alert("Upload your flute track to audio/flute.mp3 to enable background music.");
-      });
-  } else {
-    bgMusic.pause();
-    isPlaying = false;
-    musicToggle.classList.remove("playing");
-  }
-});
+if (bgMusic) {
+  bgMusic.volume = 0.5; // Gentle background volume (0.0 to 1.0)
+
+  const startMusic = () => {
+    bgMusic.play().then(() => {
+      window.removeEventListener("pointerdown", startMusic);
+      window.removeEventListener("touchstart", startMusic);
+      window.removeEventListener("keydown", startMusic);
+    }).catch(() => {
+      // Browser blocked autoplay; will retry on first tap/interaction
+    });
+  };
+
+  startMusic();
+
+  window.addEventListener("pointerdown", startMusic, { passive: true });
+  window.addEventListener("touchstart", startMusic, { passive: true });
+  window.addEventListener("keydown", startMusic, { passive: true });
+}
 
 document.getElementById("shareBtn").addEventListener("click", async () => {
   const shareUrl =
