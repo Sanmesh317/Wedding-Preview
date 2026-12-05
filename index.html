@@ -3,262 +3,334 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sanjana &amp; Sangamesh — Wedding Invitation</title>
-  <meta name="description" content="Join us to celebrate the wedding of Sanjana & Sangamesh on 12 February 2027 in Kalaburagi." />
+  <title>Sanjana &amp; Sangamesh — ಶುಭ ವಿವಾಹ (#Sanmesh)</title>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Kannada:wght@400;600;700&family=Tangerine:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Devanagari:wght@600&family=Noto+Serif+Kannada:wght@400;600;700&family=Tangerine:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Top Navigation -->
+  <!-- Floating Heart Burst Container -->
+  <div id="petalContainer" class="petal-container" aria-hidden="true"></div>
+
+  <!-- Background Flute Audio -->
+  <audio id="bgMusic" loop preload="none">
+    <source src="audio/flute.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ================= NAVBAR ================= -->
   <header class="navbar">
-    <div class="nav-top-row">
-      <a href="#top" class="brand">S <span class="brand-amp">&amp;</span> S</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#events" data-i18n="nav_events">Events</a>
-        <a href="#story-memories" data-i18n="nav_story_memories">Our Story</a>
-        <a href="#camera" data-i18n="nav_camera">Camera</a>
-        <a href="#rsvp" data-i18n="nav_rsvp">RSVP</a>
-      </nav>
-      <div class="nav-controls">
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button type="button" class="lang-btn active" data-lang="en">EN</button>
-          <span class="lang-sep">|</span>
-          <button type="button" class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
-        </div>
-        <button type="button" id="musicToggle" class="icon-circle-btn" aria-label="Toggle music" title="Toggle music">♪</button>
-        <button type="button" id="shareBtn" class="share-pill-btn" data-i18n="nav_share">Share</button>
+    <a href="#top" class="monogram">S<span>&amp;</span>S</a>
+
+    <nav class="nav-links">
+      <a href="#events" data-i18n="nav_events">Events</a>
+      <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="#camera" data-i18n="nav_camera">Camera</a>
+      <a href="#rsvp" data-i18n="nav_rsvp">RSVP</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
       </div>
+
+      <button id="musicToggle" class="icon-circle" aria-label="Play or pause flute music" title="Play / Pause Flute Music">
+        <span id="musicIcon">&#9835;</span>
+      </button>
+
+      <button id="shareBtn" class="pill-cta share-pill" type="button" data-i18n="nav_share">Share the Love</button>
     </div>
   </header>
 
-  <audio id="bgMusic" loop preload="none">
-    <source src="audio/wedding-theme.mp3" type="audio/mpeg" />
-  </audio>
-
-  <!-- Hero Section (Sanjana First) -->
+  <!-- ================= HERO SECTION ================= -->
   <section id="top" class="hero">
-    <canvas id="glitterCanvas" class="glitter-canvas" aria-hidden="true"></canvas>
     <div class="hero-vignette" aria-hidden="true"></div>
-    <div class="hero-content">
-      <p class="hero-kicker" data-i18n="hero_kicker">Together with their families</p>
+    <canvas id="glitterCanvas" class="glitter-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-lower fade-in">
       <h1 class="hero-names">
         <span data-i18n="bride_name">Sanjana</span>
         <span class="hero-amp">&amp;</span>
         <span data-i18n="groom_name">Sangamesh</span>
       </h1>
-      <span class="hero-hashtag">#SanMeshForever</span>
+      <p class="hero-together" data-i18n="hero_together">Together with their families</p>
+
+      <a href="#blessing" class="scroll-cue" aria-label="Scroll to invitation">
+        <span data-i18n="hero_scroll">Step into our forever</span>
+        <span class="scroll-arrow">&darr;</span>
+      </a>
     </div>
-    <a href="#blessing" class="scroll-cue" data-i18n="hero_scroll">Scroll to Celebrate ↓</a>
   </section>
 
-  <!-- Blessing & Families (Bride First, Rounded Boxes) -->
-  <section id="blessing" class="section fade-in">
-    <div class="container narrow">
-      <svg class="ganesha-emblem" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Shree Ganesha">
-        <circle cx="50" cy="50" r="46" stroke="#BD846D" stroke-width="1.2" stroke-dasharray="3 3" />
-        <path d="M50 18 C41 24 38 35 44 43 C48 48 56 49 55 58 C54 65 44 69 39 64" stroke="#732C3F" stroke-width="2.4" stroke-linecap="round" />
-        <path d="M36 33 C25 32 22 44 30 49 C34 51 37 48 38 45" stroke="#732C3F" stroke-width="2" stroke-linecap="round" />
-        <path d="M64 33 C75 32 78 44 70 49 C66 51 63 48 62 45" stroke="#732C3F" stroke-width="2" stroke-linecap="round" />
-        <circle cx="50" cy="28" r="2.2" fill="#BD846D" />
-        <path d="M36 74 Q50 82 64 74" stroke="#6B7D67" stroke-width="1.8" stroke-linecap="round" />
-      </svg>
-      <p class="sanskrit-invocation">|| ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ||</p>
-      <p class="eyebrow-tag" data-i18n="blessing_eyebrow">With the Blessings of the Almighty &amp; Elders</p>
-      <h2 class="section-heading" data-i18n="blessing_heading">Two Hearts, One Journey</h2>
-      <p class="section-sub" data-i18n="blessing_sub">We joyfully invite you to share in our happiness as we begin our forever together.</p>
+  <!-- ================= BLESSING & SCRATCH CARD ================= -->
+  <section id="blessing" class="section blessing-section">
+    <div class="container narrow fade-in">
+      <div class="ganesha-wrap">
+        <img src="images/ganesha.jpg" alt="Lord Ganesha" class="ganesha-img" />
+      </div>
 
-      <div class="family-grid">
-        <div class="family-card">
-          <p class="family-role" data-i18n="bride_role">Bride</p>
-          <h3 class="family-person" data-i18n="bride_name">Sanjana</h3>
-          <p class="family-parents-label" data-i18n="daughter_of">Daughter of</p>
-          <p class="family-parents" data-i18n="bride_parents">Smt. Sujata L &amp; Sri Shivakumar K.G</p>
+      <p class="sanskrit-shloka">॥ श्री गणेशाय नमः ॥</p>
+      <p class="guru-blessing">ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ</p>
+      <p class="kannada-title">ಶುಭ ವಿವಾಹ</p>
+
+      <p class="blessing-copy" data-i18n="blessing_copy">
+        With the blessings of our beloved Guru, our parents, and elders, we joyfully invite you to celebrate the union of
+      </p>
+
+      <!-- Rounded Family Boxes (No Portrait Templates) -->
+      <div class="family-pair">
+        <div class="family-block">
+          <h2 class="script-name" data-i18n="bride_name">Sanjana</h2>
+          <p class="parents-meta">
+            <em data-i18n="daughter_of">Daughter of</em><br />
+            <span data-i18n="bride_parents">Smt. Sujatha L &amp; Sri Shivakumar KG</span>
+          </p>
         </div>
 
-        <div class="family-card">
-          <p class="family-role" data-i18n="groom_role">Groom</p>
-          <h3 class="family-person" data-i18n="groom_name">Sangamesh</h3>
-          <p class="family-parents-label" data-i18n="son_of">Son of</p>
-          <p class="family-parents" data-i18n="groom_parents">Smt. Vidyavati &amp; Sri Nagaraj Ainapur</p>
+        <div class="family-amp">&amp;</div>
+
+        <div class="family-block">
+          <h2 class="script-name" data-i18n="groom_name">Sangamesh</h2>
+          <p class="parents-meta">
+            <em data-i18n="son_of">Son of</em><br />
+            <span data-i18n="groom_parents">Smt. Vidyavati &amp; Sri Nagaraj Ainapur</span>
+          </p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Scratch Card Date Reveal & Countdown -->
-  <section id="save-the-date" class="section scratch-section fade-in">
-    <div class="container narrow">
-      <p class="eyebrow-tag" data-i18n="scratch_eyebrow">Save the Date</p>
-      <h2 class="section-heading" data-i18n="scratch_heading">Scratch to Reveal</h2>
-      <p class="section-sub" data-i18n="scratch_sub">Rub the rose-gold foil below to uncover our wedding date.</p>
+      <!-- Interactive Rose-Gold Scratch Card -->
+      <div class="scratch-wrapper">
+        <p class="section-eyebrow" data-i18n="save_date_eyebrow">Save The Date</p>
+        <h2 class="section-heading" data-i18n="scratch_heading">Scratch to Reveal Our Wedding Date</h2>
+        <p class="scratch-hint" data-i18n="scratch_hint">Rub the rose-gold foil below with your finger or cursor</p>
 
-      <div class="scratch-stage">
-        <div class="scratch-wrapper" id="scratchWrapper">
-          <div class="scratch-revealed">
-            <span class="revealed-day" data-i18n="revealed_day">Friday</span>
-            <strong class="revealed-date" data-i18n="revealed_date">12 February 2027</strong>
-            <span class="revealed-time" data-i18n="revealed_time">Muhurtha • 9:23 AM</span>
-            <span class="revealed-venue" data-i18n="revealed_venue">Bablada Matha, Kalaburagi</span>
+        <div class="scratch-card" id="scratchCard">
+          <div class="scratch-reveal">
+            <span class="reveal-tag" data-i18n="reveal_day">FRIDAY</span>
+            <p class="reveal-date" data-i18n="reveal_date">12 February 2027</p>
+            <p class="reveal-time" data-i18n="reveal_time">Muhurtham: 9:23 AM</p>
+            <p class="reveal-venue" data-i18n="reveal_venue">Babalad Math, Kalaburagi (Gulbarga)</p>
           </div>
-          <canvas id="scratchCanvas" width="340" height="175" aria-label="Scratch card to reveal wedding date"></canvas>
+          <canvas id="scratchCanvas" width="320" height="165" aria-label="Scratch card to reveal wedding date"></canvas>
         </div>
-        <div id="heartBloomLayer" class="heart-bloom-layer" aria-hidden="true"></div>
+
+        <button id="revealFallbackBtn" class="text-link-btn" type="button" data-i18n="reveal_tap">Or tap here to reveal</button>
+
+        <!-- Live Countdown -->
+        <div class="countdown" id="countdown" aria-label="Countdown to Muhurtham">
+          <div class="time-box"><span id="days">00</span><small data-i18n="cd_days">Days</small></div>
+          <div class="time-box"><span id="hours">00</span><small data-i18n="cd_hours">Hours</small></div>
+          <div class="time-box"><span id="minutes">00</span><small data-i18n="cd_mins">Mins</small></div>
+          <div class="time-box"><span id="seconds">00</span><small data-i18n="cd_secs">Secs</small></div>
+        </div>
+
+        <a
+          class="btn-sage-outline"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sanjana+%26+Sangamesh+Wedding+%28%23Sanmesh%29&dates=20270212T035300Z/20270212T103000Z&details=Muhurtham+at+9%3A23+AM+followed+by+The+Wedding+Celebration+at+Babalad+Math%2C+Kalaburagi.&location=Babalad+Math%2C+Kalaburagi%2C+Karnataka+585316"
+          data-i18n="save_calendar"
+        >
+          + Save Muhurtham to Google Calendar
+        </a>
       </div>
-
-      <button type="button" id="revealInstantBtn" class="text-link-btn" data-i18n="scratch_skip">Tap here to reveal directly</button>
-
-      <div class="countdown" aria-label="Wedding Countdown">
-        <div class="time-box"><span id="cdDays">00</span><small data-i18n="cd_days">Days</small></div>
-        <div class="time-box"><span id="cdHours">00</span><small data-i18n="cd_hours">Hours</small></div>
-        <div class="time-box"><span id="cdMins">00</span><small data-i18n="cd_mins">Minutes</small></div>
-        <div class="time-box"><span id="cdSecs">00</span><small data-i18n="cd_secs">Seconds</small></div>
-      </div>
-
-      <a
-        class="btn-sage"
-        target="_blank"
-        rel="noopener"
-        href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sanjana+%26+Sangamesh+Wedding&dates=20270212T035300Z/20270212T073000Z&details=Join+us+for+the+Muhurtha+and+Wedding+Celebrations+of+Sanjana+%26+Sangamesh.&location=Bablada+Matha%2C+Kalaburagi"
-        data-i18n="add_calendar"
-      >Add to Google Calendar</a>
     </div>
   </section>
 
-  <!-- Wedding Events -->
-  <section id="events" class="section fade-in">
+  <!-- ================= SERIES OF EVENTS ================= -->
+  <section id="events" class="section events-section">
     <div class="container">
-      <div class="section-header">
-        <p class="eyebrow-tag" data-i18n="events_eyebrow">The Celebrations</p>
-        <h2 class="section-heading" data-i18n="events_heading">Wedding Events</h2>
-        <p class="section-sub" data-i18n="events_sub">Every ritual, colour, and blessing leading up to our big day.</p>
+      <div class="section-header fade-in">
+        <p class="section-eyebrow" data-i18n="events_eyebrow">The Celebrations</p>
+        <h2 class="section-heading" data-i18n="events_heading">Series of Events</h2>
+        <p class="section-sub" data-i18n="events_sub">Six joyful gatherings from Kalaburagi to Bengaluru</p>
       </div>
 
       <div class="winding-timeline">
-        <div class="winding-spine" aria-hidden="true"></div>
+        <svg class="winding-path" viewBox="0 0 200 1800" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M100 20 C 175 180, 25 340, 100 500 C 175 660, 25 820, 100 980 C 175 1140, 25 1300, 100 1460 C 160 1590, 60 1700, 100 1780"
+                fill="none" stroke="#6B7D67" stroke-width="2" stroke-dasharray="6 8" opacity="0.5" />
+        </svg>
 
         <!-- Event 1: Bale Shastra -->
-        <div class="event-row left">
-          <article class="event-card tint-sage event-bg-bale">
+        <div class="event-row left fade-in">
+          <article class="event-card tint-sage event-bg-1">
             <div class="card-inner">
-              <p class="event-date-cap" data-i18n="ev1_date">10 February 2027</p>
+              <p class="event-date-cap" data-i18n="ev1_date">Tuesday, 09 February 2027 &bull; Morning</p>
               <h3 class="event-title" data-i18n="ev1_title">Bale Shastra</h3>
-              <p class="event-desc" data-i18n="ev1_desc">An auspicious morning of glass bangles, jasmine garlands, and warm blessings from elders.</p>
+              <p class="event-desc" data-i18n="ev1_desc">An auspicious morning of green glass bangles, blessings, and cherished family traditions.</p>
               <dl class="event-meta">
-                <div><dt data-i18n="meta_time">Time</dt><dd data-i18n="ev1_time">10:00 AM Onwards</dd></div>
-                <div><dt data-i18n="meta_venue">Venue</dt><dd data-i18n="ev1_venue">Bride's Residence, Kalaburagi</dd></div>
-                <div><dt data-i18n="meta_attire">Attire</dt><dd data-i18n="ev1_attire">Ladies: Silk Sarees • Gents: Ivory or Pastel Kurta-Pyjama</dd></div>
+                <div><dt data-i18n="lbl_time">Time</dt><dd data-i18n="ev1_time">10:00 AM</dd></div>
+                <div><dt data-i18n="lbl_venue">Venue</dt><dd data-i18n="ev1_venue">Sangamesh's Home</dd></div>
+                <div><dt data-i18n="lbl_address">Address</dt><dd data-i18n="ev1_addr">Kalaburagi (Gulbarga), Karnataka</dd></div>
+                <div><dt data-i18n="lbl_attire">Attire</dt><dd data-i18n="ev1_attire">Ilkal Sarees (Ladies) &bull; Ivory or Pastel Kurtas (Gents)</dd></div>
               </dl>
+              <p class="event-note" data-i18n="ev1_note">Celebrate the charm of North Karnataka weaves and warm morning rituals.</p>
               <div class="event-actions">
-                <button type="button" class="event-btn btn-terracotta" data-dress-key="ev1" data-i18n="btn_dress">Dress Code Note</button>
-                <span class="event-btn btn-outline-muted" data-i18n="btn_loc_soon">Location Link — To Be Shared</span>
+                <button type="button" class="event-btn filled dress-trigger" data-event-key="ev1" data-i18n="btn_dress">Show Me the Dress Code</button>
+                <span class="event-btn outlined disabled" data-i18n="btn_loc_tbd">Location Link — To Be Shared</span>
               </div>
             </div>
           </article>
-          <span class="timeline-motif" aria-hidden="true">✿</span>
+          <div class="path-motif" title="Bale Shastra" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="15" cy="19" r="8" stroke="#6B7D67" />
+              <circle cx="21.5" cy="17" r="8" stroke="#BD846D" />
+              <circle cx="15" cy="11" r="1.3" fill="#732C3F" stroke="none" />
+              <circle cx="21.5" cy="9" r="1.3" fill="#6B7D67" stroke="none" />
+            </svg>
+          </div>
         </div>
 
-        <!-- Event 2: The Henna Affair -->
-        <div class="event-row right">
-          <span class="timeline-motif" aria-hidden="true">❁</span>
-          <article class="event-card tint-blush event-bg-henna">
+        <!-- Event 2: The Henna Affair (Mehendi) -->
+        <div class="event-row right fade-in">
+          <div class="path-motif" title="The Henna Affair" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M18 7 C25 10, 26 21, 18 28 C11 23, 10 15, 16 11 C19 9, 21 12, 19 15 C17.5 17, 15.5 16, 16.5 14" stroke="#6B7D67" />
+              <circle cx="18" cy="21" r="2" fill="#BD846D" stroke="none" />
+              <circle cx="14" cy="18" r="1" fill="#732C3F" stroke="none" />
+              <circle cx="22" cy="18" r="1" fill="#732C3F" stroke="none" />
+            </svg>
+          </div>
+          <article class="event-card tint-blush event-bg-2">
             <div class="card-inner">
-              <p class="event-date-cap" data-i18n="ev2_date">10 February 2027</p>
+              <p class="event-date-cap" data-i18n="ev2_date">Tuesday, 09 February 2027 &bull; Evening</p>
               <h3 class="event-title" data-i18n="ev2_title">The Henna Affair</h3>
-              <p class="event-desc" data-i18n="ev2_desc">Intricate paisley swirls, folk tunes, laughter, and vibrant afternoon cheer.</p>
+              <p class="event-desc" data-i18n="ev2_desc">Henna patterns, laughter, music, and an evening filled with colour and stories.</p>
               <dl class="event-meta">
-                <div><dt data-i18n="meta_time">Time</dt><dd data-i18n="ev2_time">4:00 PM Onwards</dd></div>
-                <div><dt data-i18n="meta_venue">Venue</dt><dd data-i18n="ev2_venue">Kalaburagi (Venue TBA)</dd></div>
-                <div><dt data-i18n="meta_attire">Attire</dt><dd data-i18n="ev2_attire">Jewel Tones, Sunset Florals &amp; Pastels (saving greens for the bride!)</dd></div>
+                <div><dt data-i18n="lbl_time">Time</dt><dd data-i18n="ev2_time">5:30 PM onwards</dd></div>
+                <div><dt data-i18n="lbl_venue">Venue</dt><dd data-i18n="ev2_venue">Sangamesh's Home</dd></div>
+                <div><dt data-i18n="lbl_address">Address</dt><dd data-i18n="ev2_addr">Kalaburagi (Gulbarga), Karnataka</dd></div>
+                <div><dt data-i18n="lbl_attire">Attire</dt><dd data-i18n="ev2_attire">Every Hue Except Green — Let the Bride's Emerald Shine</dd></div>
               </dl>
+              <p class="event-note" data-i18n="ev2_note">Come ready for intricate henna, folk tunes, and festive cheer.</p>
               <div class="event-actions">
-                <button type="button" class="event-btn btn-terracotta" data-dress-key="ev2" data-i18n="btn_dress">Dress Code Note</button>
-                <span class="event-btn btn-outline-muted" data-i18n="btn_loc_soon">Location Link — To Be Shared</span>
+                <button type="button" class="event-btn filled dress-trigger" data-event-key="ev2" data-i18n="btn_dress">Show Me the Dress Code</button>
+                <span class="event-btn outlined disabled" data-i18n="btn_loc_tbd">Location Link — To Be Shared</span>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- Event 3: The Golden Glow -->
-        <div class="event-row left">
-          <article class="event-card tint-cream event-bg-haldi">
+        <!-- Event 3: The Golden Glow (Haldi) -->
+        <div class="event-row left fade-in">
+          <article class="event-card tint-cream event-bg-3">
             <div class="card-inner">
-              <p class="event-date-cap" data-i18n="ev3_date">11 February 2027</p>
+              <p class="event-date-cap" data-i18n="ev3_date">Wednesday, 10 February 2027</p>
               <h3 class="event-title" data-i18n="ev3_title">The Golden Glow</h3>
-              <p class="event-desc" data-i18n="ev3_desc">A sunlit celebration of turmeric, marigold petals, playful splashes, and joyful blessings.</p>
+              <p class="event-desc" data-i18n="ev3_desc">A golden splash of turmeric, marigold petals, and joyful blessings under the evening sky.</p>
               <dl class="event-meta">
-                <div><dt data-i18n="meta_time">Time</dt><dd data-i18n="ev3_time">10:30 AM Onwards</dd></div>
-                <div><dt data-i18n="meta_venue">Venue</dt><dd data-i18n="ev3_venue">Bablada Matha Courtyard, Kalaburagi</dd></div>
-                <div><dt data-i18n="meta_attire">Attire</dt><dd data-i18n="ev3_attire">Sunlit Yellows, Marigold &amp; Breezy Ethnic Wear</dd></div>
+                <div><dt data-i18n="lbl_time">Time</dt><dd data-i18n="ev3_time">5:30 PM onwards</dd></div>
+                <div><dt data-i18n="lbl_venue">Venue</dt><dd data-i18n="ev3_venue">To be announced</dd></div>
+                <div><dt data-i18n="lbl_address">Address</dt><dd data-i18n="ev3_addr">Kalaburagi (Gulbarga), Karnataka</dd></div>
+                <div><dt data-i18n="lbl_attire">Attire</dt><dd data-i18n="ev3_attire">Shades of Marigold, Mustard &amp; Sunshine Yellow</dd></div>
               </dl>
+              <p class="event-note" data-i18n="ev3_note">Come dressed in yellow and ready to be drenched in turmeric and laughter.</p>
               <div class="event-actions">
-                <button type="button" class="event-btn btn-terracotta" data-dress-key="ev3" data-i18n="btn_dress">Dress Code Note</button>
-                <a class="event-btn btn-outline-sage" target="_blank" rel="noopener" href="https://maps.google.com/?q=Bablada+Matha+Kalaburagi" data-i18n="btn_maps">View on Google Maps</a>
+                <button type="button" class="event-btn filled dress-trigger" data-event-key="ev3" data-i18n="btn_dress">Show Me the Dress Code</button>
+                <span class="event-btn outlined disabled" data-i18n="btn_loc_tbd">Location Link — To Be Shared</span>
               </div>
             </div>
           </article>
-          <span class="timeline-motif" aria-hidden="true">☀</span>
+          <div class="path-motif" title="The Golden Glow" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke="#C89328" stroke-width="1.5" stroke-linecap="round">
+              <circle cx="18" cy="18" r="4.2" fill="#E3B341" stroke="#C89328" />
+              <path d="M18 7 V11 M18 25 V29 M7 18 H11 M25 18 H29 M10.2 10.2 L13 13 M23 23 L25.8 25.8 M25.8 10.2 L23 13 M13 23 L10.2 25.8" />
+            </svg>
+          </div>
         </div>
 
-        <!-- Event 4: Muhurtha -->
-        <div class="event-row right">
-          <span class="timeline-motif" aria-hidden="true">❖</span>
-          <article class="event-card tint-ivory featured-card event-bg-muhurtha">
+        <!-- Event 4: Muhurtham -->
+        <div class="event-row right fade-in">
+          <div class="path-motif" title="Muhurtham" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 14 C15 10, 11 9, 10 12 C12 13, 15 14, 18 14 Z" stroke="#6B7D67" fill="#6B7D67" fill-opacity="0.25" />
+              <path d="M18 14 C21 10, 25 9, 26 12 C24 13, 21 14, 18 14 Z" stroke="#6B7D67" fill="#6B7D67" fill-opacity="0.25" />
+              <ellipse cx="18" cy="11.5" rx="3.2" ry="3.8" stroke="#BD846D" fill="#F7ECE4" />
+              <path d="M13 15 H23 L21.5 18 C25 20, 25 26, 21 28 H15 C11 26, 11 20, 14.5 18 Z" stroke="#732C3F" fill="#BD846D" fill-opacity="0.2" />
+              <circle cx="18" cy="22.5" r="1.3" fill="#732C3F" />
+            </svg>
+          </div>
+          <article class="event-card tint-mulberry event-bg-4">
             <div class="card-inner">
-              <p class="event-date-cap" data-i18n="ev4_date">12 February 2027</p>
-              <h3 class="event-title" data-i18n="ev4_title">Muhurtha</h3>
-              <p class="event-desc" data-i18n="ev4_desc">The sacred moment of tying the Mangalasutra amidst Vedic chants and akshate showers.</p>
+              <p class="event-date-cap" data-i18n="ev4_date">Friday, 12 February 2027 &bull; Main Ceremony</p>
+              <h3 class="event-title" data-i18n="ev4_title">Muhurtham</h3>
+              <p class="event-desc" data-i18n="ev4_desc">The sacred morning hour when two souls and two families unite in traditional splendour.</p>
               <dl class="event-meta">
-                <div><dt data-i18n="meta_time">Time</dt><dd data-i18n="ev4_time">9:23 AM (Auspicious Lagna)</dd></div>
-                <div><dt data-i18n="meta_venue">Venue</dt><dd data-i18n="ev4_venue">Bablada Matha, Kalaburagi</dd></div>
-                <div><dt data-i18n="meta_attire">Attire</dt><dd data-i18n="ev4_attire">Classic Silk Sarees &amp; Veshti / Traditional Kurta</dd></div>
+                <div><dt data-i18n="lbl_time">Time</dt><dd data-i18n="ev4_time">9:23 AM</dd></div>
+                <div><dt data-i18n="lbl_venue">Venue</dt><dd data-i18n="ev4_venue">Babalad Math</dd></div>
+                <div><dt data-i18n="lbl_address">Address</dt><dd data-i18n="ev4_addr">GV25+V3F, Bablad, Kalaburagi 585316</dd></div>
+                <div><dt data-i18n="lbl_attire">Attire</dt><dd data-i18n="ev4_attire">Traditional Indian Silks &amp; Festive Ethnic Wear</dd></div>
               </dl>
+              <p class="event-note" data-i18n="ev4_note">Your blessings at the auspicious Muhurtham hour mean the world to us.</p>
               <div class="event-actions">
-                <button type="button" class="event-btn btn-terracotta" data-dress-key="ev4" data-i18n="btn_dress">Dress Code Note</button>
-                <a class="event-btn btn-outline-sage" target="_blank" rel="noopener" href="https://maps.google.com/?q=Bablada+Matha+Kalaburagi" data-i18n="btn_maps">View on Google Maps</a>
+                <button type="button" class="event-btn filled dress-trigger" data-event-key="ev4" data-i18n="btn_dress">Show Me the Dress Code</button>
+                <a href="https://maps.google.com/?q=GV25%2BV3F,+Bablad,+Karnataka+585316" target="_blank" rel="noopener noreferrer" class="event-btn outlined" data-i18n="btn_loc">Show Me the Location</a>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- Event 5: The Wedding Celebration (Kannada: ಆರತಕ್ಷತೆ) -->
-        <div class="event-row left">
-          <article class="event-card tint-blush event-bg-celebration">
+        <!-- Event 5: The Wedding Celebration / ಆರತಕ್ಷತೆ -->
+        <div class="event-row left fade-in">
+          <article class="event-card tint-sage event-bg-5">
             <div class="card-inner">
-              <p class="event-date-cap" data-i18n="ev5_date">12 February 2027</p>
+              <p class="event-date-cap" data-i18n="ev5_date">Friday, 12 February 2027</p>
               <h3 class="event-title" data-i18n="ev5_title">The Wedding Celebration</h3>
-              <p class="event-desc" data-i18n="ev5_desc">Join us to shower your blessings on the newlyweds followed by a grand traditional feast.</p>
+              <p class="event-desc" data-i18n="ev5_desc">A hearty wedding feast, warm conversations, and celebrations with everyone we love.</p>
               <dl class="event-meta">
-                <div><dt data-i18n="meta_time">Time</dt><dd data-i18n="ev5_time">12:00 PM Onwards</dd></div>
-                <div><dt data-i18n="meta_venue">Venue</dt><dd data-i18n="ev5_venue">Bablada Matha, Kalaburagi</dd></div>
-                <div><dt data-i18n="meta_attire">Attire</dt><dd data-i18n="ev5_attire">Festive Indian Couture &amp; Traditional Elegance</dd></div>
+                <div><dt data-i18n="lbl_time">Time</dt><dd data-i18n="ev5_time">12:30 PM onwards</dd></div>
+                <div><dt data-i18n="lbl_venue">Venue</dt><dd data-i18n="ev5_venue">Babalad Math</dd></div>
+                <div><dt data-i18n="lbl_address">Address</dt><dd data-i18n="ev5_addr">GV25+V3F, Bablad, Kalaburagi 585316</dd></div>
+                <div><dt data-i18n="lbl_attire">Attire</dt><dd data-i18n="ev5_attire">Festive Indian Wear — Silks, Kurtas &amp; Classic Ethnic</dd></div>
               </dl>
+              <p class="event-note" data-i18n="ev5_note">Join us for lunch, photos, and heartfelt toasts right after the ceremony.</p>
               <div class="event-actions">
-                <button type="button" class="event-btn btn-terracotta" data-dress-key="ev5" data-i18n="btn_dress">Dress Code Note</button>
-                <a class="event-btn btn-outline-sage" target="_blank" rel="noopener" href="https://maps.google.com/?q=Bablada+Matha+Kalaburagi" data-i18n="btn_maps">View on Google Maps</a>
+                <button type="button" class="event-btn filled dress-trigger" data-event-key="ev5" data-i18n="btn_dress">Show Me the Dress Code</button>
+                <a href="https://maps.google.com/?q=GV25%2BV3F,+Bablad,+Karnataka+585316" target="_blank" rel="noopener noreferrer" class="event-btn outlined" data-i18n="btn_loc">Show Me the Location</a>
               </div>
             </div>
           </article>
-          <span class="timeline-motif" aria-hidden="true">✧</span>
+          <div class="path-motif" title="The Wedding Celebration" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8 C20.5 11.5, 20.5 15, 18 17 C15.5 15, 15.5 11.5, 18 8 Z" stroke="#C89328" fill="#E3B341" fill-opacity="0.45" />
+              <path d="M9 20 C11 26, 25 26, 27 20 Q18 22.5 9 20 Z" stroke="#732C3F" fill="#BD846D" fill-opacity="0.25" />
+              <path d="M14 27 H22" stroke="#6B7D67" />
+            </svg>
+          </div>
         </div>
 
         <!-- Event 6: Evening Soirée -->
-        <div class="event-row right">
-          <span class="timeline-motif" aria-hidden="true">✦</span>
-          <article class="event-card tint-sage event-bg-soiree">
+        <div class="event-row right fade-in">
+          <div class="path-motif" title="Evening Soirée" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22.5 23.5 A8 8 0 1 1 15 10.5 A6.2 6.2 0 1 0 22.5 23.5 Z" stroke="#732C3F" fill="#732C3F" fill-opacity="0.15" />
+              <path d="M24 10 V14 M22 12 H26" stroke="#BD846D" />
+              <circle cx="26.5" cy="17.5" r="1.1" fill="#6B7D67" stroke="none" />
+            </svg>
+          </div>
+          <article class="event-card tint-blush event-bg-6">
             <div class="card-inner">
-              <p class="event-date-cap" data-i18n="ev6_date">12 February 2027</p>
+              <p class="event-date-cap" data-i18n="ev6_date">Sunday, 14 February 2027 &bull; Bengaluru</p>
               <h3 class="event-title" data-i18n="ev6_title">Evening Soirée</h3>
-              <p class="event-desc" data-i18n="ev6_desc">An enchanting evening of music, warm conversations, and celebratory dinner under the lights.</p>
+              <p class="event-desc" data-i18n="ev6_desc">An enchanting Valentine's evening reception in Bengaluru with music, dinner, and celebration.</p>
               <dl class="event-meta">
-                <div><dt data-i18n="meta_time">Time</dt><dd data-i18n="ev6_time">7:00 PM Onwards</dd></div>
-                <div><dt data-i18n="meta_venue">Venue</dt><dd data-i18n="ev6_venue">Kalaburagi (Venue TBA)</dd></div>
-                <div><dt data-i18n="meta_attire">Attire</dt><dd data-i18n="ev6_attire">Indo-Western Glamour &amp; Evening Elegance</dd></div>
+                <div><dt data-i18n="lbl_time">Time</dt><dd data-i18n="ev6_time">6:30 PM onwards</dd></div>
+                <div><dt data-i18n="lbl_venue">Venue</dt><dd data-i18n="ev6_venue">Sapthapadi Palace</dd></div>
+                <div><dt data-i18n="lbl_address">Address</dt><dd data-i18n="ev6_addr">Chord Rd, Rajaji Nagar, Bengaluru 560010</dd></div>
+                <div><dt data-i18n="lbl_attire">Attire</dt><dd data-i18n="ev6_attire">Evening Glam — Cocktail, Indo-Western or Rich Festive Wear</dd></div>
               </dl>
+              <p class="event-note" data-i18n="ev6_note">Bring your best smile and your favourite dance-floor energy.</p>
               <div class="event-actions">
-                <button type="button" class="event-btn btn-terracotta" data-dress-key="ev6" data-i18n="btn_dress">Dress Code Note</button>
-                <span class="event-btn btn-outline-muted" data-i18n="btn_loc_soon">Location Link — To Be Shared</span>
+                <button type="button" class="event-btn filled dress-trigger" data-event-key="ev6" data-i18n="btn_dress">Show Me the Dress Code</button>
+                <a href="https://www.google.com/maps/dir//Sapthapadi+Palace+and+Sapthagiri+Palace,+15%2F18,+Chord+Rd,+Rajaji+Nagar+Industrial+Town,+Rajajinagar,+Bengaluru,+Karnataka+560010/@12.9794666,77.5460341,16.75z/data=!4m17!1m7!3m6!1s0x3bae3dee4c0b3b17:0x4c479d9db0a17c4b!2sSapthapadi+Palace+and+Sapthagiri+Palace!8m2!3d12.979158!4d77.5486131!16s%2Fg%2F11cksjyzq0!4m8!1m0!1m5!1m1!1s0x3bae3dee4c0b3b17:0x4c479d9db0a17c4b!2m2!3d12.9791515!2d77.5486224!3e0?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="event-btn outlined" data-i18n="btn_loc">Show Me the Location</a>
               </div>
             </div>
           </article>
@@ -267,213 +339,308 @@
     </div>
   </section>
 
-  <!-- Merged Section: Our Story & Memories -->
-  <section id="story-memories" class="section gallery-section fade-in">
-    <div class="container narrow">
-      <p class="eyebrow-tag" data-i18n="story_eyebrow">How It All Began</p>
-      <h2 class="section-heading" data-i18n="story_memories_heading">Our Story &amp; Memories</h2>
-      <p class="section-sub" data-i18n="story_memories_sub">A few chapters that led us to forever, and our favourite frames along the way.</p>
-
-      <div class="story-grid">
-        <div class="story-card">
-          <span class="story-step">01</span>
-          <h3 data-i18n="story1_title">First Hello</h3>
-          <p data-i18n="story1_desc">What started as a simple introduction quickly turned into endless conversations, shared laughter, and an effortless connection.</p>
-        </div>
-        <div class="story-card">
-          <span class="story-step">02</span>
-          <h3 data-i18n="story2_title">The Promise</h3>
-          <p data-i18n="story2_desc">With our families' blessings and hearts full of gratitude, we celebrated our engagement and chose each other for every tomorrow.</p>
-        </div>
-        <div class="story-card">
-          <span class="story-step">03</span>
-          <h3 data-i18n="story3_title">Forever Begins</h3>
-          <p data-i18n="story3_desc">On 12 February 2027, we step into our newest chapter—and having you beside us makes it truly complete.</p>
-        </div>
+  <!-- ================= OUR MEMORIES (MOVED ABOVE TRAVEL NOTE) ================= -->
+  <section id="gallery" class="section">
+    <div class="container narrow fade-in">
+      <div class="section-header">
+        <p class="section-eyebrow" data-i18n="gallery_eyebrow">Captured Moments</p>
+        <h2 class="section-heading" data-i18n="gallery_heading">Our Memories</h2>
+        <p class="section-sub" data-i18n="gallery_sub">Swipe or tap the top card to flip through our favourite moments</p>
       </div>
 
-      <div class="floral-rule story-divider" aria-hidden="true">✿</div>
-      <p class="section-sub" data-i18n="gallery_sub">Tap or swipe the top card to shuffle through our favourite frames.</p>
-
-      <div class="album-tabs" role="tablist" aria-label="Photo albums">
-        <button type="button" class="album-tab active" data-album="prewedding" data-i18n="album_prewedding">Pre-Wedding</button>
-        <button type="button" class="album-tab" data-album="engagement" data-i18n="album_engagement">Engagement</button>
+      <div class="album-switcher" role="tablist" aria-label="Photo albums">
+        <button type="button" class="album-tab active" data-album="traditional" role="tab" aria-selected="true" data-i18n="album_traditional">Traditional</button>
+        <button type="button" class="album-tab" data-album="pottery" role="tab" aria-selected="false" data-i18n="album_pottery">Pottery Studio</button>
+        <button type="button" class="album-tab" data-album="engagement" role="tab" aria-selected="false" data-i18n="album_engagement">Engagement</button>
       </div>
 
       <div class="card-stack-stage">
-        <div id="photoCardStack" class="photo-card-stack"></div>
+        <div id="photoStack" class="photo-stack" aria-live="polite"></div>
       </div>
 
       <div class="stack-controls">
-        <button type="button" id="prevCardBtn" class="stack-nav-btn" data-i18n="stack_prev">← Prev</button>
-        <span id="cardCounter" class="card-counter">1 / 5</span>
-        <button type="button" id="nextCardBtn" class="stack-nav-btn" data-i18n="stack_next">Next →</button>
+        <button type="button" id="prevCardBtn" class="stack-btn" aria-label="Previous photo">&larr;</button>
+        <span id="stackCounter" class="stack-counter">1 / 7</span>
+        <button type="button" id="nextCardBtn" class="stack-btn" aria-label="Next photo">&rarr;</button>
+        <button type="button" id="expandCardBtn" class="stack-btn expand-btn" aria-label="View full screen" title="View Full Screen">&#9974;</button>
       </div>
     </div>
   </section>
 
-  <!-- Disposable Camera (Directly After Merged Story & Memories) -->
-  <section id="camera" class="section camera-section fade-in">
-    <div class="container narrow">
+  <!-- ================= DISPOSABLE CAMERA (GUEST PHOTO DROP) ================= -->
+  <section id="camera" class="section camera-section">
+    <div class="container narrow fade-in">
       <div class="camera-card">
-        <div class="camera-top-strip">
-          <span class="camera-badge" data-i18n="cam_badge">35mm Guest Film</span>
-          <span class="camera-dot" aria-hidden="true"></span>
+        <div class="camera-badge" aria-hidden="true">
+          <span class="camera-lens"></span>
+          <span>#Sanmesh Film Roll</span>
         </div>
-        <p class="eyebrow-tag" data-i18n="cam_eyebrow">Be Our Photographer</p>
-        <h2 class="section-heading" data-i18n="cam_heading">Disposable Camera</h2>
-        <p class="section-sub" data-i18n="cam_sub">Snap candid moments or pick photos from your phone—they go straight into our wedding album!</p>
 
-        <div class="camera-form">
-          <div class="underline-field">
-            <label for="camGuestName" data-i18n="cam_name_label">Your Name (Optional)</label>
-            <input type="text" id="camGuestName" placeholder="e.g., Priya &amp; Rahul" />
-          </div>
+        <p class="section-eyebrow" data-i18n="cam_eyebrow">Guest Disposable Camera</p>
+        <h2 class="section-heading" data-i18n="cam_heading">Capture the Celebration</h2>
+        <p class="camera-copy" data-i18n="cam_copy">
+          Snap candid moments on your phone and drop them straight into our wedding Drive album — we'd love to see the celebrations through your eyes!
+        </p>
 
+        <div class="camera-controls">
+          <!-- Opens mobile camera directly on smartphones -->
+          <label for="cameraCaptureInput" class="event-btn filled camera-btn" data-i18n="cam_snap_btn">
+            &#128247; Take a Photo
+          </label>
           <input type="file" id="cameraCaptureInput" accept="image/*" capture="environment" hidden />
-          <input type="file" id="galleryPickInput" accept="image/*" multiple hidden />
 
-          <div class="camera-btn-row">
-            <button type="button" id="openCameraBtn" class="btn-sage camera-btn" data-i18n="cam_snap_btn">📷 Take a Photo</button>
-            <button type="button" id="openGalleryBtn" class="camera-btn btn-outline-mulberry" data-i18n="cam_gallery_btn">🖼 Upload from Gallery</button>
-          </div>
+          <!-- Pick multiple photos from phone gallery -->
+          <label for="galleryPickerInput" class="event-btn outlined camera-btn" data-i18n="cam_pick_btn">
+            &#128444; Choose from Gallery
+          </label>
+          <input type="file" id="galleryPickerInput" accept="image/*" multiple hidden />
+        </div>
 
-          <div id="camPreviewWrap" class="cam-preview-wrap" hidden>
-            <div id="camPreviewGrid" class="cam-preview-grid"></div>
-            <button type="button" id="uploadPhotosBtn" class="btn-sage btn-submit" data-i18n="cam_upload_btn">Send to Our Wedding Album</button>
-          </div>
+        <!-- Selected Photo Preview & Upload Box -->
+        <div id="cameraPreviewBox" class="camera-preview-box" hidden>
+          <div id="cameraThumbs" class="camera-thumbs"></div>
+          <input
+            type="text"
+            id="cameraGuestName"
+            class="camera-name-input"
+            placeholder="Your name (optional, for photo credit)"
+          />
+          <button type="button" id="uploadPhotosBtn" class="pill-cta submit-pill" data-i18n="cam_upload_btn">
+            Upload to Wedding Drive
+          </button>
+          <p id="cameraStatus" class="camera-status" aria-live="polite"></p>
+        </div>
 
-          <p id="camStatus" class="cam-status" role="status" aria-live="polite"></p>
+        <p class="camera-fallback">
+          <span data-i18n="cam_or_drive">Or upload directly via</span>
+          <!-- EDIT: Replace with your shared Google Drive folder URL -->
+          <a id="directDriveLink" href="https://drive.google.com/" target="_blank" rel="noopener noreferrer" data-i18n="cam_drive_link">
+            Our Shared Google Drive Folder &rarr;
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OUR STORY (MOVED ABOVE TRAVEL NOTE) ================= -->
+  <section id="story" class="section">
+    <div class="container narrow fade-in">
+      <div class="section-header">
+        <p class="section-eyebrow" data-i18n="story_eyebrow">How It Began</p>
+        <h2 class="section-heading" data-i18n="story_heading">Our Story</h2>
+      </div>
+
+      <div class="story-list">
+        <div class="story-item">
+          <span class="story-tag" data-i18n="story1_tag">First Meeting</span>
+          <h3 data-i18n="story1_title">When Paths Crossed</h3>
+          <p data-i18n="story1_body">Add a short memory about how Sanjana and Sangamesh first met or were introduced.</p>
+        </div>
+        <div class="story-item">
+          <span class="story-tag" data-i18n="story2_tag">The Yes</span>
+          <h3 data-i18n="story2_title">Two Families, One Heart</h3>
+          <p data-i18n="story2_body">Add a line about the moment you both knew this journey was meant to be.</p>
+        </div>
+        <div class="story-item">
+          <span class="story-tag" data-i18n="story3_tag">February 2027</span>
+          <h3 data-i18n="story3_title">Forever Begins</h3>
+          <p data-i18n="story3_body">Surrounded by our loved ones in Kalaburagi and Bengaluru, we step into our new chapter.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Outstation Travel Advisory (Directly Above RSVP) -->
-  <section id="travel" class="section fade-in">
-    <div class="container narrow">
+  <!-- ================= TRAVEL NOTE (JUST ABOVE RSVP) ================= -->
+  <section id="travel" class="section">
+    <div class="container narrow fade-in">
       <div class="travel-card">
-        <p class="eyebrow-tag light" data-i18n="travel_eyebrow">Outstation Travel Advisory</p>
-        <h2 class="section-heading light" data-i18n="travel_heading">Plan Your Journey</h2>
-        <p class="travel-desc" data-i18n="travel_desc">Indian Railways opens reservations 60 days in advance. If you are travelling to Kalaburagi by train, please mark these booking dates:</p>
-        <div class="travel-dates">
-          <div class="travel-box">
-            <span class="travel-sub" data-i18n="travel_onward_label">For Arrival on 09–10 Feb 2027</span>
-            <strong class="travel-date" data-i18n="travel_onward_date">Book on 09 Dec 2026</strong>
+        <p class="section-eyebrow" data-i18n="travel_eyebrow">For Our Outstation Guests</p>
+        <h2 class="section-heading" data-i18n="travel_heading">A Gentle Travel Note</h2>
+        <p class="travel-copy" data-i18n="travel_copy">
+          Since train tickets to Kalaburagi (Gulbarga) fill up quickly once reservations open, we kindly request our outstation guests to book their tickets early:
+        </p>
+
+        <div class="travel-grid">
+          <div class="travel-pill">
+            <span class="travel-when" data-i18n="travel_early_lbl">Attending The Golden Glow &amp; The Henna Affair</span>
+            <strong data-i18n="travel_early_date">Book by 09 December 2026</strong>
           </div>
-          <div class="travel-box">
-            <span class="travel-sub" data-i18n="travel_return_label">For Return on 12–13 Feb 2027</span>
-            <strong class="travel-date" data-i18n="travel_return_date">Book on 12 Dec 2026</strong>
+          <div class="travel-pill">
+            <span class="travel-when" data-i18n="travel_main_lbl">Attending Muhurtham &amp; Wedding Only</span>
+            <strong data-i18n="travel_main_date">Book by 12 December 2026</strong>
           </div>
         </div>
-        <p class="travel-foot" data-i18n="travel_foot">Nearest Railway Station: Kalaburagi (KLBG) • Nearest Airport: Kalaburagi Airport (GBI)</p>
-        <a href="#rsvp" class="btn-ivory" data-i18n="travel_cta">Share Travel Details in RSVP</a>
+
+        <p class="travel-sub" data-i18n="travel_sub">
+          Please share your travel plans in the RSVP below so we can arrange your stay and local transfers comfortably.
+        </p>
+        <a href="#rsvp" class="pill-cta travel-link" data-i18n="travel_cta">Confirm Attendance &amp; Travel in RSVP &darr;</a>
       </div>
     </div>
   </section>
 
-  <!-- Interactive RSVP -->
-  <section id="rsvp" class="section fade-in">
-    <div class="container narrow">
-      <div class="rsvp-paper-card">
-        <div class="rsvp-watermark" aria-hidden="true">RSVP</div>
-        <p class="eyebrow-tag" data-i18n="rsvp_eyebrow">Kindly Respond</p>
-        <h2 class="section-heading" data-i18n="rsvp_heading">Be Our Guest</h2>
-        <div class="floral-rule">✿</div>
-        <p class="section-sub" data-i18n="rsvp_sub">Let us know which celebrations you'll be joining so we can host you warmly.</p>
+  <!-- ================= RSVP SECTION ================= -->
+  <section id="rsvp" class="section">
+    <div class="container narrow fade-in">
+      <div class="rsvp-header">
+        <span class="rsvp-watermark" aria-hidden="true">RSVP</span>
+        <div class="floral-divider" aria-hidden="true">&#10047;</div>
+        <p class="rsvp-intro" data-i18n="rsvp_intro">We would love to know if you will be present for the events.</p>
+      </div>
 
-        <form id="rsvpForm" class="rsvp-form">
-          <div class="form-two-col">
-            <div class="underline-field">
-              <label for="guestName" data-i18n="rsvp_name">Your Full Name *</label>
-              <input type="text" id="guestName" required placeholder="e.g., Ananya Sharma" />
-            </div>
-            <div class="underline-field">
-              <label for="guestCount" data-i18n="rsvp_guests">Number of Guests *</label>
-              <select id="guestCount">
-                <option value="1">1</option>
-                <option value="2" selected>2</option>
-                <option value="3">3</option>
-                <option value="4">4</option>
-                <option value="5+">5+</option>
-              </select>
-            </div>
+      <form id="rsvpForm" class="rsvp-card">
+        <div class="field-group">
+          <label for="guestName" data-i18n="rsvp_who">WHO *</label>
+          <input type="text" id="guestName" placeholder="Your full name(s)" required />
+        </div>
+
+        <div class="field-group">
+          <label for="guestContact" data-i18n="rsvp_contact">EMAIL OR PHONE</label>
+          <input type="text" id="guestContact" placeholder="For updates" />
+        </div>
+
+        <div class="field-group">
+          <label for="guestsCount" data-i18n="rsvp_guests">NUMBER OF GUESTS</label>
+          <input type="number" id="guestsCount" min="1" max="15" value="1" />
+        </div>
+
+        <div class="field-group">
+          <label data-i18n="rsvp_which">WHICH CELEBRATIONS?</label>
+          <div class="celebration-grid">
+            <label class="celebration-tile">
+              <input type="checkbox" name="eventsAttending" value="Bale Shastra (Tue, 9 Feb Morning)" />
+              <span class="tile-text">
+                <strong data-i18n="ev1_title">Bale Shastra</strong>
+                <small data-i18n="tile_ev1_date">Tue, 9 Feb 2027 (Morning)</small>
+              </span>
+            </label>
+
+            <label class="celebration-tile">
+              <input type="checkbox" name="eventsAttending" value="The Henna Affair (Tue, 9 Feb Evening)" />
+              <span class="tile-text">
+                <strong data-i18n="ev2_title">The Henna Affair</strong>
+                <small data-i18n="tile_ev2_date">Tue, 9 Feb 2027 (Evening)</small>
+              </span>
+            </label>
+
+            <label class="celebration-tile">
+              <input type="checkbox" name="eventsAttending" value="The Golden Glow (Wed, 10 Feb)" />
+              <span class="tile-text">
+                <strong data-i18n="ev3_title">The Golden Glow</strong>
+                <small data-i18n="tile_ev3_date">Wed, 10 Feb 2027</small>
+              </span>
+            </label>
+
+            <label class="celebration-tile">
+              <input type="checkbox" name="eventsAttending" value="Muhurtham & Wedding Celebration (Fri, 12 Feb)" checked />
+              <span class="tile-text">
+                <strong data-i18n="tile_ev4_title">Muhurtham &amp; Wedding</strong>
+                <small data-i18n="tile_ev4_date">Fri, 12 Feb 2027</small>
+              </span>
+            </label>
+
+            <label class="celebration-tile full-span">
+              <input type="checkbox" name="eventsAttending" value="Evening Soirée, Bengaluru (Sun, 14 Feb)" />
+              <span class="tile-text">
+                <strong data-i18n="ev6_title">Evening Soirée</strong>
+                <small data-i18n="tile_ev6_date">Sun, 14 Feb 2027 • Bengaluru</small>
+              </span>
+            </label>
           </div>
+        </div>
 
-          <div class="field-block">
-            <span class="block-label" data-i18n="rsvp_attendance">Will you be attending?</span>
-            <div class="seal-cards-grid">
-              <button type="button" class="seal-card active" data-attend="Joyfully Accepts">
-                <span class="wax-seal mulberry">S&amp;S</span>
-                <span class="seal-title" data-i18n="rsvp_yes">Joyfully Accepts</span>
-                <span class="seal-sub" data-i18n="rsvp_yes_sub">Can't wait to celebrate!</span>
-              </button>
-              <button type="button" class="seal-card" data-attend="Regretfully Declines">
-                <span class="wax-seal rosegold">♥</span>
-                <span class="seal-title" data-i18n="rsvp_no">Sending Blessings</span>
-                <span class="seal-sub" data-i18n="rsvp_no_sub">Celebrating from afar</span>
-              </button>
-            </div>
+        <div class="field-group">
+          <label for="travelStatus" data-i18n="rsvp_travel">OUTSTATION TRAVEL / TRAIN BOOKING</label>
+          <select id="travelStatus">
+            <option value="Local guest (no train needed)">Local guest (no train needed)</option>
+            <option value="Will book by 09 Dec 2026 (attending The Golden Glow & The Henna Affair)">Will book by 09 Dec 2026 (attending The Golden Glow &amp; The Henna Affair)</option>
+            <option value="Will book by 12 Dec 2026 (attending Wedding)">Will book by 12 Dec 2026 (attending Wedding)</option>
+            <option value="Already booked / Travelling by road">Already booked / Travelling by road</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="danceSong" data-i18n="rsvp_song">SONG THAT WILL GET YOU ON THE DANCE FLOOR</label>
+          <input type="text" id="danceSong" placeholder="Title and artist — we will take this as a promise" />
+        </div>
+
+        <div class="field-group">
+          <label for="guestNote" data-i18n="rsvp_note">MESSAGE TO THE COUPLE</label>
+          <textarea id="guestNote" rows="3" placeholder="Leave a little note for our digital guestbook..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label data-i18n="rsvp_joining">WILL YOU BE JOINING US?</label>
+          <input type="hidden" id="attendanceValue" value="Count us in (We'll be there)" />
+          <div class="seal-grid">
+            <button type="button" class="seal-card active" data-value="Count us in (We'll be there)">
+              <span class="wax-seal sage-seal">S&amp;S</span>
+              <strong data-i18n="seal_yes">Count us in</strong>
+              <small data-i18n="seal_yes_sub">We'll be there</small>
+            </button>
+
+            <button type="button" class="seal-card" data-value="From afar (Celebrating in spirit)">
+              <span class="wax-seal berry-seal">&#9790;</span>
+              <strong data-i18n="seal_no">From afar</strong>
+              <small data-i18n="seal_no_sub">Celebrating with you in spirit</small>
+            </button>
           </div>
+        </div>
 
-          <div class="field-block" id="eventsSelectBlock">
-            <span class="block-label" data-i18n="rsvp_events_label">Select Celebrations You'll Attend</span>
-            <div class="event-tiles-grid">
-              <label class="event-tile"><input type="checkbox" name="events" value="Bale Shastra" checked /><span class="tile-title" data-i18n="ev1_title">Bale Shastra</span><span class="tile-date">10 Feb</span></label>
-              <label class="event-tile"><input type="checkbox" name="events" value="The Henna Affair" checked /><span class="tile-title" data-i18n="ev2_title">The Henna Affair</span><span class="tile-date">10 Feb</span></label>
-              <label class="event-tile"><input type="checkbox" name="events" value="The Golden Glow" checked /><span class="tile-title" data-i18n="ev3_title">The Golden Glow</span><span class="tile-date">11 Feb</span></label>
-              <label class="event-tile"><input type="checkbox" name="events" value="Muhurtha" checked /><span class="tile-title" data-i18n="ev4_title">Muhurtha</span><span class="tile-date">12 Feb</span></label>
-              <label class="event-tile"><input type="checkbox" name="events" value="The Wedding Celebration" checked /><span class="tile-title" data-i18n="ev5_title">The Wedding Celebration</span><span class="tile-date">12 Feb</span></label>
-              <label class="event-tile"><input type="checkbox" name="events" value="Evening Soirée" checked /><span class="tile-title" data-i18n="ev6_title">Evening Soirée</span><span class="tile-date">12 Feb</span></label>
-            </div>
-          </div>
+        <div class="field-group">
+          <label for="whatsappTarget" data-i18n="rsvp_wa">SEND WHATSAPP REPLY TO</label>
+          <select id="whatsappTarget">
+            <option value="916360729187">Contact 1 (+91 63607 29187)</option>
+            <option value="918431046448">Contact 2 (+91 84310 46448)</option>
+          </select>
+        </div>
 
-          <div class="underline-field">
-            <label for="travelMode" data-i18n="rsvp_travel">Arrival &amp; Stay Notes</label>
-            <select id="travelMode">
-              <option value="Local Guest (Kalaburagi)" data-i18n="tr_local">Local Guest (Kalaburagi)</option>
-              <option value="Arriving by Train" data-i18n="tr_train">Arriving by Train</option>
-              <option value="Arriving by Car / Bus" data-i18n="tr_road">Arriving by Car / Bus</option>
-              <option value="Arriving by Flight" data-i18n="tr_flight">Arriving by Flight</option>
-            </select>
-          </div>
+        <div class="rsvp-submit-wrap">
+          <button type="submit" class="pill-cta submit-pill" data-i18n="rsvp_send">Send Reply</button>
+          <p class="alt-form-note">
+            <span data-i18n="rsvp_or_form">Prefer a form?</span>
+            <a href="https://forms.google.com" target="_blank" rel="noopener noreferrer" data-i18n="rsvp_google_form">Submit via Google Form instead</a>
+          </p>
+        </div>
+      </form>
 
-          <div class="underline-field">
-            <label for="guestMessage" data-i18n="rsvp_msg">Wishes for the Couple</label>
-            <textarea id="guestMessage" rows="2" placeholder="Write a warm note..."></textarea>
-          </div>
-
-          <button type="submit" class="btn-sage btn-submit" data-i18n="rsvp_submit">Send RSVP via WhatsApp</button>
-        </form>
+      <div class="contacts-bar">
+        <p class="contacts-label" data-i18n="contacts_lbl">Need directions or assistance?</p>
+        <div class="contacts-list">
+          <a href="tel:+916360729187" class="contact-chip">&#9742; +91 63607 29187</a>
+          <a href="tel:+919071531379" class="contact-chip">&#9742; +91 90715 31379</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer (Sanjana First) -->
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
-    <p class="footer-kannada">ಶುಭಂ ಭವತು</p>
-    <p class="footer-names" data-i18n="footer_names">Sanjana &amp; Sangamesh</p>
-    <p class="footer-note" data-i18n="footer_note">12 February 2027 • Kalaburagi • #SanMeshForever</p>
+    <p class="footer-kannada">ಶುಭ ವಿವಾಹ</p>
+    <p class="footer-names">Sanjana &amp; Sangamesh</p>
+    <p class="footer-hashtag">#Sanmesh</p>
+    <p class="footer-note" data-i18n="footer_note">With love and gratitude, we can't wait to celebrate with you.</p>
   </footer>
 
-  <!-- Dress Code Modal -->
+  <!-- ================= DRESS CODE MODAL ================= -->
   <div id="dressModal" class="modal-backdrop" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="dressModalTitle">
-      <button type="button" class="modal-close" data-close-modal>&times;</button>
-      <h3 id="dressModalTitle" class="modal-title">Dress Code</h3>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="dressModalTitle">
+      <button type="button" id="closeModal" class="modal-close" aria-label="Close">&times;</button>
+      <p class="section-eyebrow" data-i18n="modal_eyebrow">Attire Note</p>
+      <h3 id="dressModalTitle" class="modal-title"></h3>
       <p id="dressModalBody" class="modal-body"></p>
     </div>
   </div>
 
-  <!-- Photo Lightbox Modal -->
+  <!-- ================= PHOTO LIGHTBOX MODAL ================= -->
   <div id="lightboxModal" class="modal-backdrop" hidden>
-    <div class="lightbox-card" role="dialog" aria-modal="true">
-      <button type="button" class="modal-close" data-close-modal>&times;</button>
-      <img id="lightboxImg" src="" alt="Wedding memory" />
+    <div class="lightbox-inner">
+      <button type="button" id="closeLightbox" class="modal-close lightbox-close" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
       <p id="lightboxCaption" class="lightbox-caption"></p>
     </div>
   </div>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js"></script>
 </body>
 </html>
