@@ -61,6 +61,18 @@ body.lang-kn .section-heading {
 body.lang-kn .event-title {
   font-size: clamp(1.35rem, 3.8vw, 1.75rem);
 }
+body.lang-kn .hero-names {
+  font-size: clamp(2rem, 5.5vw, 3.4rem);
+  line-height: 1.25;
+}
+
+body.lang-kn .script-name {
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+}
+
+body.lang-kn .footer-names {
+  font-size: clamp(1.7rem, 4.5vw, 2.3rem);
+}
 
 /* ================= COMPACT NAVBAR ================= */
 .navbar {
