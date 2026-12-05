@@ -62,7 +62,7 @@ body.lang-kn .event-title {
   font-size: clamp(1.35rem, 3.8vw, 1.75rem);
 }
 body.lang-kn .hero-names {
-  font-size: clamp(2rem, 5.5vw, 3.4rem);
+  font-size: clamp(1.5rem, 3.5vw, 2.3rem) !important;
   line-height: 1.25;
 }
 
