@@ -1703,3 +1703,105 @@ body.lang-kn .footer-names {
 
   .rsvp-card { padding: 1.6rem 1.15rem; }
 }
+
+/* ================= OPEN INVITATION COVER ================= */
+body.cover-open {
+  overflow: hidden;
+}
+
+.invite-cover {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: radial-gradient(circle at center, #FFF8EF 0%, #F7ECE4 80%);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.invite-cover.hidden {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+}
+
+.cover-frame {
+  width: 100%;
+  max-width: 440px;
+  padding: 2.8rem 1.8rem;
+  text-align: center;
+  border: 1px solid rgba(189, 132, 109, 0.45);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 20px 50px rgba(54, 43, 41, 0.08);
+}
+
+.cover-seal {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 1.1rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #8C3B51 0%, var(--mulberry) 62%, var(--mulberry-dark) 100%);
+  color: var(--ivory);
+  font-family: "Libre Baskerville", serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 248, 239, 0.85);
+  box-shadow: 0 6px 18px rgba(87, 30, 46, 0.25), inset 0 0 0 3px rgba(189, 132, 109, 0.35);
+}
+
+.cover-kannada {
+  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
+  color: var(--sage);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.cover-names {
+  font-family: "Tangerine", cursive;
+  font-size: clamp(3rem, 9vw, 4.2rem);
+  font-weight: 700;
+  color: var(--mulberry);
+  line-height: 1.02;
+  margin-bottom: 0.6rem;
+}
+
+.cover-names span {
+  color: var(--sage);
+  font-weight: 400;
+}
+
+.cover-date {
+  font-style: italic;
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 1.8rem;
+}
+
+.cover-open-btn {
+  display: inline-block;
+  border: none;
+  border-radius: 999px;
+  background: var(--mulberry);
+  color: var(--white);
+  font-family: "Libre Baskerville", serif;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  padding: 0.82rem 2rem;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(115, 44, 63, 0.24);
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.cover-open-btn:hover {
+  background: var(--mulberry-dark);
+  transform: translateY(-2px);
+}
