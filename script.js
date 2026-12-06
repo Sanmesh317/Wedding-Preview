@@ -87,9 +87,9 @@ const translations = {
     travel_copy:
       "Since Indian Railways opens ticket reservations 60 days in advance, we recommend booking early for a smooth journey to Kalaburagi.",
     travel_early_lbl: "Attending Haldi & Mehendi",
-    travel_early_date: "Book by 09 December 2026",
+    travel_early_date: "Book by 10 December 2026",
     travel_main_lbl: "Attending Muhurtham & Wedding Only",
-    travel_main_date: "Book by 12 December 2026",
+    travel_main_date: "Book by 13 December 2026",
     travel_sub:
       "Please share your travel plans in the RSVP below so we can arrange your stay and local transfers comfortably.",
     travel_cta: "Confirm Attendance & Travel in RSVP ↓",
@@ -127,7 +127,8 @@ const translations = {
     rsvp_google_form: "Submit via Google Form instead",
     contacts_lbl: "Need directions or assistance?",
     modal_eyebrow: "Attire Inspiration",
-    footer_note: "With love and gratitude, we can't wait to celebrate with you."
+    footer_note:
+      "More than anything, we are grateful for the love and warmth you bring into our lives. Having you with us will make our day truly complete."
   },
   kn: {
     nav_events: "ಕಾರ್ಯಕ್ರಮಗಳು",
@@ -214,9 +215,9 @@ const translations = {
     travel_copy:
       "ಭಾರತೀಯ ರೈಲ್ವೆ 60 ದಿನಗಳ ಮುಂಚಿತವಾಗಿ ಟಿಕೆಟ್ ಕಾಯ್ದಿರಿಸುವಿಕೆಯನ್ನು ತೆರೆಯುವುದರಿಂದ, ಕಲಬುರಗಿ ಪ್ರಯಾಣಕ್ಕಾಗಿ ಮುಂಚಿತವಾಗಿ ಬುಕ್ ಮಾಡಲು ವಿನಂತಿ.",
     travel_early_lbl: "ಹಳದಿ ಮತ್ತು ಮೆಹಂದಿಗೆ ಆಗಮಿಸುವವರು",
-    travel_early_date: "09 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
+    travel_early_date: "10 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
     travel_main_lbl: "ಮುಹೂರ್ತ ಮತ್ತು ವಿವಾಹಕ್ಕೆ ಮಾತ್ರ ಆಗಮಿಸುವವರು",
-    travel_main_date: "12 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
+    travel_main_date: "13 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
     travel_sub:
       "ನಿಮ್ಮ ವಸತಿ ಮತ್ತು ಸ್ಥಳೀಯ ಪ್ರಯಾಣದ ವ್ಯವಸ್ಥೆಗಾಗಿ ಕೆಳಗಿನ RSVP ಯಲ್ಲಿ ನಿಮ್ಮ ಪ್ರಯಾಣದ ವಿವರಗಳನ್ನು ತಿಳಿಸಿ.",
     travel_cta: "RSVP ಯಲ್ಲಿ ಹಾಜರಾತಿ ಮತ್ತು ಪ್ರಯಾಣ ಖಚಿತಪಡಿಸಿ ↓",
@@ -254,7 +255,8 @@ const translations = {
     rsvp_google_form: "ಇಲ್ಲಿ ಗೂಗಲ್ ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ",
     contacts_lbl: "ದಾರಿ ಅಥವಾ ಸಹಾಯಕ್ಕಾಗಿ ಸಂಪರ್ಕಿಸಿ:",
     modal_eyebrow: "ಉಡುಗೆ ಸೂಚನೆ",
-    footer_note: "ಪ್ರೀತಿ ಮತ್ತು ಕೃತಜ್ಞತೆಯೊಂದಿಗೆ, ನಿಮ್ಮ ಆಗಮನಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದ್ದೇವೆ."
+    footer_note:
+      "ಎಲ್ಲದಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ, ನೀವು ನಮ್ಮ ಜೀವನದಲ್ಲಿ ತುಂಬಿರುವ ಪ್ರೀತಿ ಮತ್ತು ಆತ್ಮೀಯತೆಗೆ ನಾವು ಮನದುಂಬಿ ಕೃತಜ್ಞರಾಗಿದ್ದೇವೆ. ನಿಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ ನಮ್ಮ ಈ ಶುಭ ದಿನವನ್ನು ನಿಜವಾಗಿಯೂ ಪರಿಪೂರ್ಣಗೊಳಿಸುತ್ತದೆ."
   }
 };
 
@@ -324,27 +326,57 @@ const storyChapters = [
       { src: "images/our_story_pics/chapter_3/engagement_2.jpeg", caption: "Blessed by both families" },
       { src: "images/our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two families, one heart" },
       { src: "images/our_story_pics/chapter_3/engagement_3.jpeg", caption: "Celebrating what our hearts always knew" },
-      { src: "images/our_story_pics/chapter_3/engagement_4.jpeg", caption: "Officially #Sanmesh" }
+      { src: "images/our_story_pics/chapter_3/engagement_4.jpeg", caption: "A joyful new beginning" }
     ]
   }
 ];
 
-const dressDetails = {
-  en: {
-    ev1: { title: "Bale Shastra — Dress Code", body: "Traditional Ilkal Sarees for the ladies; optional coordinated traditional attire for the gents." },
-    ev2: { title: "Mehendi — Dress Code", body: "Anything other than Green! Pick vibrant pinks, peaches, yellows, pastels, or jewel tones so the bride's mehendi greens shine." },
-    ev3: { title: "Haldi — Dress Code", body: "Shades of Yellow for all guests — mustard, marigold, lemon, or pastel yellow in comfortable fabrics ready for turmeric." },
-    ev4: { title: "Muhurtham — Dress Code", body: "Traditional Indian silk sarees, kurtas, and festive wear." },
-    ev5: { title: "The Wedding Celebration — Dress Code", body: "Optional — wear whatever makes you feel festive and comfortable." },
-    ev6: { title: "Evening Soirée — Dress Code", body: "Optional — evening festive, cocktail, or traditional attire." }
+// =========================================================
+// 3. ATTIRE INSPIRATION PHOTOS PER EVENT
+// Upload your outfit pics to images/attire/ with these names
+// =========================================================
+const attireInspiration = {
+  ev1: {
+    title: { en: "Bale Shastra — Attire", kn: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ" },
+    images: [
+      { src: "images/attire/bale-ladies.jpg", label: "Ilkal Sarees (Ladies)" },
+      { src: "images/attire/bale-gents.jpg", label: "Traditional / Optional (Gents)" }
+    ]
   },
-  kn: {
-    ev1: { title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ", body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐಚ್ಛಿಕ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ." },
-    ev2: { title: "ಮೆಹಂದಿ — ಉಡುಗೆ", body: "ಹಸಿರು ಬಣ್ಣವನ್ನು ಹೊರತುಪಡಿಸಿ ಬೇರೆ ಯಾವುದೇ ಬಣ್ಣದ ಸುಂದರ ಉಡುಗೆ ಧರಿಸಿ." },
-    ev3: { title: "ಹಳದಿ — ಉಡುಗೆ", body: "ಎಲ್ಲಾ ಅತಿಥಿಗಳಿಗೆ ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆ — ಅರಿಶಿನದ ಸಂಭ್ರಮಕ್ಕೆ ಸೂಕ್ತವಾದ ಆರಾಮದಾಯಕ ಉಡುಗೆ." },
-    ev4: { title: "ಮುಹೂರ್ತ — ಉಡುಗೆ", body: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ ಮತ್ತು ಹಬ್ಬದ ಉಡುಗೆ." },
-    ev5: { title: "ವಿವಾಹ ಮಹೋತ್ಸವ — ಉಡುಗೆ", body: "ಐಚ್ಛಿಕ — ನಿಮಗೆ ಆರಾಮದಾಯಕ ಹಾಗೂ ಸಂಭ್ರಮದ ಉಡುಗೆ." },
-    ev6: { title: "ಸಂಜೆಯ ಸಂಭ್ರಮ — ಉಡುಗೆ", body: "ಐಚ್ಛಿಕ — ಸಂಜೆಯ ಪಾರ್ಟಿ ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ." }
+  ev2: {
+    title: { en: "Mehendi — Attire", kn: "ಮೆಹಂದಿ — ಉಡುಗೆ" },
+    images: [
+      { src: "images/attire/mehendi-ladies.jpg", label: "Vibrant Hues (Non-Green)" },
+      { src: "images/attire/mehendi-gents.jpg", label: "Festive Kurtas (Non-Green)" }
+    ]
+  },
+  ev3: {
+    title: { en: "Haldi — Attire", kn: "ಹಳದಿ — ಉಡುಗೆ" },
+    images: [
+      { src: "images/attire/haldi-ladies.jpg", label: "Shades of Yellow (Ladies)" },
+      { src: "images/attire/haldi-gents.jpg", label: "Shades of Yellow (Gents)" }
+    ]
+  },
+  ev4: {
+    title: { en: "Muhurtham — Attire", kn: "ಮುಹೂರ್ತ — ಉಡುಗೆ" },
+    images: [
+      { src: "images/attire/muhurtham-ladies.jpg", label: "Traditional Silk Sarees" },
+      { src: "images/attire/muhurtham-gents.jpg", label: "Traditional Indian Wear" }
+    ]
+  },
+  ev5: {
+    title: { en: "Wedding Celebration — Attire", kn: "ವಿವಾಹ ಮಹೋತ್ಸವ — ಉಡುಗೆ" },
+    images: [
+      { src: "images/attire/celebration-1.jpg", label: "Festive & Comfortable" },
+      { src: "images/attire/celebration-2.jpg", label: "Traditional / Optional" }
+    ]
+  },
+  ev6: {
+    title: { en: "Evening Soirée — Attire", kn: "ಸಂಜೆಯ ಸಂಭ್ರಮ — ಉಡುಗೆ" },
+    images: [
+      { src: "images/attire/reception-ladies.jpg", label: "Evening Festive / Cocktail" },
+      { src: "images/attire/reception-gents.jpg", label: "Formal / Indo-Western" }
+    ]
   }
 };
 
@@ -375,7 +407,7 @@ document.querySelectorAll(".lang-btn").forEach((btn) => {
 });
 
 // =========================================================
-// 3. ENVELOPE OPEN INVITATION + MUSIC AUTO-START & TOGGLE
+// 4. ENVELOPE OPEN INVITATION (SLOWER) + MUSIC AUTO-START
 // =========================================================
 const bgMusic = document.getElementById("bgMusic");
 const musicToggle = document.getElementById("musicToggle");
@@ -404,7 +436,7 @@ if (inviteCover && openInviteBtn) {
 
     setTimeout(() => {
       inviteCover.style.display = "none";
-    }, 1150);
+    }, 1750);
   });
 }
 
@@ -423,7 +455,7 @@ if (musicToggle && bgMusic) {
 }
 
 // =========================================================
-// 4. FALLING HERO GLITTER
+// 5. FALLING HERO GLITTER
 // =========================================================
 const glitterCanvas = document.getElementById("glitterCanvas");
 if (glitterCanvas) {
@@ -476,7 +508,7 @@ if (glitterCanvas) {
 }
 
 // =========================================================
-// 5. SCRATCH CARD + FLOWER CONFETTI BURST
+// 6. SCRATCH CARD + FLOWER CONFETTI BURST
 // =========================================================
 const scratchCanvas = document.getElementById("scratchCanvas");
 const revealFallbackBtn = document.getElementById("revealFallbackBtn");
@@ -581,7 +613,7 @@ if (revealFallbackBtn) {
 }
 
 // =========================================================
-// 6. LIVE COUNTDOWN TIMER (12 FEB 2027, 9:23 AM IST)
+// 7. LIVE COUNTDOWN TIMER (12 FEB 2027, 9:23 AM IST)
 // =========================================================
 const muhurthamTime = new Date("2027-02-12T09:23:00+05:30").getTime();
 
@@ -603,7 +635,7 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 
 // =========================================================
-// 7. REUSABLE POLAROID STACK HELPER (FOR STORY & PRE-WEDDING)
+// 8. REUSABLE POLAROID STACK HELPER
 // =========================================================
 const lightboxModal = document.getElementById("lightboxModal");
 const lightboxImg = document.getElementById("lightboxImg");
@@ -612,7 +644,7 @@ const lightboxCaption = document.getElementById("lightboxCaption");
 function openLightbox(item) {
   if (!item) return;
   lightboxImg.src = item.src;
-  lightboxCaption.textContent = item.caption;
+  lightboxCaption.textContent = item.caption || "";
   lightboxModal.hidden = false;
 }
 
@@ -673,7 +705,7 @@ function buildPolaroidStack(containerEl, counterEl, list, currentIndex, onCycle)
 }
 
 // =========================================================
-// 8. STORYBOOK LOVE STORY & CHAPTER MEMORIES
+// 9. STORYBOOK LOVE STORY & CHAPTER MEMORIES
 // =========================================================
 const storyEyebrowEl = document.getElementById("storyEyebrow");
 const storyTitleEl = document.getElementById("storyTitle");
@@ -733,7 +765,7 @@ document.getElementById("storyExpandBtn").addEventListener("click", () => {
 });
 
 // =========================================================
-// 9. SEPARATE PRE-WEDDING GALLERY (TRADITIONAL & POTTERY)
+// 10. SEPARATE PRE-WEDDING GALLERY (TRADITIONAL & POTTERY)
 // =========================================================
 const preWeddingAlbums = {
   traditional: [
@@ -746,13 +778,11 @@ const preWeddingAlbums = {
     { src: "images/Pre-Wedding_Traditional/DSC07316.jpg", caption: "Slow afternoons on the jhoola" }
   ],
   pottery: [
-    { src: "images/Pre-Wedding_Pottery/pottery_1.jpg", caption: "You + Me + Golden Hour = Everything" },
-    { src: "images/Pre-Wedding_Pottery/pottery_2.jpg", caption: "Closer to you is my favourite place to be" },
-    { src: "images/Pre-Wedding_Pottery/pottery_3.jpg", caption: "Before the clay and the chaos—just the two of us" },
-    { src: "images/Pre-Wedding_Pottery/pottery_4.jpg", caption: "Clay on our hands, butterflies in our hearts" },
-    { src: "images/Pre-Wedding_Pottery/pottery_5.jpg", caption: "Spinning into forever with my favourite partner" },
-    { src: "images/Pre-Wedding_Pottery/pottery_6.jpg", caption: "Forget the pottery—you're my favourite" },
-    { src: "images/Pre-Wedding_Pottery/pottery_7.jpg", caption: "Right where I belong—covered in clay and wrapped in your arms" }
+    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-1.jpg", caption: "Shaping forever, one spin at a time" },
+    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-2.jpg", caption: "Clay on our hands, smiles on our faces" },
+    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-3.jpg", caption: "Moulded together in love" },
+    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-4.jpg", caption: "Messy hands, happy hearts" },
+    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-5.jpg", caption: "Our little masterpiece" }
   ]
 };
 
@@ -802,18 +832,33 @@ applyLanguage(currentLang);
 renderPreWeddingStack();
 
 // =========================================================
-// 10. DRESS CODE MODAL
+// 11. ATTIRE INSPIRATION PHOTO MODAL
 // =========================================================
 const dressModal = document.getElementById("dressModal");
 const dressModalTitle = document.getElementById("dressModalTitle");
-const dressModalBody = document.getElementById("dressModalBody");
+const dressModalImages = document.getElementById("dressModalImages");
 
 document.querySelectorAll(".dress-trigger").forEach((btn) => {
   btn.addEventListener("click", () => {
     const key = btn.dataset.eventKey;
-    const info = dressDetails[currentLang][key] || dressDetails.en[key];
-    dressModalTitle.textContent = info.title;
-    dressModalBody.textContent = info.body;
+    const info = attireInspiration[key];
+    if (!info) return;
+
+    dressModalTitle.textContent = info.title[currentLang] || info.title.en;
+    dressModalImages.innerHTML = info.images
+      .map(
+        (img) => `
+          <div class="dress-photo-card">
+            <div class="dress-photo-frame">
+              <img src="${img.src}" alt="${img.label}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <span class="dress-photo-placeholder" style="display:none;">Upload<br/>${img.src}</span>
+            </div>
+            <p class="dress-photo-label">${img.label}</p>
+          </div>
+        `
+      )
+      .join("");
+
     dressModal.hidden = false;
   });
 });
@@ -824,7 +869,7 @@ dressModal.addEventListener("click", (e) => {
 });
 
 // =========================================================
-// 11. SHARE BUTTON
+// 12. SHARE BUTTON
 // =========================================================
 document.getElementById("shareBtn").addEventListener("click", async () => {
   const shareUrl =
@@ -833,7 +878,7 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
       : window.location.href;
   const shareData = {
     title: "Sanjana & Sangamesh — ಶುಭ ವಿವಾಹ",
-    text: "You're warmly invited to the wedding of Sanjana & Sangamesh! #Sanmesh",
+    text: "You're warmly invited to the wedding of Sanjana & Sangamesh!",
     url: shareUrl
   };
   if (navigator.share) {
@@ -847,7 +892,7 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
 });
 
 // =========================================================
-// 12. INTERACTIVE RSVP (WAX SEALS + WHATSAPP)
+// 13. INTERACTIVE RSVP (WAX SEALS + WHATSAPP)
 // =========================================================
 const attendanceInput = document.getElementById("attendanceValue");
 document.querySelectorAll(".seal-card").forEach((card) => {
@@ -869,7 +914,7 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
 
   const events = Array.from(document.querySelectorAll('input[name="eventsAttending"]:checked')).map((el) => el.value);
 
-  let msg = `Namaskara! Wedding RSVP for Sanjana & Sangamesh (#Sanmesh):\n\n`;
+  let msg = `Namaskara! Wedding RSVP for Sanjana & Sangamesh:\n\n`;
   msg += `*Name:* ${name}\n`;
   if (contact) msg += `*Contact:* ${contact}\n`;
   msg += `*Response:* ${attendance}\n`;
@@ -881,7 +926,7 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
 });
 
 // =========================================================
-// 13. SCROLL FADE-IN OBSERVER & CLICK-TO-COPY HASHTAG
+// 14. SCROLL FADE-IN OBSERVER
 // =========================================================
 const observer = new IntersectionObserver(
   (entries) => {
@@ -895,22 +940,3 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
-
-const copyHashtagBtn = document.getElementById("copyHashtagBtn");
-const hashtagLabel = document.getElementById("hashtagLabel");
-
-if (copyHashtagBtn && hashtagLabel) {
-  copyHashtagBtn.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText("#Sanmesh");
-      copyHashtagBtn.classList.add("copied");
-      hashtagLabel.textContent = "Copied #Sanmesh ✓";
-      setTimeout(() => {
-        copyHashtagBtn.classList.remove("copied");
-        hashtagLabel.textContent = "#Sanmesh";
-      }, 2000);
-    } catch (_) {
-      alert("Wedding Hashtag: #Sanmesh");
-    }
-  });
-}
