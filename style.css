@@ -558,9 +558,7 @@ body.cover-open {
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   overflow: hidden;
-  /* Softly fades outer corners so no rotating square border ever appears */
-  -webkit-mask-image: radial-gradient(circle, black 64%, transparent 72%);
-  mask-image: radial-gradient(circle, black 64%, transparent 72%);
+  mix-blend-mode: multiply;
 }
 
 .ganesha-img {
@@ -570,8 +568,7 @@ body.cover-open {
   height: 100%;
   object-fit: contain;
   display: block;
-  mix-blend-mode: multiply;
-  filter: contrast(1.35) brightness(1.1);
+  filter: contrast(1.35) brightness(1.12);
   user-select: none;
   pointer-events: none;
 }
@@ -1828,7 +1825,7 @@ body.cover-open {
 
 .fade-in.visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 /* ================= RESPONSIVE ================= */
