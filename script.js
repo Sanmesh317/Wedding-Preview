@@ -746,11 +746,13 @@ const preWeddingAlbums = {
     { src: "images/Pre-Wedding_Traditional/DSC07316.jpg", caption: "Slow afternoons on the jhoola" }
   ],
   pottery: [
-    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-1.jpg", caption: "Shaping forever, one spin at a time" },
-    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-2.jpg", caption: "Clay on our hands, smiles on our faces" },
-    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-3.jpg", caption: "Moulded together in love" },
-    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-4.jpg", caption: "Messy hands, happy hearts" },
-    { src: "images/Pre-Wedding_Pottery/Pre-Wedding_pottery-5.jpg", caption: "Our little masterpiece" }
+    { src: "images/Pre-Wedding_Pottery/pottery_1.jpg", caption: "You + Me + Golden Hour = Everything" },
+    { src: "images/Pre-Wedding_Pottery/pottery_2.jpg", caption: "Closer to you is my favourite place to be" },
+    { src: "images/Pre-Wedding_Pottery/pottery_3.jpg", caption: "Before the clay and the chaos—just the two of us" },
+    { src: "images/Pre-Wedding_Pottery/pottery_4.jpg", caption: "Clay on our hands, butterflies in our hearts" },
+    { src: "images/Pre-Wedding_Pottery/pottery_5.jpg", caption: "Spinning into forever with my favourite partner" }
+    { src: "images/Pre-Wedding_Pottery/pottery_6.jpg", caption: "Forget the pottery—you're my favourite" }
+    { src: "images/Pre-Wedding_Pottery/pottery_7.jpg", caption: "Right where I belong—covered in clay and wrapped in your arms" }
   ]
 };
 
