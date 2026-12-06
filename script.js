@@ -893,30 +893,29 @@ dressModal.addEventListener("click", (e) => {
 });
 
 // =========================================================
-// 8. MUSIC TOGGLE & SHARE BUTTON
+// 8. OPEN INVITATION COVER & SHARE BUTTON.
 // =========================================================
 const bgMusic = document.getElementById("bgMusic");
+const inviteCover = document.getElementById("inviteCover");
+const openInviteBtn = document.getElementById("openInviteBtn");
 
-if (bgMusic) {
-  bgMusic.volume = 0.5; // Gentle background volume (0.0 to 1.0)
+if (inviteCover && openInviteBtn) {
+  document.body.classList.add("cover-open");
 
-  const startMusic = () => {
-    bgMusic.play().then(() => {
-      window.removeEventListener("pointerdown", startMusic);
-      window.removeEventListener("touchstart", startMusic);
-      window.removeEventListener("keydown", startMusic);
-    }).catch(() => {
-      // Browser blocked autoplay; will retry on first tap/interaction
-    });
-  };
+  openInviteBtn.addEventListener("click", () => {
+    if (bgMusic) {
+      bgMusic.volume = 0.5; // Gentle background volume (0.0 to 1.0)
+      bgMusic.play().catch(() => {});
+    }
 
-  startMusic();
+    inviteCover.classList.add("hidden");
+    document.body.classList.remove("cover-open");
 
-  window.addEventListener("pointerdown", startMusic, { passive: true });
-  window.addEventListener("touchstart", startMusic, { passive: true });
-  window.addEventListener("keydown", startMusic, { passive: true });
+    setTimeout(() => {
+      inviteCover.style.display = "none";
+    }, 700);
+  });
 }
-
 document.getElementById("shareBtn").addEventListener("click", async () => {
   const shareUrl =
     currentLang === "kn"
