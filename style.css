@@ -6,11 +6,11 @@
   --rose-gold: #BD846D;
   --sage: #6B7D67;
   --sage-soft: #EEF2EB;
-  --charcoal: #362B29;
-  --muted: #6C5D58;
+  --charcoal: #2B211F;
+  --muted: #584B47;
   --white: #FFFFFF;
-  --border-soft: rgba(189, 132, 109, 0.28);
-  --shadow-soft: 0 14px 36px rgba(54, 43, 41, 0.07);
+  --border-soft: rgba(189, 132, 109, 0.32);
+  --shadow-soft: 0 14px 36px rgba(54, 43, 41, 0.08);
 }
 
 * {
@@ -29,11 +29,13 @@ body {
   color: var(--charcoal);
   line-height: 1.7;
   overflow-x: hidden;
-
-  /* Fine-Line Jasmine (Mallige) Vine & Blossom Seamless Pattern
-     Tip: To use your exact attached jasmine image instead, replace the line below with:
-     background-image: url("images/jasmine-bg.png"); background-size: 260px auto; */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%236B7D67' stroke-width='0.75' stroke-linecap='round' stroke-linejoin='round' opacity='0.16'%3E%3Cpath d='M25 205 C45 160, 72 132, 108 92 C132 65, 165 45, 195 18'/%3E%3Cpath d='M62 145 Q44 134 38 118'/%3E%3Cpath d='M108 92 Q132 95 148 82'/%3E%3Cpath d='M86 116 Q72 100 76 80'/%3E%3C!-- Jasmine Leaves --%3E%3Cpath d='M52 165 Q66 155 76 164 Q64 174 52 165 Z'/%3E%3Cpath d='M124 76 Q138 62 150 68 Q138 80 124 76 Z'/%3E%3Cpath d='M82 124 Q68 122 62 110 Q76 110 82 124 Z'/%3E%3C!-- 5-Petal Star Jasmine Blossom 1 --%3E%3Cg transform='translate(152 78)'%3E%3Ccircle cx='0' cy='0' r='2.2'/%3E%3Cpath d='M0 -2.5 C-3.5 -9, -2.5 -16, 0 -19 C2.5 -16, 3.5 -9, 0 -2.5 Z'/%3E%3Cpath d='M2.4 -0.8 C8.5 -4, 15 -2.5, 18 -0.5 C15 2, 8.5 2.5, 2.4 -0.8 Z'/%3E%3Cpath d='M1.5 2 C6.5 6.5, 9.5 13, 10 16.5 C6.5 15, 2 10, 1.5 2 Z'/%3E%3Cpath d='M-1.5 2 C-2 10, -6.5 15, -10 16.5 C-9.5 13, -6.5 6.5, -1.5 2 Z'/%3E%3Cpath d='M-2.4 -0.8 C-8.5 2.5, -15 2, -18 -0.5 C-15 -2.5, -8.5 -4, -2.4 -0.8 Z'/%3E%3C/g%3E%3C!-- 5-Petal Star Jasmine Blossom 2 --%3E%3Cg transform='translate(40 112) scale(0.82) rotate(22)'%3E%3Ccircle cx='0' cy='0' r='2.2'/%3E%3Cpath d='M0 -2.5 C-3.5 -9, -2.5 -16, 0 -19 C2.5 -16, 3.5 -9, 0 -2.5 Z'/%3E%3Cpath d='M2.4 -0.8 C8.5 -4, 15 -2.5, 18 -0.5 C15 2, 8.5 2.5, 2.4 -0.8 Z'/%3E%3Cpath d='M1.5 2 C6.5 6.5, 9.5 13, 10 16.5 C6.5 15, 2 10, 1.5 2 Z'/%3E%3Cpath d='M-1.5 2 C-2 10, -6.5 15, -10 16.5 C-9.5 13, -6.5 6.5, -1.5 2 Z'/%3E%3Cpath d='M-2.4 -0.8 C-8.5 2.5, -15 2, -18 -0.5 C-15 -2.5, -8.5 -4, -2.4 -0.8 Z'/%3E%3C/g%3E%3C!-- Slender Jasmine Buds --%3E%3Cpath d='M76 80 C71 70, 73 61, 78 55 C81 62, 81 71, 76 80 Z'/%3E%3Cpath d='M178 36 C184 28, 192 25, 199 24 C195 31, 188 36, 178 36 Z'/%3E%3Cpath d='M162 162 C166 153, 173 148, 180 146 C177 154, 171 160, 162 162 Z'/%3E%3C/g%3E%3C/svg%3E");
+  /* Lotus & Kolam Invitation Background */
+  background-image:
+    linear-gradient(rgba(255, 248, 239, 0.34), rgba(255, 248, 239, 0.34)),
+    url("images/bg-lotus-kolam.jpeg");
+  background-size: 560px auto;
+  background-repeat: repeat;
+  background-attachment: fixed;
 }
 
 /* Kannada Active Typography */
@@ -48,10 +50,15 @@ body.lang-kn .script-name,
 body.lang-kn .event-title,
 body.lang-kn .footer-names,
 body.lang-kn .modal-title,
-body.lang-kn .story-item h3 {
+body.lang-kn .storybook-title {
   font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
   font-weight: 700;
   line-height: 1.3;
+}
+
+body.lang-kn .hero-names {
+  font-size: clamp(1.5rem, 3.5vw, 2.3rem) !important;
+  line-height: 1.25;
 }
 
 body.lang-kn .section-heading {
@@ -61,10 +68,6 @@ body.lang-kn .section-heading {
 body.lang-kn .event-title {
   font-size: clamp(1.35rem, 3.8vw, 1.75rem);
 }
-body.lang-kn .hero-names {
-  font-size: clamp(1.5rem, 3.5vw, 2.3rem) !important;
-  line-height: 1.25;
-}
 
 body.lang-kn .script-name {
   font-size: clamp(1.6rem, 4vw, 2.1rem);
@@ -72,6 +75,179 @@ body.lang-kn .script-name {
 
 body.lang-kn .footer-names {
   font-size: clamp(1.7rem, 4.5vw, 2.3rem);
+}
+
+/* ================= ENVELOPE OPEN INVITATION COVER ================= */
+body.cover-open {
+  overflow: hidden;
+}
+
+.invite-cover {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  perspective: 1400px;
+  /* Peacock & Lotus Cover Background */
+  background:
+    linear-gradient(rgba(255, 248, 239, 0.25), rgba(247, 236, 228, 0.35)),
+    url("images/bg-peacock-cover.jpeg") center / 520px repeat;
+  transition: opacity 0.7s ease 0.45s, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.35s;
+}
+
+/* Zoom out & fade away after the envelope flap opens */
+.invite-cover.opening {
+  opacity: 0;
+  transform: scale(1.22);
+  pointer-events: none;
+}
+
+.envelope-wrapper {
+  width: 100%;
+  max-width: 460px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.invite-cover.opening .envelope-wrapper {
+  transform: scale(1.12) translateY(24px);
+}
+
+.envelope-body {
+  position: relative;
+  width: 100%;
+  min-height: 360px;
+  padding: 6.2rem 1.8rem 2.3rem;
+  text-align: center;
+  background: linear-gradient(180deg, #FFFBF5 0%, #F9EFE6 100%);
+  border: 1.5px solid rgba(189, 132, 109, 0.55);
+  border-radius: 8px 8px 16px 16px;
+  box-shadow:
+    0 24px 60px rgba(54, 43, 41, 0.18),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+  overflow: visible;
+}
+
+/* Triangular Top Flap */
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 145px;
+  background: linear-gradient(180deg, #F3E3D7 0%, #EBD4C4 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-top: 1px solid rgba(189, 132, 109, 0.5);
+  transform-origin: top center;
+  transform: rotateX(0deg);
+  transition: transform 0.65s cubic-bezier(0.34, 1.35, 0.64, 1);
+  z-index: 4;
+  filter: drop-shadow(0 6px 10px rgba(54, 43, 41, 0.12));
+}
+
+.invite-cover.opening .envelope-flap {
+  transform: rotateX(180deg);
+  z-index: 1;
+}
+
+/* Subtle Envelope Side/Bottom Pocket Lines */
+.envelope-pocket {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px 8px 16px 16px;
+  pointer-events: none;
+  background:
+    linear-gradient(135deg, rgba(189, 132, 109, 0.08) 0%, transparent 45%),
+    linear-gradient(225deg, rgba(189, 132, 109, 0.08) 0%, transparent 45%);
+  z-index: 2;
+}
+
+/* Wax Seal Anchored at Tip of Flap */
+.cover-seal {
+  position: absolute;
+  top: 116px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #8C3B51 0%, var(--mulberry) 62%, var(--mulberry-dark) 100%);
+  color: var(--ivory);
+  font-family: "Libre Baskerville", serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 248, 239, 0.9);
+  box-shadow: 0 8px 20px rgba(87, 30, 46, 0.3), inset 0 0 0 3px rgba(189, 132, 109, 0.4);
+  z-index: 5;
+  transition: transform 0.4s ease, opacity 0.35s ease;
+}
+
+.invite-cover.opening .cover-seal {
+  transform: translateX(-50%) scale(0.7);
+  opacity: 0;
+}
+
+.envelope-content {
+  position: relative;
+  z-index: 3;
+  margin-top: 2.3rem;
+}
+
+.cover-kannada {
+  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
+  color: var(--sage);
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.cover-names {
+  font-family: "Tangerine", cursive;
+  font-size: clamp(3.1rem, 9.5vw, 4.3rem);
+  font-weight: 700;
+  color: var(--mulberry);
+  line-height: 1.02;
+  margin-bottom: 0.5rem;
+}
+
+.cover-names span {
+  color: var(--sage);
+  font-weight: 400;
+}
+
+.cover-date {
+  font-style: italic;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 1.65rem;
+}
+
+.cover-open-btn {
+  display: inline-block;
+  border: none;
+  border-radius: 999px;
+  background: var(--mulberry);
+  color: var(--white);
+  font-family: "Libre Baskerville", serif;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  padding: 0.85rem 2.1rem;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(115, 44, 63, 0.28);
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.cover-open-btn:hover {
+  background: var(--mulberry-dark);
+  transform: translateY(-2px);
 }
 
 /* ================= COMPACT NAVBAR ================= */
@@ -87,7 +263,7 @@ body.lang-kn .footer-names {
   gap: 0.5rem;
   background: rgba(255, 248, 239, 0.94);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(189, 132, 109, 0.22);
+  border-bottom: 1px solid rgba(189, 132, 109, 0.24);
   z-index: 120;
 }
 
@@ -109,13 +285,13 @@ body.lang-kn .footer-names {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1.2rem;
 }
 
 .nav-links a {
   font-size: 0.68rem;
   text-transform: uppercase;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.15em;
   color: var(--charcoal);
   text-decoration: none;
   transition: color 0.2s ease;
@@ -131,6 +307,7 @@ body.lang-kn .footer-names {
   gap: 0.42rem;
 }
 
+/* Compact Language Toggle */
 .lang-toggle {
   display: inline-flex;
   align-items: center;
@@ -170,13 +347,13 @@ body.lang-kn .footer-names {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  border: 1px solid rgba(189, 132, 109, 0.45);
+  border: 1px solid rgba(189, 132, 109, 0.5);
   background: var(--ivory);
   color: var(--mulberry);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -335,11 +512,12 @@ body.lang-kn .footer-names {
 
 .section-header {
   text-align: center;
-  margin-bottom: 2.4rem;
+  margin-bottom: 2.2rem;
 }
 
 .section-eyebrow {
   font-size: 0.7rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.22em;
   color: var(--sage);
@@ -361,7 +539,7 @@ body.lang-kn .footer-names {
   margin-top: 0.4rem;
 }
 
-/* ================= BLESSING & ROUNDED FAMILY BOXES ================= */
+/* ================= BLESSING & ROTATING GANESHA ================= */
 .blessing-section {
   padding-top: 4.5rem;
 }
@@ -392,25 +570,19 @@ body.lang-kn .footer-names {
   pointer-events: none;
 }
 
-/* Outer border only — slowly rotating */
 .ganesha-border {
   -webkit-mask-image: radial-gradient(circle, transparent 29%, black 31%);
   mask-image: radial-gradient(circle, transparent 29%, black 31%);
   animation: rotateMandala 32s linear infinite;
 }
 
-/* Inner Ganesha only — stays still */
 .ganesha-center {
   clip-path: circle(30% at 50% 50%);
 }
 
 @keyframes rotateMandala {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 .sanskrit-shloka {
@@ -450,22 +622,51 @@ body.lang-kn .footer-names {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.15rem;
+  gap: 1.5rem;
   flex-wrap: wrap;
   margin-bottom: 2.8rem;
 }
 
 .family-block {
-  flex: 1 1 255px;
-  max-width: 300px;
-  background: rgba(255, 255, 255, 0.86);
-  border: 1px solid rgba(189, 132, 109, 0.42);
-  border-radius: 24px;
-  padding: 1.35rem 1.25rem 1.45rem;
-  box-shadow: var(--shadow-soft);
+  min-width: 230px;
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.portrait-box {
+  width: 150px;
+  height: 185px;
+  border-radius: 75px 75px 16px 16px;
+  overflow: hidden;
+  background: var(--blush);
+  border: 1.5px solid rgba(189, 132, 109, 0.55);
+  box-shadow: 0 10px 24px rgba(54, 43, 41, 0.08);
+  margin-bottom: 0.9rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.portrait-placeholder {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem;
+  font-size: 0.7rem;
+  font-style: italic;
+  color: var(--muted);
+  line-height: 1.4;
 }
 
 .script-name {
@@ -478,7 +679,7 @@ body.lang-kn .footer-names {
 .parents-meta {
   font-size: 0.84rem;
   color: var(--charcoal);
-  margin-top: 0.4rem;
+  margin-top: 0.35rem;
 }
 
 .parents-meta em {
@@ -620,7 +821,9 @@ body.lang-kn .footer-names {
   border-radius: 999px;
   border: 1px solid var(--sage);
   color: var(--sage);
+  background: rgba(255, 255, 255, 0.6);
   font-size: 0.72rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.11em;
   text-decoration: none;
@@ -632,7 +835,7 @@ body.lang-kn .footer-names {
   color: var(--white);
 }
 
-/* ================= AESTHETIC MINI-HEART BLOOM ANIMATION ================= */
+/* ================= FLOWER CONFETTI ================= */
 .petal-container {
   position: fixed;
   inset: 0;
@@ -641,34 +844,22 @@ body.lang-kn .footer-names {
   z-index: 200;
 }
 
-.heart-confetti {
-  position: fixed;
+.flower-confetti {
+  position: absolute;
+  top: -40px;
   will-change: transform, opacity;
-  filter: drop-shadow(0 2px 6px rgba(244, 166, 184, 0.45));
-  animation: heartBloom cubic-bezier(0.16, 0.84, 0.44, 1) forwards;
+  animation: flowerFall linear forwards;
 }
 
-@keyframes heartBloom {
-  0% {
-    transform: translate3d(0, 0, 0) scale(0.25) rotate(0deg);
-    opacity: 0;
-  }
-  18% {
-    opacity: 0.96;
-  }
-  65% {
-    transform: translate3d(var(--mid-x), var(--mid-y), 0) scale(1.08) rotate(var(--rot));
-    opacity: 0.88;
-  }
-  100% {
-    transform: translate3d(var(--end-x), var(--end-y), 0) scale(0.65) rotate(calc(var(--rot) * 1.6));
-    opacity: 0;
-  }
+@keyframes flowerFall {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(0.85); opacity: 0.95; }
+  50% { transform: translate3d(var(--sway), 50vh, 0) rotate(180deg) scale(1); opacity: 0.92; }
+  100% { transform: translate3d(calc(var(--sway) * -0.8), 108vh, 0) rotate(360deg) scale(0.9); opacity: 0; }
 }
 
-/* ================= WINDING EVENTS WITH SUITABLE BACKGROUND IMAGES ================= */
+/* ================= WINDING EVENTS (HIGH-CONTRAST FONTS) ================= */
 .events-section {
-  background: linear-gradient(180deg, rgba(247, 236, 228, 0.55) 0%, rgba(255, 248, 239, 0.7) 100%);
+  background: linear-gradient(180deg, rgba(247, 236, 228, 0.5) 0%, rgba(255, 248, 239, 0.6) 100%);
 }
 
 .winding-timeline {
@@ -711,7 +902,7 @@ body.lang-kn .footer-names {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 16px rgba(54, 43, 41, 0.06);
+  box-shadow: 0 6px 16px rgba(54, 43, 41, 0.08);
 }
 
 .path-motif svg {
@@ -721,14 +912,14 @@ body.lang-kn .footer-names {
 
 .event-card {
   width: 100%;
-  max-width: 335px;
+  max-width: 345px;
   padding: 0.38rem;
-  border-radius: 18px;
+  border-radius: 16px;
   box-shadow: var(--shadow-soft);
-  position: relative;
-  overflow: hidden;
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
 }
 
 .tint-sage { background-color: #EDF2EA; }
@@ -736,113 +927,119 @@ body.lang-kn .footer-names {
 .tint-cream { background-color: #FAF3E3; }
 .tint-mulberry { background-color: #F5E6EA; }
 
-/* Thematic Event Background Images inside each info card */
 .event-bg-1 {
-  background-image: linear-gradient(rgba(237, 242, 234, 0.35), rgba(237, 242, 234, 0.45)), url("images/event-bale-shastra.jpg");
+  background-image: linear-gradient(rgba(237, 242, 234, 0.25), rgba(237, 242, 234, 0.32)), url("images/event-bale-shastra.jpg");
 }
 .event-bg-2 {
-  background-image: linear-gradient(rgba(248, 236, 231, 0.35), rgba(248, 236, 231, 0.45)), url("images/event-mehendi.jpg");
+  background-image: linear-gradient(rgba(248, 236, 231, 0.25), rgba(248, 236, 231, 0.32)), url("images/event-mehendi.jpg");
 }
 .event-bg-3 {
-  background-image: linear-gradient(rgba(250, 243, 227, 0.35), rgba(250, 243, 227, 0.45)), url("images/event-haldi.jpg");
+  background-image: linear-gradient(rgba(250, 243, 227, 0.25), rgba(250, 243, 227, 0.32)), url("images/event-haldi.jpg");
 }
 .event-bg-4 {
-  background-image: linear-gradient(rgba(245, 230, 234, 0.35), rgba(245, 230, 234, 0.45)), url("images/event-muhurtham.jpg");
+  background-image: linear-gradient(rgba(245, 230, 234, 0.25), rgba(245, 230, 234, 0.32)), url("images/event-muhurtham.jpg");
 }
 .event-bg-5 {
-  background-image: linear-gradient(rgba(237, 242, 234, 0.35), rgba(237, 242, 234, 0.45)), url("images/event-celebration.jpg");
+  background-image: linear-gradient(rgba(237, 242, 234, 0.25), rgba(237, 242, 234, 0.32)), url("images/event-celebration.jpg");
 }
 .event-bg-6 {
-  background-image: linear-gradient(rgba(248, 236, 231, 0.35), rgba(248, 236, 231, 0.45)), url("images/event-reception.jpg");
+  background-image: linear-gradient(rgba(248, 236, 231, 0.25), rgba(248, 236, 231, 0.32)), url("images/event-reception.jpg");
 }
+
+/* Frosted scrim + darkened typography for high readability over event photos */
 .card-inner {
-  border: 1px solid rgba(189, 132, 109, 0.42);
+  border: 1px solid rgba(115, 44, 63, 0.28);
   border-radius: 12px;
-  padding: 0.85rem 0.9rem;
+  padding: 0.92rem 0.92rem;
   text-align: center;
-  background: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 249, 242, 0.78);
+  backdrop-filter: blur(2.5px);
 }
 
 .event-date-cap {
-  font-size: 0.66rem;
+  font-size: 0.65rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--sage);
-  margin-bottom: 0.2rem;
+  letter-spacing: 0.13em;
+  color: #3E523B;
+  margin-bottom: 0.15rem;
 }
 
 .event-title {
   font-family: "Tangerine", cursive;
-  font-size: clamp(2.15rem, 5.5vw, 2.65rem);
+  font-size: clamp(2rem, 4.8vw, 2.4rem);
   font-weight: 700;
-  color: var(--mulberry);
+  color: #54192A;
   line-height: 1.05;
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.35rem;
 }
 
 .event-desc {
-  font-size: 0.81rem;
-  color: var(--charcoal);
-  line-height: 1.48;
-  margin-bottom: 0.75rem;
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: #1F1716;
+  line-height: 1.44;
+  margin-bottom: 0.58rem;
 }
 
 .event-meta {
   display: flex;
   flex-direction: column;
-  gap: 0.32rem;
-  margin-bottom: 0.7rem;
+  gap: 0.26rem;
+  margin-bottom: 0.58rem;
   text-align: left;
-  font-size: 0.79rem;
+  font-size: 0.78rem;
 }
 
 .event-meta div {
   display: grid;
-  grid-template-columns: 74px 1fr;
+  grid-template-columns: 68px 1fr;
   gap: 0.5rem;
   padding-bottom: 0.22rem;
-  border-bottom: 1px dashed rgba(189, 132, 109, 0.38);
+  border-bottom: 1px dashed rgba(115, 44, 63, 0.28);
 }
 
 .event-meta dt {
-  font-size: 0.66rem;
+  font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--rose-gold);
+  color: #7A3E29;
   font-weight: 700;
 }
 
 .event-meta dd {
-  color: var(--charcoal);
+  color: #1E1615;
+  font-weight: 700;
 }
 
 .event-note {
   font-style: italic;
-  font-size: 0.77rem;
-  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #2A201E;
   line-height: 1.4;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.68rem;
 }
 
 .event-actions {
   display: flex;
   flex-direction: column;
-  gap: 0.42rem;
+  gap: 0.4rem;
 }
 
 .event-btn {
   display: block;
   width: 100%;
-  padding: 0.54rem 0.8rem;
+  padding: 0.48rem 0.75rem;
   border-radius: 999px;
   font-family: inherit;
-  font-size: 0.65rem;
+  font-size: 0.62rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   text-decoration: none;
   cursor: pointer;
   transition: all 0.2s ease;
-  text-align: center;
 }
 
 .event-btn.filled {
@@ -856,9 +1053,9 @@ body.lang-kn .footer-names {
 }
 
 .event-btn.outlined {
-  background: rgba(255, 255, 255, 0.65);
-  color: var(--sage);
-  border: 1px solid var(--sage);
+  background: rgba(255, 248, 239, 0.85);
+  color: #3E523B;
+  border: 1.2px solid #4A5E47;
 }
 
 .event-btn.outlined:hover:not(.disabled) {
@@ -867,307 +1064,13 @@ body.lang-kn .footer-names {
 }
 
 .event-btn.disabled {
-  opacity: 0.68;
+  opacity: 0.8;
   cursor: default;
-}
-
-/* ================= STACKED POLAROID GALLERY (ZERO-LAG) ================= */
-.album-switcher {
-  display: inline-flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 4px;
-  background: var(--blush);
-  border: 1px solid rgba(189, 132, 109, 0.45);
-  border-radius: 999px;
-  padding: 4px;
-  margin: 1.35rem auto 2rem;
-}
-
-.album-tab {
-  border: none;
-  background: transparent;
-  color: var(--muted);
-  font-family: inherit;
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  padding: 0.48rem 0.95rem;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: all 0.25s ease;
-}
-
-.album-tab.active {
-  background: var(--mulberry);
-  color: var(--white);
-}
-
-.card-stack-stage {
-  position: relative;
-  height: 390px;
-  max-width: 310px;
-  margin: 0 auto 1.3rem;
-  perspective: 1000px;
-}
-
-.photo-stack {
-  position: relative;
-  width: 100%;
-  height: 100%;
-}
-
-.polaroid-card {
-  position: absolute;
-  inset: 0;
-  background: var(--ivory);
-  border: 1px solid rgba(189, 132, 109, 0.45);
-  border-radius: 14px;
-  padding: 12px 12px 46px;
-  box-shadow: 0 14px 32px rgba(54, 43, 41, 0.13);
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
-  will-change: transform, opacity;
-  backface-visibility: hidden;
-  cursor: pointer;
-  user-select: none;
-  touch-action: pan-y;
-}
-
-.polaroid-frame {
-  width: 100%;
-  height: 100%;
-  border-radius: 8px;
-  overflow: hidden;
-  background: var(--blush);
-  border: 1px solid rgba(189, 132, 109, 0.25);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-}
-
-.polaroid-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  pointer-events: none;
-}
-
-.polaroid-placeholder {
-  font-size: 0.74rem;
-  font-style: italic;
-  color: var(--muted);
-  padding: 1rem;
-  text-align: center;
-}
-
-.polaroid-caption {
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  bottom: 12px;
-  font-style: italic;
-  font-size: 0.78rem;
-  color: var(--charcoal);
-  text-align: center;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.polaroid-card.swiping-left {
-  transform: translate3d(-115%, -10px, 0) rotate(-14deg) !important;
-  opacity: 0 !important;
-}
-
-.polaroid-card.swiping-right {
-  transform: translate3d(115%, -10px, 0) rotate(14deg) !important;
-  opacity: 0 !important;
-}
-
-.stack-controls {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.stack-btn {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid var(--border-soft);
-  background: var(--white);
-  color: var(--mulberry);
-  font-size: 0.95rem;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.stack-btn:hover {
-  background: var(--mulberry);
-  color: var(--white);
-}
-
-.stack-counter {
-  font-size: 0.78rem;
-  color: var(--muted);
-  min-width: 48px;
-}
-
-/* ================= DISPOSABLE CAMERA SECTION ================= */
-.camera-section {
-  padding-top: 1.5rem;
-}
-
-.camera-card {
-  background: linear-gradient(160deg, var(--white) 0%, var(--blush) 100%);
-  border: 1px solid rgba(189, 132, 109, 0.45);
-  border-radius: 24px;
-  padding: 2.2rem 1.5rem;
-  box-shadow: var(--shadow-soft);
-}
-
-.camera-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.28rem 0.85rem;
-  border-radius: 999px;
-  background: var(--charcoal);
-  color: var(--ivory);
-  font-size: 0.65rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  margin-bottom: 0.9rem;
-}
-
-.camera-lens {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #f4b6c2, #732C3F 70%);
-  box-shadow: 0 0 0 2px rgba(255, 248, 239, 0.35);
-}
-
-.camera-copy {
-  font-size: 0.87rem;
-  color: var(--muted);
-  max-width: 520px;
-  margin: 0.65rem auto 1.4rem;
-}
-
-.camera-controls {
-  display: flex;
-  justify-content: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-}
-
-.camera-btn {
-  width: auto;
-  min-width: 185px;
-  padding: 0.68rem 1.25rem;
-}
-
-.camera-preview-box {
-  margin-top: 1.35rem;
-  padding-top: 1.2rem;
-  border-top: 1px dashed rgba(189, 132, 109, 0.45);
-}
-
-.camera-thumbs {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-bottom: 1rem;
-}
-
-.camera-thumbs img {
-  width: 72px;
-  height: 72px;
-  object-fit: cover;
-  border-radius: 10px;
-  border: 2px solid var(--white);
-  box-shadow: 0 4px 12px rgba(54, 43, 41, 0.14);
-}
-
-.camera-name-input {
-  width: 100%;
-  max-width: 340px;
-  display: block;
-  margin: 0 auto 0.9rem;
-  border: none;
-  border-bottom: 1px solid rgba(189, 132, 109, 0.55);
-  background: transparent;
-  padding: 0.5rem 0.2rem;
-  font-family: inherit;
-  font-size: 0.85rem;
-  text-align: center;
-  color: var(--charcoal);
-  outline: none;
-}
-
-.camera-status {
-  margin-top: 0.65rem;
-  font-size: 0.78rem;
-  font-style: italic;
-  color: var(--mulberry);
-}
-
-.camera-fallback {
-  margin-top: 1.25rem;
-  font-size: 0.76rem;
-  color: var(--muted);
-}
-
-.camera-fallback a {
-  color: var(--mulberry);
-  font-weight: 700;
-  margin-left: 0.25rem;
-}
-
-/* ================= OUR STORY ================= */
-.story-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.1rem;
-  margin-top: 1.8rem;
-}
-
-.story-item {
-  background: var(--white);
-  border: 1px solid var(--border-soft);
-  border-radius: 16px;
-  padding: 1.35rem 1.1rem;
-  text-align: left;
-  box-shadow: var(--shadow-soft);
-}
-
-.story-tag {
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  color: var(--rose-gold);
-}
-
-.story-item h3 {
-  font-size: 1rem;
-  color: var(--mulberry);
-  margin: 0.35rem 0 0.5rem;
-}
-
-.story-item p {
-  font-size: 0.81rem;
-  color: var(--muted);
-  line-height: 1.55;
 }
 
 /* ================= TRAVEL NOTE ================= */
 .travel-card {
-  background: var(--white);
+  background: rgba(255, 255, 255, 0.94);
   border: 1px solid var(--border-soft);
   border-radius: 22px;
   padding: 2.2rem 1.5rem;
@@ -1219,6 +1122,279 @@ body.lang-kn .footer-names {
   padding: 0.62rem 1.3rem;
 }
 
+/* ================= OUR LOVE STORY (STORYBOOK + POLAROIDS) ================= */
+.story-section {
+  text-align: center;
+}
+
+.story-lead-quote {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0.55rem auto 0;
+}
+
+.chapter-switcher {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 248, 239, 0.92);
+  border: 1px solid rgba(189, 132, 109, 0.45);
+  border-radius: 999px;
+  padding: 5px;
+  margin: 0.5rem auto 2.2rem;
+  box-shadow: 0 8px 22px rgba(54, 43, 41, 0.06);
+}
+
+.chapter-tab {
+  border: none;
+  background: transparent;
+  color: var(--charcoal);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.5rem 1.05rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.chapter-tab:hover {
+  color: var(--mulberry);
+}
+
+.chapter-tab.active {
+  background: var(--mulberry);
+  color: var(--white);
+  box-shadow: 0 4px 12px rgba(115, 44, 63, 0.25);
+}
+
+.storybook-spread {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: 2.2rem;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* Left Storybook Page Card */
+.storybook-card {
+  position: relative;
+  background: linear-gradient(145deg, #FFFDF9 0%, #FAF0E6 100%);
+  border: 1.5px solid rgba(189, 132, 109, 0.55);
+  border-left: 7px solid #D9B4A1;
+  border-radius: 10px 18px 18px 10px;
+  padding: 0.55rem;
+  box-shadow:
+    0 18px 40px rgba(54, 43, 41, 0.11),
+    inset 4px 0 10px rgba(189, 132, 109, 0.14);
+  text-align: center;
+}
+
+.storybook-inner {
+  position: relative;
+  border: 1px solid rgba(189, 132, 109, 0.38);
+  border-radius: 6px 14px 14px 6px;
+  padding: 2rem 1.65rem 1.85rem;
+  background: rgba(255, 252, 247, 0.72);
+}
+
+.storybook-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--sage);
+  margin-bottom: 0.35rem;
+}
+
+.storybook-title {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: clamp(1.22rem, 2.6vw, 1.55rem);
+  font-weight: 700;
+  color: var(--mulberry);
+  line-height: 1.3;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(189, 132, 109, 0.3);
+}
+
+.storybook-body {
+  font-size: 0.87rem;
+  color: var(--charcoal);
+  line-height: 1.75;
+  margin-bottom: 1.2rem;
+}
+
+.storybook-quote {
+  font-style: italic;
+  font-size: 0.82rem;
+  color: var(--rose-gold);
+  line-height: 1.5;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(189, 132, 109, 0.35);
+}
+
+.storybook-photos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ================= POLAROID STACK & PRE-WEDDING GALLERY ================= */
+.gallery-section {
+  border-top: 1px solid var(--border-soft);
+}
+
+.album-switcher {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 248, 239, 0.92);
+  border: 1px solid rgba(189, 132, 109, 0.45);
+  border-radius: 999px;
+  padding: 4px;
+  margin: 0.5rem auto 2rem;
+  box-shadow: 0 8px 20px rgba(54, 43, 41, 0.05);
+}
+
+.album-tab {
+  border: none;
+  background: transparent;
+  color: var(--charcoal);
+  font-family: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.5rem 1.15rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.album-tab.active {
+  background: var(--mulberry);
+  color: var(--white);
+}
+
+.card-stack-stage {
+  position: relative;
+  height: 380px;
+  width: 300px;
+  max-width: 84vw;
+  margin: 0 auto 1.25rem;
+  perspective: 1000px;
+}
+
+.photo-stack {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.polaroid-card {
+  position: absolute;
+  inset: 0;
+  background: var(--white);
+  border: 1px solid rgba(189, 132, 109, 0.45);
+  border-radius: 14px;
+  padding: 12px 12px 46px;
+  box-shadow: 0 14px 32px rgba(54, 43, 41, 0.14);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+  cursor: pointer;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.polaroid-frame {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--blush);
+  border: 1px solid rgba(189, 132, 109, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.polaroid-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.polaroid-placeholder {
+  font-size: 0.74rem;
+  font-style: italic;
+  color: var(--muted);
+  padding: 1rem;
+  text-align: center;
+}
+
+.polaroid-caption {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  font-style: italic;
+  font-size: 0.78rem;
+  color: var(--charcoal);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.polaroid-card.swiping-left {
+  transform: translateX(-115%) rotate(-14deg) !important;
+  opacity: 0;
+}
+
+.polaroid-card.swiping-right {
+  transform: translateX(115%) rotate(14deg) !important;
+  opacity: 0;
+}
+
+.stack-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.stack-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-soft);
+  background: var(--white);
+  color: var(--mulberry);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.stack-btn:hover {
+  background: var(--mulberry);
+  color: var(--white);
+}
+
+.stack-counter {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+  min-width: 48px;
+}
+
 /* ================= INTERACTIVE RSVP ================= */
 .rsvp-header {
   position: relative;
@@ -1229,14 +1405,13 @@ body.lang-kn .footer-names {
   display: block;
   font-size: clamp(3.4rem, 11vw, 5.5rem);
   letter-spacing: 0.22em;
-  color: rgba(189, 132, 109, 0.18);
+  color: rgba(189, 132, 109, 0.22);
   line-height: 0.9;
   user-select: none;
 }
 
 .floral-divider {
   margin: -0.75rem auto 0.65rem;
-  color: var(--rose-gold);
 }
 
 .rsvp-intro {
@@ -1246,7 +1421,7 @@ body.lang-kn .footer-names {
 }
 
 .rsvp-card {
-  background: var(--white);
+  background: rgba(255, 255, 255, 0.94);
   border: 1px solid var(--border-soft);
   border-radius: 22px;
   padding: 2.2rem 1.8rem;
@@ -1261,6 +1436,7 @@ body.lang-kn .footer-names {
 .field-group > label {
   display: block;
   font-size: 0.66rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   color: var(--sage);
@@ -1269,8 +1445,7 @@ body.lang-kn .footer-names {
 
 .field-group input[type="text"],
 .field-group input[type="number"],
-.field-group select,
-.field-group textarea {
+.field-group select {
   width: 100%;
   border: none;
   border-bottom: 1px solid rgba(189, 132, 109, 0.45);
@@ -1284,8 +1459,7 @@ body.lang-kn .footer-names {
 }
 
 .field-group input:focus,
-.field-group select:focus,
-.field-group textarea:focus {
+.field-group select:focus {
   border-bottom-color: var(--mulberry);
 }
 
@@ -1511,7 +1685,6 @@ body.lang-kn .footer-names {
 }
 
 /* ================= FOOTER ================= */
-/* ================= FOOTER ================= */
 .footer {
   position: relative;
   background: radial-gradient(circle at center, #FFF8EF 0%, #F7ECE4 78%);
@@ -1521,7 +1694,6 @@ body.lang-kn .footer-names {
   margin-top: 1.5rem;
 }
 
-/* Overlapping Mulberry Wax Seal Monogram */
 .footer-wax-seal {
   position: absolute;
   top: 0;
@@ -1545,7 +1717,6 @@ body.lang-kn .footer-names {
   user-select: none;
 }
 
-/* Inner Rose-Gold Double Frame */
 .footer-frame {
   position: relative;
   max-width: 920px;
@@ -1553,11 +1724,10 @@ body.lang-kn .footer-names {
   padding: 2.2rem 1.5rem 2rem;
   border: 1px solid rgba(189, 132, 109, 0.35);
   border-radius: 18px;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.35);
   overflow: hidden;
 }
 
-/* Subtle Botanical Corner Motifs */
 .footer-corner {
   position: absolute;
   bottom: 6px;
@@ -1567,16 +1737,9 @@ body.lang-kn .footer-names {
   pointer-events: none;
 }
 
-.footer-corner.corner-left {
-  left: 8px;
-}
+.footer-corner.corner-left { left: 8px; }
+.footer-corner.corner-right { right: 8px; transform: scaleX(-1); }
 
-.footer-corner.corner-right {
-  right: 8px;
-  transform: scaleX(-1);
-}
-
-/* Lotus Top Divider */
 .footer-lotus-divider {
   display: flex;
   align-items: center;
@@ -1599,6 +1762,7 @@ body.lang-kn .footer-names {
   position: relative;
   z-index: 1;
 }
+
 .footer-names {
   font-family: "Tangerine", cursive;
   font-size: clamp(2.8rem, 6.5vw, 3.6rem);
@@ -1610,7 +1774,6 @@ body.lang-kn .footer-names {
   z-index: 1;
 }
 
-/* Styled Rose-Gold Pill Badge for #Sanmesh */
 .footer-hashtag-pill {
   position: relative;
   z-index: 1;
@@ -1655,16 +1818,16 @@ body.lang-kn .footer-names {
   margin-top: 0.95rem;
 }
 
-/* Mobile Polish */
-@media (max-width: 768px) {
-  .footer-frame {
-    padding: 2rem 1rem 1.75rem;
-  }
-  .footer-corner {
-    width: 76px;
-    height: 76px;
-    opacity: 0.14;
-  }
+/* ================= REVEAL ANIMATION ================= */
+.fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* ================= RESPONSIVE ================= */
@@ -1672,136 +1835,16 @@ body.lang-kn .footer-names {
   .navbar { padding: 0.38rem 3.5%; }
   .nav-links { display: none; }
   .winding-path { display: none; }
-
-  .event-row {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 0.55rem;
-  }
-
-  .event-row.left .event-card,
-  .event-row.right .event-card {
-    grid-column: 1;
-    justify-self: center;
-    max-width: 340px;
-  }
-
-  .event-row.left .path-motif,
-  .event-row.right .path-motif {
-    grid-column: 1;
-    order: -1;
-  }
-
-  .card-inner { padding: 1rem 0.95rem; }
-
-  .travel-grid,
-  .story-list,
-  .celebration-grid,
-  .seal-grid {
-    grid-template-columns: 1fr;
-  }
-
+  .event-row { grid-template-columns: 1fr; justify-items: center; gap: 0.55rem; }
+  .event-row.left .event-card, .event-row.right .event-card { grid-column: 1; justify-self: center; max-width: 340px; }
+  .event-row.left .path-motif, .event-row.right .path-motif { grid-column: 1; order: -1; }
+  .storybook-spread { grid-template-columns: 1fr; gap: 1.75rem; }
+  .storybook-inner { padding: 1.5rem 1.2rem; }
+  .travel-grid, .celebration-grid, .seal-grid { grid-template-columns: 1fr; }
   .rsvp-card { padding: 1.6rem 1.15rem; }
-}
-
-/* ================= OPEN INVITATION COVER ================= */
-body.cover-open {
-  overflow: hidden;
-}
-
-.invite-cover {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  background: radial-gradient(circle at center, #FFF8EF 0%, #F7ECE4 80%);
-  transition: opacity 0.65s ease, transform 0.65s ease;
-}
-
-.invite-cover.hidden {
-  opacity: 0;
-  transform: scale(1.04);
-  pointer-events: none;
-}
-
-.cover-frame {
-  width: 100%;
-  max-width: 440px;
-  padding: 2.8rem 1.8rem;
-  text-align: center;
-  border: 1px solid rgba(189, 132, 109, 0.45);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.45);
-  box-shadow: 0 20px 50px rgba(54, 43, 41, 0.08);
-}
-
-.cover-seal {
-  width: 54px;
-  height: 54px;
-  margin: 0 auto 1.1rem;
-  border-radius: 50%;
-  background: radial-gradient(circle at 32% 30%, #8C3B51 0%, var(--mulberry) 62%, var(--mulberry-dark) 100%);
-  color: var(--ivory);
-  font-family: "Libre Baskerville", serif;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid rgba(255, 248, 239, 0.85);
-  box-shadow: 0 6px 18px rgba(87, 30, 46, 0.25), inset 0 0 0 3px rgba(189, 132, 109, 0.35);
-}
-
-.cover-kannada {
-  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
-  color: var(--sage);
-  font-size: 1.05rem;
-  font-weight: 600;
-  margin-bottom: 0.35rem;
-}
-
-.cover-names {
-  font-family: "Tangerine", cursive;
-  font-size: clamp(3rem, 9vw, 4.2rem);
-  font-weight: 700;
-  color: var(--mulberry);
-  line-height: 1.02;
-  margin-bottom: 0.6rem;
-}
-
-.cover-names span {
-  color: var(--sage);
-  font-weight: 400;
-}
-
-.cover-date {
-  font-style: italic;
-  font-size: 0.82rem;
-  color: var(--muted);
-  margin-bottom: 1.8rem;
-}
-
-.cover-open-btn {
-  display: inline-block;
-  border: none;
-  border-radius: 999px;
-  background: var(--mulberry);
-  color: var(--white);
-  font-family: "Libre Baskerville", serif;
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  padding: 0.82rem 2rem;
-  cursor: pointer;
-  box-shadow: 0 8px 20px rgba(115, 44, 63, 0.24);
-  transition: background-color 0.22s ease, transform 0.22s ease;
-}
-
-.cover-open-btn:hover {
-  background: var(--mulberry-dark);
-  transform: translateY(-2px);
+  .footer-frame { padding: 2rem 1rem 1.75rem; }
+  .footer-corner { width: 76px; height: 76px; opacity: 0.14; }
+  .envelope-body { min-height: 330px; padding: 5.5rem 1.2rem 2rem; }
+  .envelope-flap { height: 125px; }
+  .cover-seal { top: 98px; }
 }
