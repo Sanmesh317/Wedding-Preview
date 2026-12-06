@@ -750,8 +750,8 @@ const preWeddingAlbums = {
     { src: "images/Pre-Wedding_Pottery/pottery_2.jpg", caption: "Closer to you is my favourite place to be" },
     { src: "images/Pre-Wedding_Pottery/pottery_3.jpg", caption: "Before the clay and the chaos—just the two of us" },
     { src: "images/Pre-Wedding_Pottery/pottery_4.jpg", caption: "Clay on our hands, butterflies in our hearts" },
-    { src: "images/Pre-Wedding_Pottery/pottery_5.jpg", caption: "Spinning into forever with my favourite partner" }
-    { src: "images/Pre-Wedding_Pottery/pottery_6.jpg", caption: "Forget the pottery—you're my favourite" }
+    { src: "images/Pre-Wedding_Pottery/pottery_5.jpg", caption: "Spinning into forever with my favourite partner" },
+    { src: "images/Pre-Wedding_Pottery/pottery_6.jpg", caption: "Forget the pottery—you're my favourite" },
     { src: "images/Pre-Wedding_Pottery/pottery_7.jpg", caption: "Right where I belong—covered in clay and wrapped in your arms" }
   ]
 };
