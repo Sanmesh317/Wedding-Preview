@@ -354,6 +354,26 @@ window.addEventListener("load", () => {
   }, 1500);
 });
 
+// Preload pre-wedding album images in the background after page load
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    if (typeof albums === "undefined") return;
+    const urls = new Set();
+    Object.values(albums).forEach((list) => {
+      if (Array.isArray(list)) {
+        list.forEach((item) => {
+          if (item && item.src) urls.add(item.src);
+        });
+      }
+    });
+    urls.forEach((src) => {
+      const img = new Image();
+      img.decoding = "async";
+      img.src = src;
+    });
+  }, 2000);
+});
+
 // =========================================================
 // 2. OUR STORY CHAPTERS (UNTOUCHED CHAPTERS & CAPTIONS)
 // =========================================================
