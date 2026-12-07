@@ -245,35 +245,67 @@ const dressDetails = {
     ev1: {
       title: "Bale Shastra — Dress Code",
       body: "Traditional Ilkal Sarees for the ladies; Ivory, Cream or Pastel Kurtas & Traditional Wear for the gents.",
-      images: ["images/attire/bale-ladies.jpg", "images/attire/bale-gents.jpg"]
+      images: ["images/attire/bale-ladies.png", "images/attire/bale-gents.png"]
     },
     ev2: {
       title: "Mehendi — Dress Code",
       body: "Every hue except green! Pick vibrant pinks, peaches, yellows, pastels, or jewel tones so the bride's mehendi greens shine.",
-      images: ["images/attire/mehendi-ladies.jpg", "images/attire/mehendi-gents.jpg"]
+      images: ["images/attire/mehendi-ladies.png", "images/attire/mehendi-gents.png"]
     },
     ev3: {
       title: "Haldi — Dress Code",
       body: "Shades of Yellow for all guests — mustard, marigold, lemon, or pastel yellow in comfortable fabrics ready for turmeric.",
-      images: ["images/attire/haldi-ladies.jpg", "images/attire/haldi-gents.jpg"]
+      images: ["images/attire/haldi-ladies.png", "images/attire/haldi-gents.png"]
     },
     ev4: {
       title: "Muhurtham — Dress Code",
       body: "Traditional Indian silk sarees, kurtas, panche, and festive wear.",
-      images: ["images/attire/muhurtham-ladies.jpg", "images/attire/muhurtham-gents.jpg"]
+      images: ["images/attire/muhurtham-ladies.png", "images/attire/muhurtham-gents.png"]
     },
     ev5: {
       title: "The Wedding Celebration — Dress Code",
       body: "Festive & Comfortable Traditional — wear whatever makes you feel celebratory and at ease.",
-      images: ["images/attire/wedding-celebration.jpg"]
+      images: ["images/attire/wedding_celebration.png"]
     },
     ev6: {
       title: "Evening Soirée — Dress Code",
       body: "Evening Festive, Cocktail, or Traditional attire.",
-      images: ["images/attire/evening-soiree.jpg"]
+      images: ["images/attire/evening_soiree.jpg"]
     }
   },
   kn: {
+    ev1: {
+      title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ",
+      body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐವರಿ, ಕ್ರೀಮ್ ಅಥವಾ ಪೇಸ್ಟಲ್ ಕುರ್ತಾ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
+      images: ["images/attire/bale-ladies.png", "images/attire/bale-gents.png"]
+    },
+    ev2: {
+      title: "ಮೆಹಂದಿ — ಉಡುಗೆ",
+      body: "ಹಸಿರು ಹೊರತುಪಡಿಸಿ ಉಳಿದೆಲ್ಲಾ ಬಣ್ಣಗಳು — ಗುಲಾಬಿ, ಪೀಚ್, ಹಳದಿ ಅಥವಾ ಪೇಸ್ಟಲ್ ಬಣ್ಣದ ಸುಂದರ ಉಡುಗೆ ಧರಿಸಿ.",
+      images: ["images/attire/mehendi-ladies.png", "images/attire/mehendi-gents.png"]
+    },
+    ev3: {
+      title: "ಹಳದಿ — ಉಡುಗೆ",
+      body: "ಎಲ್ಲಾ ಅತಿಥಿಗಳಿಗೆ ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆ — ಅರಿಶಿನದ ಸಂಭ್ರಮಕ್ಕೆ ಸೂಕ್ತವಾದ ಆರಾಮದಾಯಕ ಉಡುಗೆ.",
+      images: ["images/attire/haldi-ladies.png", "images/attire/haldi-gents.png"]
+    },
+    ev4: {
+      title: "ಮುಹೂರ್ತ — ಉಡುಗೆ",
+      body: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ, ಪಂಚೆ ಮತ್ತು ಹಬ್ಬದ ಉಡುಗೆ.",
+      images: ["images/attire/muhurtham-ladies.png", "images/attire/muhurtham-gents.png"]
+    },
+    ev5: {
+      title: "ವಿವಾಹ ಮಹೋತ್ಸವ — ಉಡುಗೆ",
+      body: "ಹಬ್ಬದ ಮತ್ತು ಆರಾಮದಾಯಕ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
+      images: ["images/attire/wedding_celebration.png"]
+    },
+    ev6: {
+      title: "ಸಂಜೆಯ ಸಂಭ್ರಮ — ಉಡುಗೆ",
+      body: "ಸಂಜೆಯ ಹಬ್ಬದ, ಕಾಕ್‌ಟೇಲ್ ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
+      images: ["images/attire/evening_soiree.jpg"]
+    }
+  }
+};  kn: {
     ev1: {
       title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ",
       body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐವರಿ, ಕ್ರೀಮ್ ಅಥವಾ ಪೇಸ್ಟಲ್ ಕುರ್ತಾ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
