@@ -118,7 +118,7 @@ const translations = {
     story_heading: "Our Story & Memories",
     story_quote: "\"It started with a simple hello, and somehow grew into our whole world.\"",
     ch1_tab: "A Simple Hello",
-    ch2_tab: "Endless Hours, Trips & Birthdays",
+    ch2_tab: "Choosing Each Other",
     ch3_tab: "Two Families, One Heart",
     gallery_eyebrow: "Pre-Wedding Portraits",
     gallery_heading: "Captured Moments",
