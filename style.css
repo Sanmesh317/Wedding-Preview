@@ -1649,9 +1649,13 @@ a.contact-chip:hover {
 }
 .dress-images-grid img {
   width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 52vh;
+  object-fit: contain;
+  background: rgba(247, 236, 228, 0.45);
   border-radius: 12px;
-  border: 1px solid rgba(189, 132, 109, 0.4);
   display: block;
+  margin: 0 auto;
 }
 
 .lightbox-inner {
