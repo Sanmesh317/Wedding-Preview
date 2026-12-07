@@ -692,8 +692,7 @@ function buildPolaroidStack(containerEl, counterEl, list, currentIdx, onCycle) {
     const idx = (currentIdx + offset) % total;
     const item = list[idx];
     const card = document.createElement("div");
-    card.className = "polaroid-card";
-
+card.className = item.landscape ? "polaroid-card polaroid-card--landscape" : "polaroid-card";
     const angle = offset === 0 ? 0 : offset % 2 === 1 ? -3.5 * Math.min(offset, 2) : 3.2 * Math.min(offset, 2);
     const scale = 1 - Math.min(offset, 3) * 0.04;
     const shiftY = Math.min(offset, 3) * 6;
