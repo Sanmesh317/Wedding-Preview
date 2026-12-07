@@ -525,43 +525,54 @@ body.cover-open {
   margin-bottom: 0.85rem;
 }
 
+.ganesha-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
 .ganesha-stage {
   position: relative;
-  width: 196px;
-  height: 196px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 185px;
+  max-width: 55vw;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
-  -webkit-mask-image: radial-gradient(circle, black 64%, transparent 72%);
-  mask-image: radial-gradient(circle, black 64%, transparent 72%);
-}
-
-.ganesha-border {
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  border: 1.5px dashed rgba(189, 132, 109, 0.55);
-  box-shadow: inset 0 0 0 8px rgba(182, 139, 76, 0.08);
-  animation: rotateMandala 32s linear infinite;
-  will-change: transform;
-  transform: translateZ(0);
-}
-
-@keyframes rotateMandala {
-  from { transform: rotate(0deg) translateZ(0); }
-  to { transform: rotate(360deg) translateZ(0); }
+  overflow: hidden;
+  mix-blend-mode: multiply;
 }
 
 .ganesha-img {
-  position: relative;
-  z-index: 1;
-  width: 148px;
-  height: auto;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   display: block;
-  mix-blend-mode: multiply;
-  filter: contrast(1.24) brightness(1.08);
+  filter: contrast(1.3) brightness(1.08);
   user-select: none;
+  pointer-events: none;
+}
+
+/* Outer golden mandala ring — slowly rotating */
+.ganesha-border {
+  -webkit-mask-image: radial-gradient(circle, transparent 29%, black 31%);
+  mask-image: radial-gradient(circle, transparent 29%, black 31%);
+  animation: rotateMandala 32s linear infinite;
+  will-change: transform;
+}
+
+/* Inner Ganesha — stays still */
+.ganesha-center {
+  clip-path: circle(30% at 50% 50%);
+}
+
+@keyframes rotateMandala {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .sanskrit-shloka {
