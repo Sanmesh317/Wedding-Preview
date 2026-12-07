@@ -1581,14 +1581,11 @@ a.contact-chip:hover {
   background: var(--ivory);
   border: 1px solid var(--rose-gold);
   border-radius: 18px;
-  padding: 1.25rem 1.4rem;
-  max-width: 460px;
-  width: 92%;
-  max-height: 92vh;
+  padding: 1.4rem 1.5rem;
+  max-width: 680px;
+  width: 94%;
+  max-height: 90vh;
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   text-align: center;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
@@ -1620,9 +1617,9 @@ a.contact-chip:hover {
 }
 
 .modal-box img {
-  max-height: 58vh;
+  width: 100%;
   max-width: 100%;
-  width: auto;
+  max-height: 52vh;
   height: auto;
   object-fit: contain;
   border-radius: 12px;
@@ -1632,8 +1629,11 @@ a.contact-chip:hover {
 
 .dress-images-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.8rem;
+  align-items: center;
+  justify-items: center;
+  width: 100%;
 }
 
 .dress-images-grid img {
