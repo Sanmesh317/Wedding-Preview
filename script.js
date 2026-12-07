@@ -305,40 +305,7 @@ const dressDetails = {
       images: ["images/attire/evening_soiree.jpg"]
     }
   }
-};  kn: {
-    ev1: {
-      title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ",
-      body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐವರಿ, ಕ್ರೀಮ್ ಅಥವಾ ಪೇಸ್ಟಲ್ ಕುರ್ತಾ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
-      images: ["images/attire/bale-ladies.jpg", "images/attire/bale-gents.jpg"]
-    },
-    ev2: {
-      title: "ಮೆಹಂದಿ — ಉಡುಗೆ",
-      body: "ಹಸಿರು ಹೊರತುಪಡಿಸಿ ಉಳಿದೆಲ್ಲಾ ಬಣ್ಣಗಳು — ಗುಲಾಬಿ, ಪೀಚ್, ಹಳದಿ ಅಥವಾ ಪೇಸ್ಟಲ್ ಬಣ್ಣದ ಸುಂದರ ಉಡುಗೆ ಧರಿಸಿ.",
-      images: ["images/attire/mehendi-ladies.jpg", "images/attire/mehendi-gents.jpg"]
-    },
-    ev3: {
-      title: "ಹಳದಿ — ಉಡುಗೆ",
-      body: "ಎಲ್ಲಾ ಅತಿಥಿಗಳಿಗೆ ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆ — ಅರಿಶಿನದ ಸಂಭ್ರಮಕ್ಕೆ ಸೂಕ್ತವಾದ ಆರಾಮದಾಯಕ ಉಡುಗೆ.",
-      images: ["images/attire/haldi-ladies.jpg", "images/attire/haldi-gents.jpg"]
-    },
-    ev4: {
-      title: "ಮುಹೂರ್ತ — ಉಡುಗೆ",
-      body: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ, ಪಂಚೆ ಮತ್ತು ಹಬ್ಬದ ಉಡುಗೆ.",
-      images: ["images/attire/muhurtham-ladies.jpg", "images/attire/muhurtham-gents.jpg"]
-    },
-    ev5: {
-      title: "ವಿವಾಹ ಮಹೋತ್ಸವ — ಉಡುಗೆ",
-      body: "ಹಬ್ಬದ ಮತ್ತು ಆರಾಮದಾಯಕ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
-      images: ["images/attire/wedding-celebration.jpg"]
-    },
-    ev6: {
-      title: "ಸಂಜೆಯ ಸಂಭ್ರಮ — ಉಡುಗೆ",
-      body: "ಸಂಜೆಯ ಹಬ್ಬದ, ಕಾಕ್‌ಟೇಲ್ ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
-      images: ["images/attire/evening-soiree.jpg"]
-    }
-  }
-};
-
+}; 
 // =========================================================
 // 2. OUR STORY CHAPTERS (UNTOUCHED CHAPTERS & CAPTIONS)
 // =========================================================
