@@ -1,3 +1,33 @@
+// Run Open Invitation Cover immediately
+document.addEventListener("DOMContentLoaded", () => {
+  const bgMusic = document.getElementById("bgMusic");
+  const musicToggle = document.getElementById("musicToggle");
+  const inviteCover = document.getElementById("inviteCover");
+  const openInviteBtn = document.getElementById("openInviteBtn");
+
+  if (inviteCover && openInviteBtn) {
+    document.body.classList.add("cover-open");
+
+    openInviteBtn.addEventListener("click", () => {
+      if (bgMusic) {
+        bgMusic.volume = 0.5;
+        bgMusic.play().then(() => {
+          if (musicToggle) musicToggle.classList.add("playing");
+        }).catch(() => {});
+      }
+
+      inviteCover.classList.add("opening");
+      setTimeout(() => {
+        inviteCover.classList.add("hidden");
+        document.body.classList.remove("cover-open");
+      }, 520);
+      setTimeout(() => {
+        inviteCover.style.display = "none";
+      }, 1500);
+    });
+  }
+});
+
 // =========================================================
 // 1. TRANSLATIONS (ENGLISH & KANNADA)
 // =========================================================
@@ -859,24 +889,6 @@ function playMusic() {
     isPlaying = true;
     if (musicToggle) musicToggle.classList.add("playing");
   }).catch(() => {});
-}
-
-if (inviteCover && openInviteBtn) {
-  document.body.classList.add("cover-open");
-
-  openInviteBtn.addEventListener("click", () => {
-    playMusic();
-    inviteCover.classList.add("opening");
-
-    setTimeout(() => {
-      inviteCover.classList.add("hidden");
-      document.body.classList.remove("cover-open");
-    }, 520);
-
-    setTimeout(() => {
-      inviteCover.style.display = "none";
-    }, 1500);
-  });
 }
 
 if (musicToggle && bgMusic) {
