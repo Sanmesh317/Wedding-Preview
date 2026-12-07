@@ -348,19 +348,19 @@ const storyChapters = {
       quote: "\"It started with a simple hello, and somehow grew into our whole world.\""
     },
     kn: {
-      eyebrow: "2020–2021 • ಶುರುವಾದ ಪಯಣ",
+      eyebrow: "೨೦೨೦–೨೦೨೧ • ಮಧುರ ಆರಂಭ",
       title: "ಮೊದಲ ಮಾತು",
-      body: "2020ರಲ್ಲಿ ಇಬ್ಬರು ಸಹಪಾಠಿಗಳು, ನಿಶ್ಯಬ್ದ ಜಗತ್ತು ಮತ್ತು ಒಂದು ಸರಳ 'ಹಲೋ' ಯಾರೂ ಊಹಿಸದ ಸುಂದರ ಬಂಧಕ್ಕೆ ನಾಂದಿ ಹಾಡಿತು. ದಿನಗಳೆಲ್ಲಾ ಅನಂತ ಮಾತುಗಳು ಮತ್ತು ನಗುವಿನ ವೀಡಿಯೊ ಕರೆಗಳಾಗಿ ಬದಲಾದವು. ನವೆಂಬರ್ 2020ರಲ್ಲಿ ಉನ್ನತ ವ್ಯಾಸಂಗಕ್ಕಾಗಿ ಕಲಬುರಗಿಯಿಂದ ಬೆಂಗಳೂರಿಗೆ ಬಂದ ಪಯಣ ಹೊಸ ಕನಸುಗಳನ್ನು ಹತ್ತಿರ ತಂದಿತು—ಮತ್ತು 2021ರ ವೇಳೆಗೆ ಆ ಸ್ನೇಹ ಪ್ರೀತಿಯಾಗಿ ಅರಳಿತು.",
+      body: "ಇಬ್ಬರು ಸಹಪಾಠಿಗಳು, ನಿಶ್ಶಬ್ದದ ದಿನಗಳು, ಮತ್ತು ೨೦೨೦ ರಲ್ಲಿ ಶುರುವಾದ ಒಂದು ಸರಳ 'ಹಲೋ'—ಯಾರೂ ಊಹಿಸದ ಸುಂದರ ಕಥೆಗೆ ನಾಂದಿಯಾಯಿತು. ಕೊನೆಯಿಲ್ಲದ ಮಾತುಗಳು, ನಗುವಿನ ವಿಡಿಯೋ ಕರೆಗಳು, ಸಾಲದೆನಿಸುವಷ್ಟು ಸುಂದರ ಘಳಿಗೆಗಳು. ನವೆಂಬರ್ ೨೦೨೦ ರಲ್ಲಿ ಮುಂದಿನ ವ್ಯಾಸಂಗಕ್ಕಾಗಿ ಕಲಬುರಗಿಯಿಂದ ಬೆಂಗಳೂರಿಗೆ ಸಾಗಿದ ಪಯಣ ಹೊಸ ಕನಸುಗಳನ್ನು ಹತ್ತಿರ ತಂದು, ೨೦೨೧ ರಲ್ಲಿ ನಮ್ಮ ಸ್ನೇಹವು ಪ್ರೀತಿಯಾಗಿ ಅರಳಿತು.",
       quote: "\"ಒಂದು ಸರಳ 'ಹಲೋ' ದಿಂದ ಶುರುವಾದ ಪಯಣ, ಹೇಗೋ ನಮ್ಮ ಇಡೀ ಜಗತ್ತಾಗಿ ಬೆಳೆಯಿತು.\""
     },
     photos: [
-      { src: "images/our_story_pics/chapter_1/early_moments_1.jpg", caption: "Where it all quietly began" },
-      { src: "images/our_story_pics/chapter_1/early_moments_2.jpg", caption: "Endless talks & easy smiles" },
-      { src: "images/our_story_pics/chapter_1/early_moments_3.jpg", caption: "From classmates to confidants" },
-      { src: "images/our_story_pics/chapter_1/early_moments_4.jpg", caption: "Bengaluru days & new beginnings" },
-      { src: "images/our_story_pics/chapter_1/early_moments_5.jpg", caption: "When friendship turned to love" },
-      { src: "images/our_story_pics/chapter_1/early_moments_6.jpg", caption: "Favourite company, every day" },
-      { src: "images/our_story_pics/chapter_1/early_moments_7.jpg", caption: "Our earliest cherished chapters" }
+      { src: "our_story_pics/chapter_1/early_moments_1.jpg", caption: "Where it all began" },
+      { src: "our_story_pics/chapter_1/early_moments_2.jpg", caption: "Endless talks & smiles" },
+      { src: "our_story_pics/chapter_1/early_moments_3.jpg", caption: "From classmates to best friends" },
+      { src: "our_story_pics/chapter_1/early_moments_4.jpg", caption: "Kalaburagi to Bengaluru days" },
+      { src: "our_story_pics/chapter_1/early_moments_5.jpg", caption: "Little moments that meant everything" },
+      { src: "our_story_pics/chapter_1/early_moments_6.jpg", caption: "Hours that never felt enough" },
+      { src: "our_story_pics/chapter_1/early_moments_7.jpg", caption: "Friendship turning into love" }
     ]
   },
   ch2: {
@@ -368,24 +368,24 @@ const storyChapters = {
       eyebrow: "Growing Together",
       title: "Endless Hours, Trips & Birthdays",
       body: "Some of our favourite magic lives in the everyday moments: spontaneous trips, quiet getaways, birthday surprises and shared celebrations, and endless hours just being ourselves together. Through changing seasons and growing dreams, we found our favourite home in each other—learning that love is the sweetest choice we get to make every single day.",
-      quote: "\"Every mile and every birthday felt brighter with you by my side.\""
+      quote: "\"Two hearts that found a home in each other.\""
     },
     kn: {
       eyebrow: "ಜೊತೆಯ ಪಯಣ",
       title: "ಪ್ರವಾಸಗಳು, ಹುಟ್ಟುಹಬ್ಬ ಮತ್ತು ಜೊತೆಯ ಕ್ಷಣಗಳು",
       body: "ನಮ್ಮ ನೆಚ್ಚಿನ ಮಧುರ ಕ್ಷಣಗಳು ಸಣ್ಣಪುಟ್ಟ ಸಂಗತಿಗಳಲ್ಲೇ ಅಡಗಿವೆ—ದಿನವಿಡೀ ಜೊತೆಯಾಗಿ ಕಳೆದ ಕ್ಷಣಗಳು, ಅಂದುಕೊಳ್ಳದೆ ಹೊರಟ ಪ್ರವಾಸಗಳು, ಸಂಭ್ರಮದ ಹುಟ್ಟುಹಬ್ಬಗಳು ಮತ್ತು ಒಬ್ಬರನ್ನೊಬ್ಬರು ಅರ್ಥಮಾಡಿಕೊಂಡ ಆಳವಾದ ಬಂಧ. ಬದಲಾಗುವ ಋತುಗಳು ಮತ್ತು ಬೆಳೆಯುವ ಕನಸುಗಳ ನಡುವೆ, ಪ್ರತಿದಿನವೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಪ್ರೀತಿಯಿಂದ ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳುವುದೇ ಪ್ರೀತಿಯ ನಿಜವಾದ ಸೊಗಸು ಎಂಬುದನ್ನು ನಾವು ಕಂಡೆವು.",
-      quote: "\"ನಿನ್ನ ಜೊತೆಗಿನ ಪ್ರತಿ ಪ್ರವಾಸವೂ, ಪ್ರತಿ ಹುಟ್ಟುಹಬ್ಬವೂ ಇನ್ನಷ್ಟು ಮಧುರ.\""
+      quote: "\"ಎರಡು ಹೃದಯಗಳು ಒಂದನ್ನೊಂದು ತಮ್ಮ ಮನೆಯಾಗಿಸಿಕೊಂಡ ಕ್ಷಣ.\""
     },
     photos: [
-      { src: "images/our_story_pics/chapter_2/birthday_1.jpg", caption: "Birthday smiles & sweet surprises" },
-      { src: "images/our_story_pics/chapter_2/birthday_2.jpg", caption: "Another year, always together" },
-      { src: "images/our_story_pics/chapter_2/birthday_4.jpg", caption: "Celebrating every little milestone" },
-      { src: "images/our_story_pics/chapter_2/trip_1.jpg", caption: "Chasing horizons hand in hand" },
-      { src: "images/our_story_pics/chapter_2/trip_2.jpg", caption: "Postcards from our getaways" },
-      { src: "images/our_story_pics/chapter_2/trip_3.jpg", caption: "Scenic roads & favourite playlists" },
-      { src: "images/our_story_pics/chapter_2/trip_4.jpg", caption: "Collecting memories across miles" },
-      { src: "images/our_story_pics/chapter_2/trip_5.jpg", caption: "Sunsets made better together" },
-      { src: "images/our_story_pics/chapter_2/trip_6.jpg", caption: "Finding home wherever we go" }
+      { src: "our_story_pics/chapter_2/birthday_1.jpg", caption: "Birthday smiles & celebrations", landscape: true },
+      { src: "our_story_pics/chapter_2/birthday_2.jpg", caption: "Another year celebrating together" },
+      { src: "our_story_pics/chapter_2/birthday_4.jpg", caption: "Making every birthday special" },
+      { src: "our_story_pics/chapter_2/trip_1.jpg", caption: "Spontaneous getaways", landscape: true },
+      { src: "our_story_pics/chapter_2/trip_2.jpg", caption: "Collecting miles & memories", landscape: true },
+      { src: "our_story_pics/chapter_2/trip_3.jpg", caption: "Favourite travel partner" },
+      { src: "our_story_pics/chapter_2/trip_4.jpg", caption: "Through every season together", landscape: true },
+      { src: "our_story_pics/chapter_2/trip_5.jpg", caption: "Quiet escapes & endless talks" },
+      { src: "our_story_pics/chapter_2/trip_6.jpg", caption: "Choosing each other every day" }
     ]
   },
   ch3: {
@@ -393,22 +393,22 @@ const storyChapters = {
       eyebrow: "Blessings & Union",
       title: "Two Families, One Heart",
       body: "As life gently took shape, love found its way home to our families too. Her parents lovingly asked first if we were together, sharing how happy they would be to see us married if we were—and later, speaking to my parents and convincing them brought both worlds together. Two families, two cultures, and warm blessings wrapped around what our hearts had known all along.",
-      quote: "\"Two worlds met with warmth, and blessed our forever.\""
+      quote: "\"Two families, two cultures, and countless blessings.\""
     },
     kn: {
       eyebrow: "ಕುಟುಂಬದ ಆಶೀರ್ವಾದ",
       title: "ಎರಡು ಕುಟುಂಬ, ಒಂದು ಮನಸ್ಸು",
       body: "ಕಾಲ ಸರಿದಂತೆ ನಮ್ಮ ಬದುಕು ಹೊಸ ರೂಪ ಪಡೆಯಿತು; ನಮ್ಮ ಪ್ರೀತಿಗೆ ಕುಟುಂಬಗಳ ಆಶೀರ್ವಾದವೂ ಜೊತೆಯಾಯಿತು. ಮೊದಲು ಆಕೆಯ ಪೋಷಕರು ನಮ್ಮಿಬ್ಬರ ಸಂಬಂಧದ ಬಗ್ಗೆ ಪ್ರೀತಿಯಿಂದ ಕೇಳಿ, ಹೌದಾದರೆ ನಮ್ಮ ವಿವಾಹ ಮಾಡಲು ಸಂತೋಷಪಡುವುದಾಗಿ ತಿಳಿಸಿದರು; ನಂತರ ನಾನು ನನ್ನ ಪೋಷಕರೊಂದಿಗೆ ಮಾತನಾಡಿ ಅವರನ್ನು ಒಪ್ಪಿಸಿದೆ. ಹೀಗೆ ಎರಡು ಕುಟುಂಬಗಳು, ಎರಡು ಸಂಸ್ಕೃತಿಗಳು ಮತ್ತು ಹೃದಯತುಂಬಿದ ಆಶೀರ್ವಾದಗಳು ಒಂದಾಗಿ ನಮ್ಮ ಮನದ ಮಾತನ್ನು ಸಂಭ್ರಮಿಸಿದವು.",
-      quote: "\"ಎರಡು ಕುಟುಂಬಗಳ ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದದೊಂದಿಗೆ ನಮ್ಮ ಹೊಸ ಪಯಣ.\""
+      quote: "\"ಎರಡು ಕುಟುಂಬಗಳು, ಎರಡು ಸಂಸ್ಕೃತಿಗಳು ಮತ್ತು ಹಿರಿಯರ ಆಶೀರ್ವಾದ.\""
     },
     photos: [
-      { src: "images/our_story_pics/chapter_3/family_first_meet_1.jpg", caption: "When two families met with warmth" },
-      { src: "images/our_story_pics/chapter_3/family_first_meet_2.jpg", caption: "Smiles, stories & shared blessings" },
-      { src: "images/our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two homes becoming one" },
-      { src: "images/our_story_pics/chapter_3/engagement_1.jpeg", caption: "The ring & the promise" },
-      { src: "images/our_story_pics/chapter_3/engagement_2.jpeg", caption: "Blessed by both families" },
-      { src: "images/our_story_pics/chapter_3/engagement_3.jpeg", caption: "A joyful beginning" },
-      { src: "images/our_story_pics/chapter_3/engagement_4.jpeg", caption: "Forever starts here" }
+      { src: "our_story_pics/chapter_3/family_first_meet_1.jpg", caption: "When our families first met", landscape: true },
+      { src: "our_story_pics/chapter_3/family_first_meet_2.jpg", caption: "Warmth, smiles & open arms", landscape: true },
+      { src: "our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two worlds coming together", landscape: true },
+      { src: "our_story_pics/chapter_3/engagement_1.jpeg", caption: "The ring & the promise" },
+      { src: "our_story_pics/chapter_3/engagement_2.jpeg", caption: "Blessed by both families", landscape: true },
+      { src: "our_story_pics/chapter_3/engagement_3.jpeg", caption: "A joyful beginning", landscape: true },
+      { src: "our_story_pics/chapter_3/engagement_4.jpeg", caption: "Officially #Sanmesh", landscape: true }
     ]
   }
 };
