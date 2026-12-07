@@ -4,13 +4,14 @@
   --mulberry: #732C3F;
   --mulberry-dark: #571E2E;
   --rose-gold: #BD846D;
+  --royal-gold: #B68B4C;
   --sage: #6B7D67;
   --sage-soft: #EEF2EB;
-  --charcoal: #2B211F;
-  --muted: #584B47;
+  --charcoal: #362B29;
+  --muted: #6C5D58;
   --white: #FFFFFF;
-  --border-soft: rgba(189, 132, 109, 0.32);
-  --shadow-soft: 0 14px 36px rgba(54, 43, 41, 0.08);
+  --border-soft: rgba(189, 132, 109, 0.28);
+  --shadow-soft: 0 14px 36px rgba(54, 43, 41, 0.07);
 }
 
 * {
@@ -21,6 +22,8 @@
 
 html {
   scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -28,14 +31,19 @@ body {
   background-color: var(--ivory);
   color: var(--charcoal);
   line-height: 1.7;
-  overflow-x: hidden;
-  /* Lotus & Kolam Invitation Background */
+  max-width: 100%;
+  overflow-x: clip;
   background-image:
-    linear-gradient(rgba(255, 248, 239, 0.34), rgba(255, 248, 239, 0.34)),
+    linear-gradient(rgba(255, 248, 239, 0.45), rgba(255, 248, 239, 0.45)),
     url("images/bg-lotus-kolam.jpeg");
-  background-size: 560px auto;
+  background-size: 460px auto;
   background-repeat: repeat;
-  background-attachment: fixed;
+  background-position: top center;
+}
+
+img,
+svg {
+  max-width: 100%;
 }
 
 /* Kannada Active Typography */
@@ -47,18 +55,10 @@ body.lang-kn {
 body.lang-kn .hero-names,
 body.lang-kn .section-heading,
 body.lang-kn .script-name,
-body.lang-kn .event-title,
-body.lang-kn .footer-names,
-body.lang-kn .modal-title,
-body.lang-kn .storybook-title {
-  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
+body.lang-kn .event-title {
+  font-family: "Noto Serif Kannada", serif;
   font-weight: 700;
   line-height: 1.3;
-}
-
-body.lang-kn .hero-names {
-  font-size: clamp(1.5rem, 3.5vw, 2.3rem) !important;
-  line-height: 1.25;
 }
 
 body.lang-kn .section-heading {
@@ -69,15 +69,7 @@ body.lang-kn .event-title {
   font-size: clamp(1.35rem, 3.8vw, 1.75rem);
 }
 
-body.lang-kn .script-name {
-  font-size: clamp(1.6rem, 4vw, 2.1rem);
-}
-
-body.lang-kn .footer-names {
-  font-size: clamp(1.7rem, 4.5vw, 2.3rem);
-}
-
-/* ================= ENVELOPE OPEN INVITATION COVER ================= */
+/* ================= FULL-SCREEN LANDSCAPE ENVELOPE COVER ================= */
 body.cover-open {
   overflow: hidden;
 }
@@ -89,132 +81,113 @@ body.cover-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1.5rem;
-  perspective: 1400px;
-  /* Peacock & Lotus Cover Background */
-  background:
-    linear-gradient(rgba(255, 248, 239, 0.25), rgba(247, 236, 228, 0.35)),
-    url("images/bg-peacock-cover.jpeg") center / 520px repeat;
-  transition: opacity 1.05s ease 0.65s, transform 1.25s cubic-bezier(0.22, 1, 0.36, 1) 0.55s;
+  padding: 1.25rem;
+  background-color: var(--ivory);
+  background-image:
+    linear-gradient(rgba(255, 248, 239, 0.35), rgba(247, 236, 228, 0.45)),
+    url("images/bg-peacock-cover.jpeg");
+  background-size: 520px auto;
+  background-repeat: repeat;
+  background-position: center;
+  perspective: 1200px;
+  transition: opacity 0.95s ease, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Slower zoom out & fade away after the envelope flap opens */
-.invite-cover.opening {
+.invite-cover.opening .envelope-flap {
+  transform: rotateX(175deg);
+  opacity: 0.45;
+}
+
+.invite-cover.opening .cover-seal {
+  transform: translate(-50%, -50%) scale(0.8);
   opacity: 0;
-  transform: scale(1.22);
+}
+
+.invite-cover.hidden {
+  opacity: 0;
+  transform: scale(1.12);
   pointer-events: none;
 }
 
-.envelope-wrapper {
-  width: 100%;
-  max-width: 460px;
-  transform-style: preserve-3d;
-  transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
-}
-
-.invite-cover.opening .envelope-wrapper {
-  transform: scale(1.1) translateY(20px);
-}
-
-/* Rounded Rectangle Envelope Body */
 .envelope-body {
   position: relative;
-  width: 100%;
-  min-height: 390px;
-  padding: 9.8rem 1.8rem 2.4rem;
+  width: min(92vw, 620px);
+  max-width: 620px;
+  min-height: 310px;
+  padding: 4.4rem 2.4rem 2.2rem;
   text-align: center;
-  background: linear-gradient(180deg, #FFFBF5 0%, #F9EFE6 100%);
-  border: 1.5px solid rgba(189, 132, 109, 0.55);
-  border-radius: 22px;
-  box-shadow:
-    0 24px 60px rgba(54, 43, 41, 0.18),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.8);
-  overflow: visible;
+  border: 1.5px solid rgba(189, 132, 109, 0.58);
+  border-radius: 20px;
+  background: rgba(255, 248, 239, 0.92);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 24px 60px rgba(54, 43, 41, 0.16);
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Triangular Top Flap */
+.invite-cover.opening .envelope-body {
+  transform: scale(1.06);
+}
+
 .envelope-flap {
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
-  height: 132px;
-  background: linear-gradient(180deg, #F3E3D7 0%, #EBD4C4 100%);
+  height: 92px;
+  background: linear-gradient(180deg, rgba(247, 236, 228, 0.96) 0%, rgba(255, 248, 239, 0.88) 100%);
   clip-path: polygon(0 0, 100% 0, 50% 100%);
-  border-radius: 22px 22px 0 0;
+  border-bottom: 1px solid rgba(189, 132, 109, 0.4);
   transform-origin: top center;
-  transform: rotateX(0deg);
-  transition: transform 0.95s cubic-bezier(0.34, 1.25, 0.64, 1);
-  z-index: 4;
-  filter: drop-shadow(0 6px 10px rgba(54, 43, 41, 0.12));
-}
-
-.invite-cover.opening .envelope-flap {
-  transform: rotateX(180deg);
-  z-index: 1;
-}
-
-/* Subtle Envelope Side/Bottom Pocket Lines */
-.envelope-pocket {
-  position: absolute;
-  inset: 0;
-  border-radius: 22px;
-  pointer-events: none;
-  background:
-    linear-gradient(135deg, rgba(189, 132, 109, 0.07) 0%, transparent 45%),
-    linear-gradient(225deg, rgba(189, 132, 109, 0.07) 0%, transparent 45%);
+  transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.85s ease;
   z-index: 2;
 }
 
-/* Wax Seal Anchored at Tip of Flap */
 .cover-seal {
   position: absolute;
-  top: 102px;
+  top: 76px;
   left: 50%;
-  transform: translateX(-50%);
-  width: 56px;
-  height: 56px;
+  transform: translate(-50%, -50%);
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   background: radial-gradient(circle at 32% 30%, #8C3B51 0%, var(--mulberry) 62%, var(--mulberry-dark) 100%);
   color: var(--ivory);
   font-family: "Libre Baskerville", serif;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   display: flex;
   align-items: center;
   justify-content: center;
   border: 2px solid rgba(255, 248, 239, 0.9);
-  box-shadow: 0 8px 20px rgba(87, 30, 46, 0.3), inset 0 0 0 3px rgba(189, 132, 109, 0.4);
-  z-index: 5;
-  transition: transform 0.55s ease, opacity 0.45s ease;
-}
-
-.invite-cover.opening .cover-seal {
-  transform: translateX(-50%) scale(0.7);
-  opacity: 0;
+  box-shadow: 0 6px 18px rgba(87, 30, 46, 0.28), inset 0 0 0 3px rgba(189, 132, 109, 0.35);
+  z-index: 3;
+  transition: transform 0.55s ease, opacity 0.55s ease;
 }
 
 .envelope-content {
   position: relative;
-  z-index: 3;
-  margin-top: 0.9rem;
+  z-index: 1;
+  padding-top: 2.1rem;
 }
 
 .cover-kannada {
   font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
   color: var(--sage);
-  font-size: 1.08rem;
+  font-size: 1.02rem;
   font-weight: 600;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.3rem;
 }
 
 .cover-names {
   font-family: "Tangerine", cursive;
-  font-size: clamp(3.1rem, 9.5vw, 4.3rem);
+  font-size: clamp(2.55rem, 6.2vw, 4.1rem);
   font-weight: 700;
   color: var(--mulberry);
-  line-height: 1.02;
+  line-height: 1.05;
+  white-space: nowrap;
   margin-bottom: 0.5rem;
 }
 
@@ -225,9 +198,9 @@ body.cover-open {
 
 .cover-date {
   font-style: italic;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   color: var(--muted);
-  margin-bottom: 1.65rem;
+  margin-bottom: 1.5rem;
 }
 
 .cover-open-btn {
@@ -240,9 +213,9 @@ body.cover-open {
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.16em;
-  padding: 0.85rem 2.1rem;
+  padding: 0.82rem 2.1rem;
   cursor: pointer;
-  box-shadow: 0 8px 22px rgba(115, 44, 63, 0.28);
+  box-shadow: 0 8px 20px rgba(115, 44, 63, 0.24);
   transition: background-color 0.22s ease, transform 0.22s ease;
 }
 
@@ -264,7 +237,7 @@ body.cover-open {
   gap: 0.5rem;
   background: rgba(255, 248, 239, 0.94);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(189, 132, 109, 0.24);
+  border-bottom: 1px solid rgba(189, 132, 109, 0.22);
   z-index: 120;
 }
 
@@ -286,13 +259,13 @@ body.cover-open {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.2rem;
+  gap: 1.25rem;
 }
 
 .nav-links a {
   font-size: 0.68rem;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.16em;
   color: var(--charcoal);
   text-decoration: none;
   transition: color 0.2s ease;
@@ -308,7 +281,6 @@ body.cover-open {
   gap: 0.42rem;
 }
 
-/* Compact Language Toggle */
 .lang-toggle {
   display: inline-flex;
   align-items: center;
@@ -348,13 +320,13 @@ body.cover-open {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  border: 1px solid rgba(189, 132, 109, 0.5);
+  border: 1px solid rgba(189, 132, 109, 0.45);
   background: var(--ivory);
   color: var(--mulberry);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -397,6 +369,7 @@ body.cover-open {
 /* ================= HERO SECTION ================= */
 .hero {
   position: relative;
+  width: 100%;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -497,8 +470,10 @@ body.cover-open {
 
 /* ================= SHARED SECTIONS ================= */
 .section {
-  padding: 4.25rem 1.25rem;
+  width: 100%;
+  padding: 4.1rem 1.25rem;
   position: relative;
+  overflow-x: clip;
 }
 
 .container {
@@ -518,7 +493,6 @@ body.cover-open {
 
 .section-eyebrow {
   font-size: 0.7rem;
-  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.22em;
   color: var(--sage);
@@ -540,7 +514,7 @@ body.cover-open {
   margin-top: 0.4rem;
 }
 
-/* ================= BLESSING & ROTATING GANESHA (CLEAN CIRCLE) ================= */
+/* ================= BLESSING & GANESHA ================= */
 .blessing-section {
   padding-top: 4.5rem;
 }
@@ -548,44 +522,46 @@ body.cover-open {
 .ganesha-wrap {
   display: flex;
   justify-content: center;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.85rem;
 }
 
 .ganesha-stage {
   position: relative;
-  width: 185px;
-  max-width: 55vw;
-  aspect-ratio: 1 / 1;
+  width: 196px;
+  height: 196px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
-  overflow: hidden;
-  mix-blend-mode: multiply;
-}
-
-.ganesha-img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-  filter: contrast(1.35) brightness(1.12);
-  user-select: none;
-  pointer-events: none;
+  -webkit-mask-image: radial-gradient(circle, black 64%, transparent 72%);
+  mask-image: radial-gradient(circle, black 64%, transparent 72%);
 }
 
 .ganesha-border {
-  -webkit-mask-image: radial-gradient(circle, transparent 28%, black 31%, black 67%, transparent 72%);
-  mask-image: radial-gradient(circle, transparent 28%, black 31%, black 67%, transparent 72%);
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(189, 132, 109, 0.55);
+  box-shadow: inset 0 0 0 8px rgba(182, 139, 76, 0.08);
   animation: rotateMandala 32s linear infinite;
-}
-
-.ganesha-center {
-  clip-path: circle(30% at 50% 50%);
+  will-change: transform;
+  transform: translateZ(0);
 }
 
 @keyframes rotateMandala {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from { transform: rotate(0deg) translateZ(0); }
+  to { transform: rotate(360deg) translateZ(0); }
+}
+
+.ganesha-img {
+  position: relative;
+  z-index: 1;
+  width: 148px;
+  height: auto;
+  display: block;
+  mix-blend-mode: multiply;
+  filter: contrast(1.24) brightness(1.08);
+  user-select: none;
 }
 
 .sanskrit-shloka {
@@ -597,8 +573,8 @@ body.cover-open {
 }
 
 .guru-blessing {
-  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
-  font-size: 1.02rem;
+  font-family: "Noto Serif Kannada", serif;
+  font-size: 0.98rem;
   font-weight: 600;
   color: var(--mulberry);
   letter-spacing: 0.02em;
@@ -606,8 +582,8 @@ body.cover-open {
 }
 
 .kannada-title {
-  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
-  font-size: 1.2rem;
+  font-family: "Noto Serif Kannada", serif;
+  font-size: 1.15rem;
   font-weight: 700;
   color: var(--sage);
   margin-top: 0.3rem;
@@ -626,23 +602,22 @@ body.cover-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
+  gap: 1.2rem;
   flex-wrap: wrap;
   margin-bottom: 2.8rem;
 }
 
 .family-block {
   flex: 1 1 260px;
-  max-width: 310px;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(189, 132, 109, 0.42);
-  border-radius: 18px;
+  max-width: 300px;
   padding: 1.5rem 1.25rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(189, 132, 109, 0.42);
   box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
 }
 
 .script-name {
@@ -656,7 +631,6 @@ body.cover-open {
   font-size: 0.84rem;
   color: var(--charcoal);
   margin-top: 0.45rem;
-  line-height: 1.5;
 }
 
 .parents-meta em {
@@ -798,12 +772,11 @@ body.cover-open {
   border-radius: 999px;
   border: 1px solid var(--sage);
   color: var(--sage);
-  background: rgba(255, 255, 255, 0.65);
   font-size: 0.72rem;
-  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.11em;
   text-decoration: none;
+  background: rgba(255, 248, 239, 0.75);
   transition: all 0.2s ease;
 }
 
@@ -812,7 +785,7 @@ body.cover-open {
   color: var(--white);
 }
 
-/* ================= FLOWER CONFETTI ================= */
+/* ================= PINK HEART BLAST CONFETTI ================= */
 .petal-container {
   position: fixed;
   inset: 0;
@@ -821,20 +794,33 @@ body.cover-open {
   z-index: 200;
 }
 
-.flower-confetti {
-  position: absolute;
-  top: -40px;
+.heart-confetti {
+  position: fixed;
+  left: var(--start-x);
+  top: var(--start-y);
   will-change: transform, opacity;
-  animation: flowerFall linear forwards;
+  pointer-events: none;
+  animation: heartBlast var(--dur, 1.8s) cubic-bezier(0.16, 0.84, 0.44, 1) forwards;
 }
 
-@keyframes flowerFall {
-  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(0.85); opacity: 0.95; }
-  50% { transform: translate3d(var(--sway), 50vh, 0) rotate(180deg) scale(1); opacity: 0.92; }
-  100% { transform: translate3d(calc(var(--sway) * -0.8), 108vh, 0) rotate(360deg) scale(0.9); opacity: 0; }
+@keyframes heartBlast {
+  0% {
+    transform: translate(-50%, -50%) translate3d(0, 0, 0) scale(0.3) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.92;
+  }
+  100% {
+    transform: translate(-50%, -50%) translate3d(var(--tx), var(--ty), 0) scale(var(--scale, 1.1)) rotate(var(--rot, 180deg));
+    opacity: 0;
+  }
 }
 
-/* ================= WINDING EVENTS (SEAMLESS BG + LIGHTER OVERLAY) ================= */
+/* ================= WINDING EVENTS (SEAMLESS BACKGROUND) ================= */
 .events-section {
   background: transparent;
 }
@@ -879,7 +865,7 @@ body.cover-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 16px rgba(54, 43, 41, 0.08);
+  box-shadow: 0 6px 16px rgba(54, 43, 41, 0.06);
 }
 
 .path-motif svg {
@@ -891,12 +877,10 @@ body.cover-open {
   width: 100%;
   max-width: 345px;
   padding: 0.38rem;
-  border-radius: 16px;
+  border-radius: 18px;
   box-shadow: var(--shadow-soft);
   background-size: cover;
   background-position: center;
-  background-repeat: no-repeat;
-  overflow: hidden;
 }
 
 .tint-sage { background-color: #EDF2EA; }
@@ -904,114 +888,99 @@ body.cover-open {
 .tint-cream { background-color: #FAF3E3; }
 .tint-mulberry { background-color: #F5E6EA; }
 
-.event-bg-1 {
-  background-image: linear-gradient(rgba(237, 242, 234, 0.16), rgba(237, 242, 234, 0.22)), url("images/event-bale-shastra.jpg");
-}
-.event-bg-2 {
-  background-image: linear-gradient(rgba(248, 236, 231, 0.16), rgba(248, 236, 231, 0.22)), url("images/event-mehendi.jpg");
-}
-.event-bg-3 {
-  background-image: linear-gradient(rgba(250, 243, 227, 0.16), rgba(250, 243, 227, 0.22)), url("images/event-haldi.jpg");
-}
-.event-bg-4 {
-  background-image: linear-gradient(rgba(245, 230, 234, 0.16), rgba(245, 230, 234, 0.22)), url("images/event-muhurtham.jpg");
-}
-.event-bg-5 {
-  background-image: linear-gradient(rgba(237, 242, 234, 0.16), rgba(237, 242, 234, 0.22)), url("images/event-celebration.jpg");
-}
-.event-bg-6 {
-  background-image: linear-gradient(rgba(248, 236, 231, 0.16), rgba(248, 236, 231, 0.22)), url("images/event-reception.jpg");
-}
+.event-bg-1 { background-image: linear-gradient(rgba(237, 242, 234, 0.32), rgba(237, 242, 234, 0.42)), url("images/event-bale-shastra.jpg"); }
+.event-bg-2 { background-image: linear-gradient(rgba(248, 236, 231, 0.32), rgba(248, 236, 231, 0.42)), url("images/event-mehendi.jpg"); }
+.event-bg-3 { background-image: linear-gradient(rgba(250, 243, 227, 0.32), rgba(250, 243, 227, 0.42)), url("images/event-haldi.jpg"); }
+.event-bg-4 { background-image: linear-gradient(rgba(245, 230, 234, 0.32), rgba(245, 230, 234, 0.42)), url("images/event-muhurtham.jpg"); }
+.event-bg-5 { background-image: linear-gradient(rgba(237, 242, 234, 0.32), rgba(237, 242, 234, 0.42)), url("images/event-celebration.jpg"); }
+.event-bg-6 { background-image: linear-gradient(rgba(248, 236, 231, 0.32), rgba(248, 236, 231, 0.42)), url("images/event-reception.jpg"); }
 
-/* Lighter scrim so photos show clearly while keeping dark fonts crisp */
 .card-inner {
   border: 1px solid rgba(115, 44, 63, 0.28);
-  border-radius: 12px;
-  padding: 0.92rem 0.92rem;
+  border-radius: 13px;
+  padding: 0.95rem 0.95rem;
   text-align: center;
-  background: rgba(255, 249, 242, 0.60);
-  backdrop-filter: blur(1.8px);
+  background: rgba(255, 248, 239, 0.68);
+  backdrop-filter: blur(2px);
 }
 
 .event-date-cap {
-  font-size: 0.65rem;
+  font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.13em;
-  color: #3E523B;
-  margin-bottom: 0.15rem;
+  letter-spacing: 0.14em;
+  color: #465743;
+  margin-bottom: 0.2rem;
 }
 
 .event-title {
   font-family: "Tangerine", cursive;
-  font-size: clamp(2rem, 4.8vw, 2.4rem);
+  font-size: clamp(2.15rem, 5.5vw, 2.65rem);
   font-weight: 700;
-  color: #54192A;
+  color: var(--mulberry-dark);
   line-height: 1.05;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
 }
 
 .event-desc {
-  font-size: 0.79rem;
+  font-size: 0.81rem;
   font-weight: 500;
-  color: #1F1716;
-  line-height: 1.44;
-  margin-bottom: 0.58rem;
+  color: #2B211F;
+  line-height: 1.48;
+  margin-bottom: 0.7rem;
 }
 
 .event-meta {
   display: flex;
   flex-direction: column;
-  gap: 0.26rem;
-  margin-bottom: 0.58rem;
+  gap: 0.32rem;
+  margin-bottom: 0.7rem;
   text-align: left;
-  font-size: 0.78rem;
+  font-size: 0.79rem;
 }
 
 .event-meta div {
   display: grid;
-  grid-template-columns: 68px 1fr;
+  grid-template-columns: 74px 1fr;
   gap: 0.5rem;
   padding-bottom: 0.22rem;
-  border-bottom: 1px dashed rgba(115, 44, 63, 0.28);
+  border-bottom: 1px dashed rgba(115, 44, 63, 0.25);
 }
 
 .event-meta dt {
-  font-size: 0.65rem;
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #7A3E29;
+  color: #7D4935;
   font-weight: 700;
 }
 
 .event-meta dd {
-  color: #1E1615;
-  font-weight: 700;
+  color: #2B211F;
+  font-weight: 600;
 }
 
 .event-note {
   font-style: italic;
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: #2A201E;
+  font-size: 0.77rem;
+  color: #362B29;
   line-height: 1.4;
-  margin-bottom: 0.68rem;
+  margin-bottom: 0.8rem;
 }
 
 .event-actions {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
+  gap: 0.42rem;
 }
 
 .event-btn {
   display: block;
   width: 100%;
-  padding: 0.48rem 0.75rem;
+  padding: 0.54rem 0.8rem;
   border-radius: 999px;
   font-family: inherit;
-  font-size: 0.62rem;
-  font-weight: 700;
+  font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   text-decoration: none;
@@ -1030,145 +999,115 @@ body.cover-open {
 }
 
 .event-btn.outlined {
-  background: rgba(255, 248, 239, 0.85);
-  color: #3E523B;
-  border: 1.2px solid #4A5E47;
+  background: rgba(255, 248, 239, 0.76);
+  color: #465743;
+  border: 1px solid #465743;
+  font-weight: 600;
 }
 
 .event-btn.outlined:hover:not(.disabled) {
   background: var(--sage);
   color: var(--white);
+  border-color: var(--sage);
 }
 
 .event-btn.disabled {
-  opacity: 0.8;
+  opacity: 0.65;
   cursor: default;
 }
 
-/* ================= OUR LOVE STORY (STORYBOOK + POLAROIDS) ================= */
-.story-section {
-  text-align: center;
-}
-
-.story-lead-quote {
-  font-style: italic;
-  font-size: 0.95rem;
-  color: var(--muted);
-  max-width: 560px;
-  margin: 0.55rem auto 0;
-}
-
+/* ================= OUR STORY & MEMORIES (STORYBOOK) ================= */
 .chapter-switcher {
-  display: inline-flex;
+  display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
-  gap: 6px;
-  background: rgba(255, 248, 239, 0.92);
-  border: 1px solid rgba(189, 132, 109, 0.45);
-  border-radius: 999px;
-  padding: 5px;
-  margin: 0.5rem auto 2.2rem;
-  box-shadow: 0 8px 22px rgba(54, 43, 41, 0.06);
+  gap: 0.55rem;
+  margin-bottom: 2.2rem;
 }
 
 .chapter-tab {
-  border: none;
-  background: transparent;
+  border: 1px solid rgba(189, 132, 109, 0.5);
+  background: rgba(255, 248, 239, 0.88);
   color: var(--charcoal);
   font-family: inherit;
   font-size: 0.72rem;
-  font-weight: 700;
-  padding: 0.5rem 1.05rem;
+  letter-spacing: 0.05em;
+  padding: 0.52rem 1.05rem;
   border-radius: 999px;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: all 0.22s ease;
 }
 
+.chapter-tab.active,
 .chapter-tab:hover {
-  color: var(--mulberry);
-}
-
-.chapter-tab.active {
   background: var(--mulberry);
   color: var(--white);
-  box-shadow: 0 4px 12px rgba(115, 44, 63, 0.25);
+  border-color: var(--mulberry);
 }
 
 .storybook-spread {
   display: grid;
-  grid-template-columns: 1.08fr 0.92fr;
+  grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
   gap: 2.2rem;
-  max-width: 920px;
+  max-width: 960px;
   margin: 0 auto;
 }
 
 .storybook-card {
-  position: relative;
-  background: linear-gradient(145deg, #FFFDF9 0%, #FAF0E6 100%);
-  border: 1.5px solid rgba(189, 132, 109, 0.55);
-  border-left: 7px solid #D9B4A1;
-  border-radius: 10px 18px 18px 10px;
-  padding: 0.55rem;
-  box-shadow:
-    0 18px 40px rgba(54, 43, 41, 0.11),
-    inset 4px 0 10px rgba(189, 132, 109, 0.14);
-  text-align: center;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(189, 132, 109, 0.45);
+  border-radius: 20px;
+  padding: 0.6rem;
+  box-shadow: var(--shadow-soft);
 }
 
 .storybook-inner {
-  position: relative;
-  border: 1px solid rgba(189, 132, 109, 0.38);
-  border-radius: 6px 14px 14px 6px;
-  padding: 2rem 1.65rem 1.85rem;
-  background: rgba(255, 252, 247, 0.72);
+  border: 1px solid rgba(189, 132, 109, 0.32);
+  border-radius: 15px;
+  padding: 2rem 1.65rem;
+  text-align: left;
+  background: rgba(255, 248, 239, 0.65);
 }
 
 .storybook-eyebrow {
-  font-size: 0.65rem;
-  font-weight: 700;
+  font-size: 0.68rem;
   text-transform: uppercase;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.16em;
   color: var(--sage);
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.45rem;
 }
 
 .storybook-title {
-  font-family: "Libre Baskerville", Georgia, serif;
-  font-size: clamp(1.22rem, 2.6vw, 1.55rem);
-  font-weight: 700;
+  font-family: "Tangerine", cursive;
+  font-size: clamp(2.4rem, 5vw, 3.1rem);
   color: var(--mulberry);
-  line-height: 1.3;
-  margin-bottom: 1rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid rgba(189, 132, 109, 0.3);
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
 }
 
 .storybook-body {
   font-size: 0.87rem;
   color: var(--charcoal);
   line-height: 1.75;
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.25rem;
 }
 
-.storybook-quote {
+.storybook-footer-quote {
   font-style: italic;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--rose-gold);
-  line-height: 1.5;
-  padding-top: 0.75rem;
-  border-top: 1px dashed rgba(189, 132, 109, 0.35);
+  border-top: 1px dashed rgba(189, 132, 109, 0.4);
+  padding-top: 0.85rem;
 }
 
 .storybook-photos {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  text-align: center;
 }
 
-/* ================= PRE-WEDDING GALLERY (NO TOP LINE) ================= */
+/* ================= PRE-WEDDING STACKED POLAROID GALLERY ================= */
 .gallery-section {
+  padding-top: 2.5rem;
   border-top: none;
 }
 
@@ -1178,24 +1117,22 @@ body.cover-open {
   justify-content: center;
   align-items: center;
   gap: 4px;
-  background: rgba(255, 248, 239, 0.92);
+  background: var(--blush);
   border: 1px solid rgba(189, 132, 109, 0.45);
   border-radius: 999px;
   padding: 4px;
-  margin: 0.5rem auto 2rem;
-  box-shadow: 0 8px 20px rgba(54, 43, 41, 0.05);
+  margin: 0.8rem auto 2rem;
 }
 
 .album-tab {
   border: none;
   background: transparent;
-  color: var(--charcoal);
+  color: var(--muted);
   font-family: inherit;
-  font-size: 0.7rem;
-  font-weight: 700;
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  padding: 0.5rem 1.15rem;
+  padding: 0.48rem 0.95rem;
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.25s ease;
@@ -1208,10 +1145,9 @@ body.cover-open {
 
 .card-stack-stage {
   position: relative;
-  height: 380px;
-  width: 300px;
-  max-width: 84vw;
-  margin: 0 auto 1.25rem;
+  height: 390px;
+  max-width: 310px;
+  margin: 0 auto 1.3rem;
   perspective: 1000px;
 }
 
@@ -1224,11 +1160,11 @@ body.cover-open {
 .polaroid-card {
   position: absolute;
   inset: 0;
-  background: var(--white);
+  background: var(--ivory);
   border: 1px solid rgba(189, 132, 109, 0.45);
   border-radius: 14px;
   padding: 12px 12px 46px;
-  box-shadow: 0 14px 32px rgba(54, 43, 41, 0.14);
+  box-shadow: 0 14px 32px rgba(54, 43, 41, 0.13);
   transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
   cursor: pointer;
   user-select: none;
@@ -1312,18 +1248,17 @@ body.cover-open {
 
 .stack-counter {
   font-size: 0.78rem;
-  font-weight: 700;
   color: var(--muted);
   min-width: 48px;
 }
 
-/* ================= TRAVEL NOTE (PAIRED WITH RSVP) ================= */
+/* ================= TRAVEL NOTE ================= */
 .travel-section {
-  padding-bottom: 1.5rem;
+  padding-bottom: 1.8rem;
 }
 
 .travel-card {
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.9);
   border: 1px solid var(--border-soft);
   border-radius: 22px;
   padding: 2.2rem 1.5rem;
@@ -1375,10 +1310,9 @@ body.cover-open {
   padding: 0.62rem 1.3rem;
 }
 
-/* ================= INTERACTIVE RSVP ================= */
+/* ================= INTERACTIVE RSVP (DARKER TYPOGRAPHY) ================= */
 .rsvp-section {
-  padding-top: 2.2rem;
-  padding-bottom: 2.5rem;
+  padding-top: 2rem;
 }
 
 .rsvp-header {
@@ -1386,28 +1320,28 @@ body.cover-open {
   margin-bottom: 1.6rem;
 }
 
-/* Slightly darkened RSVP watermark */
 .rsvp-watermark {
   display: block;
   font-size: clamp(3.4rem, 11vw, 5.5rem);
   letter-spacing: 0.22em;
-  color: rgba(154, 96, 82, 0.34);
+  color: rgba(115, 44, 63, 0.42);
   line-height: 0.9;
   user-select: none;
 }
 
 .floral-divider {
-  margin: -0.75rem auto 0.65rem;
+  margin: -0.55rem auto 0.65rem;
 }
 
 .rsvp-intro {
   font-style: italic;
-  font-size: 0.9rem;
-  color: var(--muted);
+  font-size: 0.92rem;
+  color: #4A3936;
+  font-weight: 500;
 }
 
 .rsvp-card {
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.92);
   border: 1px solid var(--border-soft);
   border-radius: 22px;
   padding: 2.2rem 1.8rem;
@@ -1421,31 +1355,34 @@ body.cover-open {
 
 .field-group > label {
   display: block;
-  font-size: 0.66rem;
+  font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.16em;
-  color: var(--sage);
+  color: #465743;
   margin-bottom: 0.45rem;
 }
 
 .field-group input[type="text"],
 .field-group input[type="number"],
-.field-group select {
+.field-group select,
+.field-group textarea {
   width: 100%;
   border: none;
-  border-bottom: 1px solid rgba(189, 132, 109, 0.45);
+  border-bottom: 1px solid rgba(189, 132, 109, 0.55);
   background: transparent;
   padding: 0.55rem 0.1rem;
   font-family: inherit;
   font-size: 0.9rem;
-  color: var(--charcoal);
+  font-weight: 500;
+  color: #261C1A;
   outline: none;
   transition: border-color 0.2s ease;
 }
 
 .field-group input:focus,
-.field-group select:focus {
+.field-group select:focus,
+.field-group textarea:focus {
   border-bottom-color: var(--mulberry);
 }
 
@@ -1482,8 +1419,8 @@ body.cover-open {
 }
 
 .tile-text small {
-  font-size: 0.7rem;
-  color: var(--muted);
+  font-size: 0.72rem;
+  color: #4E3E3B;
 }
 
 .seal-grid {
@@ -1530,13 +1467,13 @@ body.cover-open {
 
 .seal-card strong {
   font-size: 0.85rem;
-  color: var(--charcoal);
+  color: #261C1A;
 }
 
 .seal-card small {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-style: italic;
-  color: var(--muted);
+  color: #4E3E3B;
   text-align: center;
 }
 
@@ -1546,50 +1483,11 @@ body.cover-open {
 }
 
 .submit-pill {
-  padding: 0.72rem 2.2rem;
+  padding: 0.75rem 2.2rem;
   font-size: 0.72rem;
 }
 
-.alt-form-note {
-  margin-top: 0.85rem;
-  font-size: 0.76rem;
-  color: var(--muted);
-}
-
-.alt-form-note a {
-  color: var(--mulberry);
-}
-
-.contacts-bar {
-  margin-top: 1.75rem;
-  text-align: center;
-}
-
-.contacts-label {
-  font-style: italic;
-  font-size: 0.82rem;
-  color: var(--muted);
-  margin-bottom: 0.6rem;
-}
-
-.contacts-list {
-  display: flex;
-  justify-content: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-}
-
-.contact-chip {
-  padding: 0.42rem 0.95rem;
-  border-radius: 999px;
-  border: 1px solid var(--border-soft);
-  background: var(--white);
-  color: var(--mulberry);
-  font-size: 0.78rem;
-  text-decoration: none;
-}
-
-/* ================= ATTIRE PHOTO MODAL & LIGHTBOX ================= */
+/* ================= MODALS & LIGHTBOX ================= */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1611,8 +1509,8 @@ body.cover-open {
   background: var(--ivory);
   border: 1px solid var(--rose-gold);
   border-radius: 18px;
-  padding: 1.8rem 1.5rem;
-  max-width: 540px;
+  padding: 2rem 1.6rem;
+  max-width: 520px;
   width: 100%;
   max-height: 88vh;
   overflow-y: auto;
@@ -1626,63 +1524,35 @@ body.cover-open {
   right: 14px;
   border: none;
   background: transparent;
-  font-size: 1.5rem;
+  font-size: 1.6rem;
   color: var(--muted);
   cursor: pointer;
 }
 
 .modal-title {
   font-family: "Tangerine", cursive;
-  font-size: 2.3rem;
+  font-size: 2.35rem;
   color: var(--mulberry);
-  margin: 0.2rem 0 1rem;
+  margin: 0.2rem 0 0.6rem;
 }
 
-.dress-photo-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 0.85rem;
-}
-
-.dress-photo-card {
-  background: var(--white);
-  border: 1px solid rgba(189, 132, 109, 0.35);
-  border-radius: 12px;
-  padding: 8px;
-  box-shadow: 0 6px 16px rgba(54, 43, 41, 0.08);
-}
-
-.dress-photo-frame {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  border-radius: 8px;
-  overflow: hidden;
-  background: var(--blush);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.dress-photo-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.dress-photo-placeholder {
-  font-size: 0.72rem;
-  font-style: italic;
-  color: var(--muted);
-  padding: 0.75rem;
-  text-align: center;
-}
-
-.dress-photo-label {
-  font-size: 0.74rem;
-  font-style: italic;
+.modal-body {
+  font-size: 0.86rem;
   color: var(--charcoal);
-  margin-top: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.dress-images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.8rem;
+}
+
+.dress-images-grid img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(189, 132, 109, 0.4);
+  display: block;
 }
 
 .lightbox-inner {
@@ -1714,35 +1584,23 @@ body.cover-open {
   margin-top: 0.65rem;
 }
 
-/* ================= SEAMLESS FOOTER ================= */
+/* ================= GRAND & ROYAL CLOSING FOOTER ================= */
 .footer {
   position: relative;
   background: transparent;
   border-top: none;
   text-align: center;
-  padding: 1.5rem 1.25rem 3rem;
-}
-
-.footer-frame {
-  position: relative;
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 2.6rem 1.6rem 2.2rem;
-  border: 1px solid rgba(189, 132, 109, 0.42);
-  border-radius: 22px;
-  background: rgba(255, 250, 244, 0.82);
-  backdrop-filter: blur(4px);
-  box-shadow: var(--shadow-soft);
-  overflow: visible;
+  padding: 2.4rem 1.25rem 3rem;
+  margin-top: 0.5rem;
 }
 
 .footer-wax-seal {
   position: absolute;
-  top: 0;
+  top: 2.4rem;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 50px;
-  height: 50px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   background: radial-gradient(circle at 32% 30%, #8C3B51 0%, var(--mulberry) 62%, var(--mulberry-dark) 100%);
   color: var(--ivory);
@@ -1754,41 +1612,60 @@ body.cover-open {
   align-items: center;
   justify-content: center;
   border: 2px solid rgba(255, 248, 239, 0.9);
-  box-shadow: 0 6px 18px rgba(87, 30, 46, 0.28), inset 0 0 0 3px rgba(189, 132, 109, 0.35);
+  box-shadow: 0 8px 20px rgba(87, 30, 46, 0.3), inset 0 0 0 3px rgba(182, 139, 76, 0.45);
   z-index: 3;
   user-select: none;
 }
 
-.footer-corner {
+.footer-frame {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 3rem 2.2rem 2.5rem;
+  border: 1.5px solid rgba(182, 139, 76, 0.68);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(182, 139, 76, 0.16) 0%, transparent 58%),
+    radial-gradient(circle at 50% 100%, rgba(115, 44, 63, 0.1) 0%, transparent 62%),
+    linear-gradient(160deg, rgba(255, 251, 244, 0.94) 0%, rgba(248, 236, 224, 0.94) 100%);
+  box-shadow:
+    0 18px 46px rgba(87, 30, 46, 0.12),
+    inset 0 0 0 6px rgba(255, 250, 242, 0.74),
+    inset 0 0 0 7px rgba(182, 139, 76, 0.36);
+  overflow: hidden;
+}
+
+.footer-royal-corner {
   position: absolute;
-  bottom: 6px;
-  width: 100px;
-  height: 100px;
-  opacity: 0.16;
+  width: 96px;
+  height: 96px;
+  opacity: 0.72;
   pointer-events: none;
 }
 
-.footer-corner.corner-left { left: 8px; }
-.footer-corner.corner-right { right: 8px; transform: scaleX(-1); }
+.footer-royal-corner.corner-tl { top: 10px; left: 10px; }
+.footer-royal-corner.corner-tr { top: 10px; right: 10px; transform: scaleX(-1); }
+.footer-royal-corner.corner-bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+.footer-royal-corner.corner-br { bottom: 10px; right: 10px; transform: scale(-1, -1); }
 
 .footer-lotus-divider {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
 }
 
 .divider-line {
-  width: 64px;
+  width: 68px;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(189, 132, 109, 0.65), transparent);
+  background: linear-gradient(90deg, transparent, rgba(182, 139, 76, 0.75), transparent);
 }
 
 .footer-kannada {
-  font-family: "Anek Kannada", "Noto Serif Kannada", sans-serif;
+  font-family: "Noto Serif Kannada", serif;
   color: var(--sage);
-  font-size: 1.05rem;
+  font-size: 0.98rem;
   font-weight: 600;
   position: relative;
   z-index: 1;
@@ -1810,9 +1687,9 @@ body.cover-open {
   z-index: 1;
   font-style: italic;
   font-size: 0.84rem;
-  color: var(--muted);
-  max-width: 540px;
-  margin: 0.65rem auto 0;
+  color: #4A3936;
+  max-width: 600px;
+  margin: 0.7rem auto 0;
   line-height: 1.65;
 }
 
@@ -1825,24 +1702,135 @@ body.cover-open {
 
 .fade-in.visible {
   opacity: 1;
-  transform: none;
+  transform: translateY(0);
 }
 
 /* ================= RESPONSIVE ================= */
 @media (max-width: 768px) {
-  .navbar { padding: 0.38rem 3.5%; }
-  .nav-links { display: none; }
-  .winding-path { display: none; }
-  .event-row { grid-template-columns: 1fr; justify-items: center; gap: 0.55rem; }
-  .event-row.left .event-card, .event-row.right .event-card { grid-column: 1; justify-self: center; max-width: 340px; }
-  .event-row.left .path-motif, .event-row.right .path-motif { grid-column: 1; order: -1; }
-  .storybook-spread { grid-template-columns: 1fr; gap: 1.75rem; }
-  .storybook-inner { padding: 1.5rem 1.2rem; }
-  .travel-grid, .celebration-grid, .seal-grid { grid-template-columns: 1fr; }
-  .rsvp-card { padding: 1.6rem 1.15rem; }
-  .footer-frame { padding: 2.3rem 1.1rem 1.85rem; }
-  .footer-corner { width: 72px; height: 72px; opacity: 0.14; }
-  .envelope-body { min-height: 360px; padding: 9rem 1.2rem 2rem; }
-  .envelope-flap { height: 118px; }
-  .cover-seal { top: 90px; }
+  .navbar {
+    padding: 0.4rem 0.75rem;
+    gap: 0.35rem;
+    background: rgba(255, 248, 239, 0.98);
+  }
+
+  .monogram {
+    font-size: 0.92rem;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .share-pill {
+    font-size: 0.54rem;
+    padding: 0.32rem 0.6rem;
+    letter-spacing: 0.08em;
+  }
+
+  .hero {
+    min-height: 100svh;
+    padding: 4.8rem 1rem 2rem;
+    background-position: center 22%;
+  }
+
+  .family-pair {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+    width: 100%;
+  }
+
+  .family-block {
+    width: 100%;
+    max-width: 310px;
+    margin: 0 auto;
+  }
+
+  .family-amp {
+    font-size: 2.2rem;
+    line-height: 1;
+  }
+
+  .winding-path {
+    display: none;
+  }
+
+  .event-row {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 0.55rem;
+  }
+
+  .event-row.left .event-card,
+  .event-row.right .event-card {
+    grid-column: 1;
+    justify-self: center;
+    max-width: 340px;
+  }
+
+  .event-row.left .path-motif,
+  .event-row.right .path-motif {
+    grid-column: 1;
+    order: -1;
+  }
+
+  .storybook-spread {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .card-stack-stage {
+    max-width: 280px;
+    height: 360px;
+  }
+
+  .travel-grid,
+  .celebration-grid,
+  .seal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rsvp-card {
+    padding: 1.6rem 1.15rem;
+  }
+
+  .footer-frame {
+    padding: 2.5rem 1.25rem 2rem;
+  }
+
+  .footer-royal-corner {
+    width: 62px;
+    height: 62px;
+    opacity: 0.58;
+  }
+
+  /* Disable heavy backdrop-filter blur on mobile for smooth scrolling */
+  .navbar,
+  .card-inner,
+  .scroll-cue,
+  .envelope-body,
+  .modal-backdrop {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .card-inner {
+    background: rgba(255, 248, 239, 0.76);
+  }
+
+  .envelope-body {
+    background: rgba(255, 248, 239, 0.96);
+  }
+}
+
+@media (max-width: 540px) {
+  .envelope-body {
+    width: 94vw;
+    min-height: 255px;
+    padding: 3.9rem 1.1rem 1.8rem;
+  }
+
+  .cover-names {
+    font-size: clamp(2.15rem, 8.2vw, 2.9rem);
+  }
 }
