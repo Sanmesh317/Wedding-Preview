@@ -380,10 +380,10 @@ const storyChapters = {
       { src: "images/our_story_pics/chapter_2/birthday_1.jpg", caption: "Birthday smiles & celebrations", landscape: true },
       { src: "images/our_story_pics/chapter_2/birthday_2.jpg", caption: "Another year celebrating together" },
       { src: "images/our_story_pics/chapter_2/birthday_4.jpg", caption: "Making every birthday special" },
-      { src: "images/our_story_pics/chapter_2/trip_1.jpg", caption: "Spontaneous getaways", landscape: true },
+      { src: "images/our_story_pics/chapter_2/trip_1.jpg", caption: "Spontaneous getaways", },
       { src: "images/our_story_pics/chapter_2/trip_2.jpg", caption: "Collecting miles & memories", landscape: true },
       { src: "images/our_story_pics/chapter_2/trip_3.jpg", caption: "Favourite travel partner" },
-      { src: "images/our_story_pics/chapter_2/trip_4.jpg", caption: "Through every season together", landscape: true },
+      { src: "images/our_story_pics/chapter_2/trip_4.jpg", caption: "Through every season together", },
       { src: "images/our_story_pics/chapter_2/trip_5.jpg", caption: "Quiet escapes & endless talks" },
       { src: "images/our_story_pics/chapter_2/trip_6.jpg", caption: "Choosing each other every day" }
     ]
@@ -404,7 +404,7 @@ const storyChapters = {
     photos: [
       { src: "images/our_story_pics/chapter_3/family_first_meet_1.jpg", caption: "When our families first met", landscape: true },
       { src: "images/our_story_pics/chapter_3/family_first_meet_2.jpg", caption: "Warmth, smiles & open arms", landscape: true },
-      { src: "images/our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two worlds coming together", landscape: true },
+      { src: "images/our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two worlds coming together", },
       { src: "images/our_story_pics/chapter_3/engagement_1.jpeg", caption: "The ring & the promise" },
       { src: "images/our_story_pics/chapter_3/engagement_2.jpeg", caption: "Blessed by both families", landscape: true },
       { src: "images/our_story_pics/chapter_3/engagement_3.jpeg", caption: "A joyful beginning", landscape: true },
