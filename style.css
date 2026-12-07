@@ -1182,6 +1182,26 @@ body.cover-open {
   touch-action: pan-y;
 }
 
+.polaroid-card--landscape {
+  width: min(92vw, 420px);
+  height: 285px;
+  left: 50%;
+  right: auto;
+  margin-left: calc(min(92vw, 420px) / -2);
+}
+
+.polaroid-card--landscape .polaroid-frame img {
+  object-position: center 22%;
+}
+
+@media (max-width: 768px) {
+  .polaroid-card--landscape {
+    width: min(90vw, 330px);
+    height: 225px;
+    margin-left: calc(min(90vw, 330px) / -2);
+  }
+}
+
 .polaroid-frame {
   width: 100%;
   height: 100%;
