@@ -1520,13 +1520,16 @@ body.cover-open {
   background: var(--ivory);
   border: 1px solid var(--rose-gold);
   border-radius: 18px;
-  padding: 2rem 1.6rem;
-  max-width: 520px;
-  width: 100%;
-  max-height: 88vh;
-  overflow-y: auto;
+  padding: 1.25rem 1.4rem;
+  max-width: 460px;
+  width: 92%;
+  max-height: 92vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
 
 .modal-close {
@@ -1542,15 +1545,28 @@ body.cover-open {
 
 .modal-title {
   font-family: "Tangerine", cursive;
-  font-size: 2.35rem;
+  font-size: 2.1rem;
   color: var(--mulberry);
-  margin: 0.2rem 0 0.6rem;
+  margin: 0.15rem 0 0.35rem;
+  line-height: 1.05;
 }
 
 .modal-body {
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   color: var(--charcoal);
-  margin-bottom: 1rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.45;
+}
+
+.modal-box img {
+  max-height: 58vh;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
 }
 
 .dress-images-grid {
