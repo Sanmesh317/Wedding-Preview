@@ -279,7 +279,7 @@ const dressDetails = {
     },
     ev2: {
       title: "Mehendi — Dress Code",
-      body: "Every hue except green! Pick vibrant pinks, peaches, yellows, pastels, or jewel tones so the bride's mehendi greens shine.",
+      body: "Every hue except green! Pick vibrant pinks, peaches, pastels, or jewel tones so the bride's mehendi greens shine.",
       images: ["images/attire/mehendi-ladies.png", "images/attire/mehendi-gents.png"]
     },
     ev3: {
