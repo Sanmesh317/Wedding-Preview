@@ -342,15 +342,15 @@ const dressDetails = {
 const storyChapters = {
   ch1: {
     en: {
-      eyebrow: "2020–2021 • How It Began",
+      eyebrow: "How It Began",
       title: "A Simple Hello",
-      body: "In 2020, two classmates, a quiet world, and one simple hello sparked something nobody saw coming. Suddenly, days stretched into endless talks, laughter-filled video calls, and hours that never felt quite long enough. Then, in November 2020, a journey from Kalaburagi to Bengaluru to continue studies brought new dreams closer—and by 2021, friendship had softly turned into love.",
+      body: "In the quiet hush of a world on pause, two classmates found a gentle spark nobody saw coming. A simple hello turned into endless conversations, laughter-filled video calls, and hours that always felt a little too short.",
       quote: "\"It started with a simple hello, and somehow grew into our whole world.\""
     },
     kn: {
-      eyebrow: "೨೦೨೦–೨೦೨೧ • ಮಧುರ ಆರಂಭ",
+      eyebrow: "ಮಧುರ ಆರಂಭ",
       title: "ಮೊದಲ ಮಾತು",
-      body: "ಇಬ್ಬರು ಸಹಪಾಠಿಗಳು, ನಿಶ್ಶಬ್ದದ ದಿನಗಳು, ಮತ್ತು ೨೦೨೦ ರಲ್ಲಿ ಶುರುವಾದ ಒಂದು ಸರಳ 'ಹಲೋ'—ಯಾರೂ ಊಹಿಸದ ಸುಂದರ ಕಥೆಗೆ ನಾಂದಿಯಾಯಿತು. ಕೊನೆಯಿಲ್ಲದ ಮಾತುಗಳು, ನಗುವಿನ ವಿಡಿಯೋ ಕರೆಗಳು, ಸಾಲದೆನಿಸುವಷ್ಟು ಸುಂದರ ಘಳಿಗೆಗಳು. ನವೆಂಬರ್ ೨೦೨೦ ರಲ್ಲಿ ಮುಂದಿನ ವ್ಯಾಸಂಗಕ್ಕಾಗಿ ಕಲಬುರಗಿಯಿಂದ ಬೆಂಗಳೂರಿಗೆ ಸಾಗಿದ ಪಯಣ ಹೊಸ ಕನಸುಗಳನ್ನು ಹತ್ತಿರ ತಂದು, ೨೦೨೧ ರಲ್ಲಿ ನಮ್ಮ ಸ್ನೇಹವು ಪ್ರೀತಿಯಾಗಿ ಅರಳಿತು.",
+      body: "ನಿಶ್ಶಬ್ದದ, ಅನಿಶ್ಚಿತ ದಿನಗಳ ಮಧ್ಯೆ ಇಬ್ಬರು ಸಹಪಾಠಿಗಳ ನಡುವೆ ಒಂದು ಅನಿರೀಕ್ಷಿತ ಬೆಸುಗೆ ಮೂಡಿತು. ಒಂದು ಸರಳ ಹಲೋ ಕೊನೆಯಿಲ್ಲದ ಮಾತುಗಳಾಗಿ, ನಗು ತುಂಬಿದ ವಿಡಿಯೋ ಕರೆಗಳಾಗಿ, ಎಂದೂ ಸಾಲದೆನಿಸುವಷ್ಟು ಸುಂದರ ಘಳಿಗೆಗಳಾಗಿ ಬದಲಾಯಿತು.",
       quote: "\"ಒಂದು ಸರಳ 'ಹಲೋ' ದಿಂದ ಶುರುವಾದ ಪಯಣ, ಹೇಗೋ ನಮ್ಮ ಇಡೀ ಜಗತ್ತಾಗಿ ಬೆಳೆಯಿತು.\""
     },
     photos: [
@@ -366,14 +366,14 @@ const storyChapters = {
   ch2: {
     en: {
       eyebrow: "Growing Together",
-      title: "Endless Hours, Trips & Birthdays",
-      body: "Some of our favourite magic lives in the everyday moments: spontaneous trips, quiet getaways, birthday surprises and shared celebrations, and endless hours just being ourselves together. Through changing seasons and growing dreams, we found our favourite home in each other—learning that love is the sweetest choice we get to make every single day.",
+      title: "Choosing Each Other",
+      body: "What started as a warm friendship softly blossomed into something deeper, until two hearts found a home in each other. Through spontaneous trips, birthday surprises, and endless laughter and fun along the way—across changing seasons and growing dreams—we discovered that love isn't just about finding someone, it's about choosing each other, every single day.",
       quote: "\"Two hearts that found a home in each other.\""
     },
     kn: {
-      eyebrow: "ಜೊತೆಯ ಪಯಣ",
-      title: "ಪ್ರವಾಸಗಳು, ಹುಟ್ಟುಹಬ್ಬ ಮತ್ತು ಜೊತೆಯ ಕ್ಷಣಗಳು",
-      body: "ನಮ್ಮ ನೆಚ್ಚಿನ ಮಧುರ ಕ್ಷಣಗಳು ಸಣ್ಣಪುಟ್ಟ ಸಂಗತಿಗಳಲ್ಲೇ ಅಡಗಿವೆ—ದಿನವಿಡೀ ಜೊತೆಯಾಗಿ ಕಳೆದ ಕ್ಷಣಗಳು, ಅಂದುಕೊಳ್ಳದೆ ಹೊರಟ ಪ್ರವಾಸಗಳು, ಸಂಭ್ರಮದ ಹುಟ್ಟುಹಬ್ಬಗಳು ಮತ್ತು ಒಬ್ಬರನ್ನೊಬ್ಬರು ಅರ್ಥಮಾಡಿಕೊಂಡ ಆಳವಾದ ಬಂಧ. ಬದಲಾಗುವ ಋತುಗಳು ಮತ್ತು ಬೆಳೆಯುವ ಕನಸುಗಳ ನಡುವೆ, ಪ್ರತಿದಿನವೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಪ್ರೀತಿಯಿಂದ ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳುವುದೇ ಪ್ರೀತಿಯ ನಿಜವಾದ ಸೊಗಸು ಎಂಬುದನ್ನು ನಾವು ಕಂಡೆವು.",
+      eyebrow: "ಪ್ರೀತಿಯ ಪಯಣ",
+      title: "ಪ್ರೀತಿಯ ಪಯಣ",
+      body: "ಸುಂದರ ಸ್ನೇಹವಾಗಿ ಶುರುವಾದ ನಮ್ಮ ಪಯಣ, ನಿಧಾನವಾಗಿ ಆಳವಾದ ಪ್ರೀತಿಯಾಗಿ ಅರಳಿ, ಎರಡು ಹೃದಯಗಳು ಒಂದನ್ನೊಂದು ತಮ್ಮ ಮನೆಯಾಗಿಸಿಕೊಂಡವು. ಜೊತೆಯಾಗಿ ಮಾಡಿದ ಪ್ರವಾಸಗಳು, ಸಡಗರದ ಹುಟ್ಟುಹಬ್ಬಗಳು ಮತ್ತು ನಗು-ಹಾಸ್ಯದ ಮಧುರ ಕ್ಷಣಗಳ ನಡುವೆ—ಬದಲಾಗುವ ಕಾಲ ಮತ್ತು ಬೆಳೆಯುವ ಕನಸುಗಳ ಜೊತೆಗೆ—ಪ್ರೀತಿ ಎಂದರೆ ಪ್ರತಿದಿನವೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಪ್ರೀತಿಯಿಂದ ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳುವುದು ಎಂಬುದನ್ನು ನಾವು ಕಂಡುಕೊಂಡೆವು.",
       quote: "\"ಎರಡು ಹೃದಯಗಳು ಒಂದನ್ನೊಂದು ತಮ್ಮ ಮನೆಯಾಗಿಸಿಕೊಂಡ ಕ್ಷಣ.\""
     },
     photos: [
@@ -392,13 +392,13 @@ const storyChapters = {
     en: {
       eyebrow: "Blessings & Union",
       title: "Two Families, One Heart",
-      body: "As life gently took shape, love found its way home to our families too. Her parents lovingly asked first if we were together, sharing how happy they would be to see us married if we were—and later, speaking to my parents and convincing them brought both worlds together. Two families, two cultures, and warm blessings wrapped around what our hearts had known all along.",
+      body: "As our bond grew deeper, love found its way home to our families too. Surrounded by the joy and warmth of our engagement, two families, two cultures, and countless blessings came together to celebrate what our hearts had always known.",
       quote: "\"Two families, two cultures, and countless blessings.\""
     },
     kn: {
       eyebrow: "ಕುಟುಂಬದ ಆಶೀರ್ವಾದ",
       title: "ಎರಡು ಕುಟುಂಬ, ಒಂದು ಮನಸ್ಸು",
-      body: "ಕಾಲ ಸರಿದಂತೆ ನಮ್ಮ ಬದುಕು ಹೊಸ ರೂಪ ಪಡೆಯಿತು; ನಮ್ಮ ಪ್ರೀತಿಗೆ ಕುಟುಂಬಗಳ ಆಶೀರ್ವಾದವೂ ಜೊತೆಯಾಯಿತು. ಮೊದಲು ಆಕೆಯ ಪೋಷಕರು ನಮ್ಮಿಬ್ಬರ ಸಂಬಂಧದ ಬಗ್ಗೆ ಪ್ರೀತಿಯಿಂದ ಕೇಳಿ, ಹೌದಾದರೆ ನಮ್ಮ ವಿವಾಹ ಮಾಡಲು ಸಂತೋಷಪಡುವುದಾಗಿ ತಿಳಿಸಿದರು; ನಂತರ ನಾನು ನನ್ನ ಪೋಷಕರೊಂದಿಗೆ ಮಾತನಾಡಿ ಅವರನ್ನು ಒಪ್ಪಿಸಿದೆ. ಹೀಗೆ ಎರಡು ಕುಟುಂಬಗಳು, ಎರಡು ಸಂಸ್ಕೃತಿಗಳು ಮತ್ತು ಹೃದಯತುಂಬಿದ ಆಶೀರ್ವಾದಗಳು ಒಂದಾಗಿ ನಮ್ಮ ಮನದ ಮಾತನ್ನು ಸಂಭ್ರಮಿಸಿದವು.",
+      body: "ನಮ್ಮ ಬಂಧ ಇನ್ನಷ್ಟು ಗಟ್ಟಿಯಾದಂತೆ, ನಮ್ಮ ಪ್ರೀತಿ ನಮ್ಮ ಕುಟುಂಬಗಳಿಗೂ ಹತ್ತಿರವಾಯಿತು. ನಮ್ಮ ನಿಶ್ಚಿತಾರ್ಥದ ಸಂತಸ ಮತ್ತು ಆತ್ಮೀಯತೆಯ ನಡುವೆ, ಎರಡು ಕುಟುಂಬಗಳು, ಎರಡು ಸಂಸ್ಕೃತಿಗಳು ಮತ್ತು ಅಸಂಖ್ಯಾತ ಆಶೀರ್ವಾದಗಳು ಒಂದಾಗಿ, ನಮ್ಮ ಹೃದಯಗಳು ಮೊದಲೇ ಅರಿತಿದ್ದ ಸಂತಸವನ್ನು ಸಂಭ್ರಮಿಸಿದವು.",
       quote: "\"ಎರಡು ಕುಟುಂಬಗಳು, ಎರಡು ಸಂಸ್ಕೃತಿಗಳು ಮತ್ತು ಹಿರಿಯರ ಆಶೀರ್ವಾದ.\""
     },
     photos: [
