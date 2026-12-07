@@ -354,13 +354,13 @@ const storyChapters = {
       quote: "\"ಒಂದು ಸರಳ 'ಹಲೋ' ದಿಂದ ಶುರುವಾದ ಪಯಣ, ಹೇಗೋ ನಮ್ಮ ಇಡೀ ಜಗತ್ತಾಗಿ ಬೆಳೆಯಿತು.\""
     },
     photos: [
-      { src: "our_story_pics/chapter_1/early_moments_1.jpg", caption: "Where it all quietly began" },
-      { src: "our_story_pics/chapter_1/early_moments_2.jpg", caption: "Endless talks & easy smiles" },
-      { src: "our_story_pics/chapter_1/early_moments_3.jpg", caption: "From classmates to confidants" },
-      { src: "our_story_pics/chapter_1/early_moments_4.jpg", caption: "Bengaluru days & new beginnings" },
-      { src: "our_story_pics/chapter_1/early_moments_5.jpg", caption: "When friendship turned to love" },
-      { src: "our_story_pics/chapter_1/early_moments_6.jpg", caption: "Favourite company, every day" },
-      { src: "our_story_pics/chapter_1/early_moments_7.jpg", caption: "Our earliest cherished chapters" }
+      { src: "images/our_story_pics/chapter_1/early_moments_1.jpg", caption: "Where it all quietly began" },
+      { src: "images/our_story_pics/chapter_1/early_moments_2.jpg", caption: "Endless talks & easy smiles" },
+      { src: "images/our_story_pics/chapter_1/early_moments_3.jpg", caption: "From classmates to confidants" },
+      { src: "images/our_story_pics/chapter_1/early_moments_4.jpg", caption: "Bengaluru days & new beginnings" },
+      { src: "images/our_story_pics/chapter_1/early_moments_5.jpg", caption: "When friendship turned to love" },
+      { src: "images/our_story_pics/chapter_1/early_moments_6.jpg", caption: "Favourite company, every day" },
+      { src: "images/our_story_pics/chapter_1/early_moments_7.jpg", caption: "Our earliest cherished chapters" }
     ]
   },
   ch2: {
@@ -377,15 +377,15 @@ const storyChapters = {
       quote: "\"ನಿನ್ನ ಜೊತೆಗಿನ ಪ್ರತಿ ಪ್ರವಾಸವೂ, ಪ್ರತಿ ಹುಟ್ಟುಹಬ್ಬವೂ ಇನ್ನಷ್ಟು ಮಧುರ.\""
     },
     photos: [
-      { src: "our_story_pics/chapter_2/birthday_1.jpg", caption: "Birthday smiles & sweet surprises" },
-      { src: "our_story_pics/chapter_2/birthday_2.jpg", caption: "Another year, always together" },
-      { src: "our_story_pics/chapter_2/birthday_4.jpg", caption: "Celebrating every little milestone" },
-      { src: "our_story_pics/chapter_2/trip_1.jpg", caption: "Chasing horizons hand in hand" },
-      { src: "our_story_pics/chapter_2/trip_2.jpg", caption: "Postcards from our getaways" },
-      { src: "our_story_pics/chapter_2/trip_3.jpg", caption: "Scenic roads & favourite playlists" },
-      { src: "our_story_pics/chapter_2/trip_4.jpg", caption: "Collecting memories across miles" },
-      { src: "our_story_pics/chapter_2/trip_5.jpg", caption: "Sunsets made better together" },
-      { src: "our_story_pics/chapter_2/trip_6.jpg", caption: "Finding home wherever we go" }
+      { src: "images/our_story_pics/chapter_2/birthday_1.jpg", caption: "Birthday smiles & sweet surprises" },
+      { src: "images/our_story_pics/chapter_2/birthday_2.jpg", caption: "Another year, always together" },
+      { src: "images/our_story_pics/chapter_2/birthday_4.jpg", caption: "Celebrating every little milestone" },
+      { src: "images/our_story_pics/chapter_2/trip_1.jpg", caption: "Chasing horizons hand in hand" },
+      { src: "images/our_story_pics/chapter_2/trip_2.jpg", caption: "Postcards from our getaways" },
+      { src: "images/our_story_pics/chapter_2/trip_3.jpg", caption: "Scenic roads & favourite playlists" },
+      { src: "images/our_story_pics/chapter_2/trip_4.jpg", caption: "Collecting memories across miles" },
+      { src: "images/our_story_pics/chapter_2/trip_5.jpg", caption: "Sunsets made better together" },
+      { src: "images/our_story_pics/chapter_2/trip_6.jpg", caption: "Finding home wherever we go" }
     ]
   },
   ch3: {
@@ -402,13 +402,13 @@ const storyChapters = {
       quote: "\"ಎರಡು ಕುಟುಂಬಗಳ ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದದೊಂದಿಗೆ ನಮ್ಮ ಹೊಸ ಪಯಣ.\""
     },
     photos: [
-      { src: "our_story_pics/chapter_3/family_first_meet_1.jpg", caption: "When two families met with warmth" },
-      { src: "our_story_pics/chapter_3/family_first_meet_2.jpg", caption: "Smiles, stories & shared blessings" },
-      { src: "our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two homes becoming one" },
-      { src: "our_story_pics/chapter_3/engagement_1.jpeg", caption: "The ring & the promise" },
-      { src: "our_story_pics/chapter_3/engagement_2.jpeg", caption: "Blessed by both families" },
-      { src: "our_story_pics/chapter_3/engagement_3.jpeg", caption: "A joyful beginning" },
-      { src: "our_story_pics/chapter_3/engagement_4.jpeg", caption: "Forever starts here" }
+      { src: "images/our_story_pics/chapter_3/family_first_meet_1.jpg", caption: "When two families met with warmth" },
+      { src: "images/our_story_pics/chapter_3/family_first_meet_2.jpg", caption: "Smiles, stories & shared blessings" },
+      { src: "images/our_story_pics/chapter_3/family_first_meet_3.jpg", caption: "Two homes becoming one" },
+      { src: "images/our_story_pics/chapter_3/engagement_1.jpeg", caption: "The ring & the promise" },
+      { src: "images/our_story_pics/chapter_3/engagement_2.jpeg", caption: "Blessed by both families" },
+      { src: "images/our_story_pics/chapter_3/engagement_3.jpeg", caption: "A joyful beginning" },
+      { src: "images/our_story_pics/chapter_3/engagement_4.jpeg", caption: "Forever starts here" }
     ]
   }
 };
@@ -655,23 +655,23 @@ setInterval(updateCountdown, 1000);
 // =========================================================
 const albums = {
   traditional: [
-    { src: "images/Pre-Wedding_Traditional/DSC06957.jpg", caption: "Lost in a story, found in your smile" },
-    { src: "images/Pre-Wedding_Traditional/DSC07081.jpg", caption: "Hand in hand down the veranda" },
-    { src: "images/Pre-Wedding_Traditional/DSC07136.jpg", caption: "Little gestures, endless love" },
-    { src: "images/Pre-Wedding_Traditional/DSC07148.jpg", caption: "That shy, golden-hour laugh" },
-    { src: "images/Pre-Wedding_Traditional/DSC07153.jpg", caption: "Swept off her feet under marigolds" },
-    { src: "images/Pre-Wedding_Traditional/DSC07294.jpg", caption: "Warmth, grace & quiet forever" },
-    { src: "images/Pre-Wedding_Traditional/DSC07316.jpg", caption: "Slow afternoons on the jhoola" }
+    { src: "images/Pre-Wedding_Traditional/DSC06957.jpg", caption: "A little romance, a little mischief, and a lifetime of us" },
+    { src: "images/Pre-Wedding_Traditional/DSC07081.jpg", caption: "In a thousand little ways, I keep falling for you" },
+    { src: "images/Pre-Wedding_Traditional/DSC07136.jpg", caption: "Between floating petals and quiet glances, time seems to pause just for us" },
+    { src: "images/Pre-Wedding_Traditional/DSC07148.jpg", caption: "Not because of fate, But because my heart knows no other way" },
+    { src: "images/Pre-Wedding_Traditional/DSC07153.jpg", caption: "Every bit of this feels right" },
+    { src: "images/Pre-Wedding_Traditional/DSC07294.jpg", caption: "He looks, I blush. And the story goes on" },
+    { src: "images/Pre-Wedding_Traditional/DSC07316.jpg", caption: "In your eyes, I've found my favourite story" }
   ],
   pottery: [
-    { src: "images/Pre-Wedding_pottery/pottery_1.jpg", caption: "Shaping forever, one spin at a time" },
-    { src: "images/Pre-Wedding_pottery/pottery_2.jpg", caption: "Clay on our hands, smiles on our faces" },
-    { src: "images/Pre-Wedding_pottery/pottery_3.jpg", caption: "Moulded together in love" },
-    { src: "images/Pre-Wedding_pottery/pottery_4.jpg", caption: "Messy hands, happy hearts" },
-    { src: "images/Pre-Wedding_pottery/pottery_5.jpg", caption: "Our little masterpiece" },
-    { src: "images/Pre-Wedding_pottery/pottery_6.jpg", caption: "Quiet laughter between every turn" },
-    { src: "images/Pre-Wedding_pottery/pottery_7.jpg", caption: "Handcrafted memories for a lifetime" }
-  ]
+  { src: "images/Pre-Wedding_Pottery/pottery_1.jpg", caption: "You + Me + Golden Hour = Everything" },
+  { src: "images/Pre-Wedding_Pottery/pottery_2.jpg", caption: "Closer to you is my favourite place to be" },
+  { src: "images/Pre-Wedding_Pottery/pottery_3.jpg", caption: "Before the clay and the chaos-just the two of us" },
+  { src: "images/Pre-Wedding_Pottery/pottery_4.jpg", caption: "Clay on our hands, butterflies in our hearts" },
+  { src: "images/Pre-Wedding_Pottery/pottery_5.jpg", caption: "Spinning into forever with my favourite partner" },
+  { src: "images/Pre-Wedding_Pottery/pottery_6.jpg", caption: "Forget the pottery-you're my favourite" },
+  { src: "images/Pre-Wedding_Pottery/pottery_7.jpg", caption: "Right where I belong-covered in clay and wrapped in your arms" }
+]
 };
 
 let activeAlbum = "traditional";
