@@ -33,14 +33,18 @@ body {
   line-height: 1.7;
   max-width: 100%;
   overflow-x: clip;
-  background-image:
-    linear-gradient(rgba(255, 248, 239, 0.45), rgba(255, 248, 239, 0.45)),
-    url("images/bg-lotus-kolam.jpeg");
-  background-size: 460px auto;
-  background-repeat: repeat;
-  background-position: top center;
-}
+ body {
+  font-family: "Libre Baskerville", Georgia, serif;
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  line-height: 1.7;
+  overflow-x: hidden;
 
+  /* Pure-code Lotus & Kolam tile (no external image file needed) */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23BD846D' stroke-width='0.9' stroke-linecap='round' stroke-linejoin='round' opacity='0.22'%3E%3C!-- Lotus motif (top-left) --%3E%3Cpath d='M58 26 C65 38, 65 50, 58 60 C51 50, 51 38, 58 26 Z'/%3E%3Cpath d='M58 60 C45 55, 37 45, 40 35 C49 38, 55 47, 58 60 Z'/%3E%3Cpath d='M58 60 C71 55, 79 45, 76 35 C67 38, 61 47, 58 60 Z'/%3E%3Cpath d='M58 60 C40 62, 28 56, 27 47 C38 47, 49 52, 58 60 Z'/%3E%3Cpath d='M58 60 C76 62, 88 56, 89 47 C78 47, 67 52, 58 60 Z'/%3E%3Cpath d='M36 65 Q58 72 80 65'/%3E%3C!-- Kolam diamond & loop motif (bottom-right) --%3E%3Cpath d='M160 124 L192 156 L160 188 L128 156 Z'/%3E%3Ccircle cx='160' cy='156' r='14'/%3E%3Ccircle cx='160' cy='124' r='2.2' fill='%23BD846D'/%3E%3Ccircle cx='192' cy='156' r='2.2' fill='%23BD846D'/%3E%3Ccircle cx='160' cy='188' r='2.2' fill='%23BD846D'/%3E%3Ccircle cx='128' cy='156' r='2.2' fill='%23BD846D'/%3E%3Cpath d='M153 116 Q160 108 167 116'/%3E%3Cpath d='M200 149 Q208 156 200 163'/%3E%3Cpath d='M153 196 Q160 204 167 196'/%3E%3Cpath d='M120 149 Q112 156 120 163'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 220px 220px;
+  background-repeat: repeat;
+}
 img,
 svg {
   max-width: 100%;
