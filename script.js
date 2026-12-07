@@ -740,7 +740,7 @@ card.className = item.landscape ? "polaroid-card polaroid-card--landscape" : "po
 
     card.innerHTML = `
       <div class="polaroid-frame">
-        <img src="${item.src}" alt="${item.caption}" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <img src="${item.src}" alt="${item.caption}" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
         <span class="polaroid-placeholder" style="display:none;">Upload ${item.src}</span>
       </div>
       <p class="polaroid-caption">${item.caption}</p>
