@@ -336,6 +336,24 @@ const dressDetails = {
     }
   }
 }; 
+
+// Preload all attire inspiration images in the background after page load
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    const urls = new Set();
+    Object.values(dressDetails.en).forEach((ev) => {
+      if (Array.isArray(ev.images)) {
+        ev.images.forEach((src) => urls.add(src));
+      }
+    });
+    urls.forEach((src) => {
+      const img = new Image();
+      img.decoding = "async";
+      img.src = src;
+    });
+  }, 1500);
+});
+
 // =========================================================
 // 2. OUR STORY CHAPTERS (UNTOUCHED CHAPTERS & CAPTIONS)
 // =========================================================
