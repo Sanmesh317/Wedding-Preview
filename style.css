@@ -538,7 +538,9 @@ body.cover-open {
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   overflow: hidden;
+  background: transparent;
   mix-blend-mode: multiply;
+  isolation: auto;
 }
 
 .ganesha-img {
@@ -553,7 +555,6 @@ body.cover-open {
   pointer-events: none;
 }
 
-/* Outer golden mandala ring — slowly rotating */
 .ganesha-border {
   -webkit-mask-image: radial-gradient(circle, transparent 29%, black 31%);
   mask-image: radial-gradient(circle, transparent 29%, black 31%);
@@ -561,11 +562,14 @@ body.cover-open {
   will-change: transform;
 }
 
-/* Inner Ganesha — stays still */
 .ganesha-center {
   clip-path: circle(30% at 50% 50%);
 }
 
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
 @keyframes rotateMandala {
   from {
     transform: rotate(0deg);
