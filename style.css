@@ -1845,3 +1845,13 @@ body.cover-open {
     font-size: clamp(2.15rem, 8.2vw, 2.9rem);
   }
 }
+
+.envelope-flap,
+.cover-seal {
+  pointer-events: none;
+}
+
+.envelope-content {
+  position: relative;
+  z-index: 4;
+}
