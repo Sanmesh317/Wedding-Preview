@@ -1518,6 +1518,47 @@ body.cover-open {
   font-size: 0.72rem;
 }
 
+.contacts-bar {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.contacts-label {
+  font-style: italic;
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 0.6rem;
+}
+
+.contacts-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+a.contact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--white);
+  color: var(--mulberry);
+  font-size: 0.78rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(54, 43, 41, 0.05);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+a.contact-chip:hover {
+  background: var(--mulberry);
+  color: var(--white);
+  transform: translateY(-1px);
+}
+
 /* ================= MODALS & LIGHTBOX ================= */
 .modal-backdrop {
   position: fixed;
