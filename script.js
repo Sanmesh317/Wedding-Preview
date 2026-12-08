@@ -986,16 +986,6 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
   }
 });
 
-  if (navigator.share) {
-    try {
-      await navigator.share(shareData);
-    } catch (_) {}
-  } else {
-    navigator.clipboard.writeText(shareUrl);
-    alert("Invitation link copied!");
-  }
-});
-
 // =========================================================
 // 10. INTERACTIVE RSVP (WAX SEALS + WHATSAPP)
 // =========================================================
