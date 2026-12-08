@@ -622,14 +622,16 @@ body.cover-open {
 /* Boxed Couple Name Cards */
 .family-pair {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  gap: 0.75rem;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: nowrap;
   margin-bottom: 2.2rem;
 }
 
 .family-block {
-  width: 100%;
+  flex: 1 1 0;
   max-width: 340px;
   min-width: 0;
   padding: 1.35rem 1.25rem;
@@ -646,6 +648,12 @@ body.cover-open {
   min-height: 0;
 }
 
+.family-amp {
+  font-family: "Tangerine", cursive;
+  font-size: 2.6rem;
+  color: var(--sage);
+  flex-shrink: 0;
+}
 .script-name {
   font-family: "Tangerine", cursive;
   font-size: 3.1rem;
@@ -1212,10 +1220,17 @@ body.cover-open {
 }
 
 @media (max-width: 768px) {
-  .polaroid-card--landscape {
-    width: min(90vw, 330px);
-    height: 225px;
-    margin-left: calc(min(90vw, 330px) / -2);
+  .family-pair {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .family-block {
+    flex: none;
+    width: 100%;
+    max-width: 320px;
   }
 }
 
