@@ -952,15 +952,16 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
     : "https://sanmesh317.github.io/Wedding-Preview/";
 
   const shareText = [
-    "॥ श्री गणेशाय नमः ॥",
-    "ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0॥ श्री गणेशाय नमः ॥",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ",
     "",
     "With the blessings of our Guru, parents, and elders, you're warmly invited to celebrate the wedding of *Sanjana & Sangamesh* ✨",
     "",
     "🗓️ *12 February 2027* — Muhurtham & Wedding Celebration, Kalaburagi",
     "🗓️ *14 February 2027* — Evening Soirée, Bengaluru",
     "",
-    "Kindly fill out the RSVP form on the invitation page so we can make arrangements for you. Open the link to join the joy of our wedding festivities:"
+    "Kindly fill out the RSVP form on the invitation page",
+    "Open the link to join the joy of our wedding festivities:"
   ].join("\n");
 
   const fullMessage = `${shareText}\n${shareUrl}`;
