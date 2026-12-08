@@ -949,12 +949,42 @@ if (musicToggle && bgMusic) {
 document.getElementById("shareBtn").addEventListener("click", async () => {
   const shareUrl = currentLang === "kn"
     ? `${window.location.origin}${window.location.pathname}?lang=kn`
-    : window.location.href;
-  const shareData = {
-    title: "ಶುಭ ವಿವಾಹ | Sanjana & Sangamesh",
-    text: "You're warmly invited to celebrate the wedding of Sanjana & Sangamesh — 12 & 14 February 2027.",
-    url: shareUrl
-  };
+    : "https://sanmesh317.github.io/Wedding-Preview/";
+
+  const shareText = [
+    "॥ श्री गणेशाय नमः ॥",
+    "ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ",
+    "",
+    "With the blessings of our Guru, parents, and elders, you're warmly invited to celebrate the wedding of *Sanjana & Sangamesh* ✨",
+    "",
+    "🗓️ *12 February 2027* — Muhurtham & Wedding Celebration, Kalaburagi",
+    "🗓️ *14 February 2027* — Evening Soirée, Bengaluru",
+    "",
+    "Kindly fill out the RSVP form on the invitation page so we can make arrangements for you. Open the link to join the joy of our wedding festivities:"
+  ].join("\n");
+
+  const fullMessage = `${shareText}\n${shareUrl}`;
+
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: "Sanjana & Sangamesh — Wedding Invitation",
+        text: shareText,
+        url: shareUrl
+      });
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+  }
+
+  try {
+    await navigator.clipboard.writeText(fullMessage);
+    alert("Invitation message and link copied! You can paste it directly into WhatsApp.");
+  } catch (_) {
+    prompt("Copy this invitation message:", fullMessage);
+  }
+});
 
   if (navigator.share) {
     try {
