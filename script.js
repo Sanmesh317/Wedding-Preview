@@ -949,11 +949,11 @@ if (musicToggle && bgMusic) {
 document.getElementById("shareBtn").addEventListener("click", async () => {
   const shareUrl = currentLang === "kn"
     ? `${window.location.origin}${window.location.pathname}?lang=kn`
-    : "https://sanmesh317.github.io/Wedding-Preview/";
+    : "https://sanmesh317.github.io/sanjana-sangamesh-dream-wedding/";
 
   const shareText = [
-    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0॥ श्री गणेशाय नमः ॥",
-    "\u00A0\u00A0\u00A0\u00A0\u00A0ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ",
+    "॥ श्री गणेशाय नमः ॥",
+    "ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ",
     "",
     "With the blessings of our Guru, parents, and elders, you're warmly invited to celebrate the wedding of *Sanjana & Sangamesh* ✨",
     "",
