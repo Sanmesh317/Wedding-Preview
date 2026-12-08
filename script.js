@@ -219,7 +219,7 @@ const translations = {
     ev4_attire: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ಉಡುಗೆ",
     ev4_note: "ಶುಭ ಮುಹೂರ್ತದ ವೇಳೆ ನಿಮ್ಮ ಆಶೀರ್ವಾದವೇ ನಮಗೆ ಅತ್ಯಮೂಲ್ಯ.",
     ev5_date: "ಶುಕ್ರವಾರ, 12 ಫೆಬ್ರವರಿ 2027",
-    ev5_title: "ವಿವಾಹ ಮಹೋತ್ಸವ",
+    ev5_title: "ಆರತಕ್ಷತೆ",
     ev5_desc: "ವಿವಾಹದ ಭೋಜನ, ಆತ್ಮೀಯ ಮಾತುಕತೆ ಮತ್ತು ಪ್ರೀತಿಪಾತ್ರರೊಂದಿಗೆ ಸಂಭ್ರಮ.",
     ev5_time: "ಮಧ್ಯಾಹ್ನ 12:30 ರಿಂದ",
     ev5_venue: "ಬಬಲಾದ ಮಠ, ಕಲಬುರಗಿ",
@@ -325,7 +325,7 @@ const dressDetails = {
       images: ["images/attire/muhurtham-ladies.jpeg", "images/attire/muhurtham-gents.jpeg"]
     },
     ev5: {
-      title: "ವಿವಾಹ ಮಹೋತ್ಸವ — ಉಡುಗೆ",
+      title: "ಆರತಕ್ಷತೆ — ಉಡುಗೆ",
       body: "ಹಬ್ಬದ ಮತ್ತು ಆರಾಮದಾಯಕ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
       images: ["images/attire/wedding_celebration.jpeg"]
     },
