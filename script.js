@@ -156,7 +156,7 @@ const translations = {
     nav_gallery: "ಗ್ಯಾಲರಿ",
     nav_rsvp: "ಆರ್‌ಎಸ್‌ವಿಪಿ",
     nav_share: "ಆಮಂತ್ರಣ ಹಂಚಿಕೊಳ್ಳಿ",
-    bride_name: "ಸಂಜನಾ",
+    bride_name: "ಸಂಜನ",
     groom_name: "ಸಂಗಮೇಶ್",
     hero_together: "ಕುಟುಂಬದವರೊಂದಿಗೆ",
     hero_scroll: "ನಮ್ಮ ಶುಭ ಪಯಣದತ್ತ",
