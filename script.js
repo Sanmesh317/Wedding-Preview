@@ -307,7 +307,7 @@ const dressDetails = {
     ev1: {
       title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ",
       body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐವರಿ, ಕ್ರೀಮ್ ಅಥವಾ ಪೇಸ್ಟಲ್ ಕುರ್ತಾ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ.",
-      images: ["images/attire/bale-ladies.png", "images/attire/bale-gents.png"]
+      images: ["images/attire/bale-ladies.jpeg", "images/attire/bale-gents.jpeg"]
     },
     ev2: {
       title: "ಮೆಹಂದಿ — ಉಡುಗೆ",
