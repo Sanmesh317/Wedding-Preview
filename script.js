@@ -999,6 +999,7 @@ document.querySelectorAll(".seal-card").forEach((card) => {
   });
 });
 
+const GOOGLE_SHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxPFBflW2xCXSOhQ4lKqTlhZt8Pm97kfHr1FnFCJc86mcKoa8D_8QtBC7H0Fs3zNhC-5g/exec";
 document.getElementById("rsvpForm").addEventListener("submit", (e) => {
   e.preventDefault();
   const name = document.getElementById("guestName").value.trim();
@@ -1017,7 +1018,21 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
   msg += `*Guests:* ${guests}\n`;
   if (events.length) msg += `*Events:* ${events.join(", ")}\n`;
   msg += `*Travel:* ${travel}\n`;
-
+if (GOOGLE_SHEET_WEB_APP_URL && !GOOGLE_SHEET_WEB_APP_URL.startsWith("YOUR_")) {
+  fetch(GOOGLE_SHEET_WEB_APP_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify({
+      name,
+      contact,
+      attendance,
+      guests,
+      events,
+      travel
+    })
+  }).catch(() => {});
+}
   window.open(`https://wa.me/${target}?text=${encodeURIComponent(msg)}`, "_blank");
 });
 
